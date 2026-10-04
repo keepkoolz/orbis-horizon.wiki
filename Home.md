@@ -1,14 +1,17 @@
-<img width="1584" height="672" alt="image" src="https://github.com/user-attachments/assets/022e8855-f5d8-4329-8ec6-06702ade7b59" />
+# Orbis Horizon wiki
+
+This page explains how to use the Orbis Horizon mod in game, from crafting to flying.
 
 ## Contents
 
 1. [About the mod](#about-the-mod)
 2. [Crafting](#crafting)
    - [Small Tent](#small-tent)
-   - [Hot air balloon](#hot-air-balloon)
+   - [Large Tent](#large-tent)
+   - [Hot air balloons](#hot-air-balloons)
 3. [Using the crates](#using-the-crates)
-   - [Small Tent crates](#small-tent-crates)
-   - [Hot air balloon crate](#hot-air-balloon-crate)
+   - [Tent crates](#tent-crates)
+   - [Hot air balloon crates](#hot-air-balloon-crates)
 4. [Refuelling and flying the balloon](#refuelling-and-flying-the-balloon)
    - [Refuelling](#refuelling)
    - [Taking off and flying](#taking-off-and-flying)
@@ -19,29 +22,29 @@
 
 ## About the mod
 
-Orbis Horizon is an adventure mod. It adds vehicles and camping gear that you craft, set up from a crate and pack away again. Two items exist today, the Small Tent and the hot air balloon. More flying vehicles and more camping gear are planned.
+Orbis Horizon is an adventure mod. It adds vehicles and camping gear that you craft, set up from a crate and pack away again. Four items exist today, the Small Tent, the Large Tent and two hot air balloons, a small one-person balloon and a large one. More flying vehicles and more camping gear are planned.
 
-![A deployed Small Tent](https://media.forgecdn.net/attachments/2008/853/deployed_little_tent-png.png)
+![A deployed Small Tent](https://media.forgecdn.net/attachments/2010/525/deployed_little_tent-png.png)
 
-The Small Tent gives you a bed, a campfire, a stool and a lantern wherever you stop. It is the easier of the two to get, and it needs no recipe.
+The Small Tent gives you a bed, a campfire, a stool and a lantern wherever you stop. It is the easiest item to get. The Large Tent adds a second bed, two chests, a second stool and candles.
 
-![A hot air balloon in flight](https://media.forgecdn.net/attachments/2008/862/flying_balloon_external-png.png)
+![A deployed hot air balloon](https://media.forgecdn.net/attachments/2010/526/deployed_small_balloon-png.png)
 
-The hot air balloon is a large structure you place with a crate. You fill its burner with fuel, climb into the basket, pull the chain and fly freely, up to 4 passengers included. A deployed balloon or tent is locked, so nobody can break it or build on it by accident.
+The hot air balloons are structures you place with a crate. You fill the burner with fuel, climb into the basket, pull the chain and fly freely. The small balloon carries the pilot alone. The large balloon carries the pilot and up to 4 passengers. A deployed balloon or tent is locked, so nobody can break it or build on it by accident.
 
 The mod is still in development and some features have not been tested in game yet. If something behaves differently from what is written here, the game is right and this page needs updating.
 
 ## Crafting
 
-Everything is crafted at the basic workbench, in the Tinkering tab. The two items are listed by difficulty, starting with the easiest.
+Everything is crafted at the basic workbench, in the Tinkering tab. The items are listed by difficulty, starting with the easiest. No recipe has to be learnt for any of them.
 
 Quantities are balance proposals and may change in a later version.
 
 ### Small Tent
 
-The Small Tent needs a tier 1 workbench, so a freshly built one is enough. No recipe has to be learnt.
+The Small Tent needs a tier 1 workbench, so a freshly built one is enough.
 
-![Small Tent crate recipe](https://media.forgecdn.net/attachments/2008/824/little_tent_crate_craft-png.png)
+![Small Tent crate recipe](https://media.forgecdn.net/attachments/2010/540/small_tent_crate_craft-png.png)
 
 | Ingredient | Quantity |
 | --- | --- |
@@ -53,35 +56,49 @@ The Small Tent needs a tier 1 workbench, so a freshly built one is enough. No re
 
 Crafting takes 3 seconds and gives one Small Tent crate. The campfire and the bed are game items that you craft beforehand.
 
-### Hot air balloon
+### Large Tent
 
-The balloon is the hardest item to get. It needs three things in this order.
+![A deployed Large Tent](https://media.forgecdn.net/attachments/2010/538/deployed_large_tent-png.png)
 
-1. Buy the recipe from the merchant.
-2. Upgrade the basic workbench to tier 3.
-3. Craft the burner, then the chain, then the deployment crate, which uses the first two.
+The Large Tent needs a tier 2 workbench.
 
-#### Step 1, buy the recipe
+![Large Tent crate recipe](https://media.forgecdn.net/attachments/2010/544/large_tent_crate_craft-png.png)
 
-The Kweebec merchant in the Forgotten Temple sells the item "Recipe: hot air balloon". It costs 10 concentrated life essences. The merchant sells it once per restock, which happens every 3 days.
+| Ingredient | Quantity |
+| --- | --- |
+| Fibre | 80 |
+| Light hide | 20 |
+| Stick | 30 |
+| Campfire | 1 |
+| Crude bed | 2 |
+| Small crude chest | 2 |
 
-![The Kweebec merchant selling the balloon recipe](https://media.forgecdn.net/attachments/2008/823/kweebec_merchant_2-png.png)
+Crafting takes 4 seconds and gives one Large Tent crate. The campfire, the beds and the chests are game items that you craft beforehand.
 
-Hold the recipe item and click once. It teaches the burner, chain and crate recipes at the same time and is used up. If you already know all three, nothing is consumed. Villages sell no such item, only the merchant of the Forgotten Temple does.
+### Hot air balloons
 
-Until you have learnt it, the three crafts do not appear in the workbench.
+![A deployed Large Hotair Balloon](https://media.forgecdn.net/attachments/2010/539/deployed_large_balloon-png.png)
 
-#### Step 2, upgrade the workbench
+Both balloons need the same three parts, crafted in this order because the crate uses the first two.
 
-The three recipes need a basic workbench of tier 3. They cannot be crafted at a lower tier, so upgrade the workbench with the materials the game asks for at each level.
+1. The burner.
+2. The chain.
+3. The deployment crate of the balloon you want.
 
-#### Step 3, craft the three parts
+The burner and the chain are shared by both balloons. The workbench level depends on the balloon.
 
-Craft them in this order, because the crate needs the burner and the chain.
+| Item | Workbench tier |
+| --- | --- |
+| Burner | 2 |
+| Chain | 2 |
+| Small balloon crate | 2 |
+| Large balloon crate | 3 |
+
+Upgrade the basic workbench with the materials the game asks for at each level. A tier 2 workbench is enough for the burner, the chain and the small balloon. The large balloon crate needs tier 3.
 
 The burner holds the fuel and takes 3 seconds to craft.
 
-![Burner recipe](https://media.forgecdn.net/attachments/2008/836/balloon_burner_craft-png.png)
+![Burner recipe](https://media.forgecdn.net/attachments/2010/542/balloon_burner_craft-png.png)
 
 | Ingredient | Quantity |
 | --- | --- |
@@ -91,17 +108,29 @@ The burner holds the fuel and takes 3 seconds to craft.
 
 The take-off chain takes 1 second to craft.
 
-![Chain recipe](https://media.forgecdn.net/attachments/2008/835/balloon_chain_craft-png.png)
+![Chain recipe](https://media.forgecdn.net/attachments/2010/541/balloon_burner_chain_craft-png.png)
 
 | Ingredient | Quantity |
 | --- | --- |
 | Iron bar | 2 |
 
-The deployment crate takes 3 seconds to craft.
+Each deployment crate takes 3 seconds to craft. The small balloon crate is the cheaper one.
 
-![Crate recipe](https://media.forgecdn.net/attachments/2008/837/balloon_crate_craft-png.png)
+![Small balloon crate recipe](https://media.forgecdn.net/attachments/2010/543/small_balloon_crate_craft-png.png)
+
+| Small balloon crate | Quantity |
+| --- | --- |
+| Hot air balloon burner | 1 |
+| Hot air balloon burner chain | 1 |
+| White wool block | 16 |
+| Blue wool block | 12 |
+| Hardwood planks | 6 |
+
+![Large balloon crate recipe](https://media.forgecdn.net/attachments/2010/545/large_balloon_crate_craft-png.png)
 
 | Ingredient | Quantity |
+| --- | --- |
+| Large balloon crate | Quantity |
 | --- | --- |
 | Hot air balloon burner | 1 |
 | Hot air balloon burner chain | 1 |
@@ -112,11 +141,11 @@ The deployment crate takes 3 seconds to craft.
 
 ## Using the crates
 
-Both crates work the same way. You use the secondary click (usually right click) while holding the crate, and the structure appears in front of you.
+All the crates work the same way. You use the secondary click (usually right click) while holding the crate, and the structure appears in front of you.
 
-### Small Tent crates
+### Tent crates
 
-There are two crates, the full one and the empty one.
+Each tent has two crates, the full one and the empty one. The steps below use the Small Tent, the Large Tent works the same way with its own crates, "Large Tent" and "Large Tent (empty crate)".
 
 - Aim at the ground a few blocks in front of you and use the secondary click with the full "Small Tent" crate. The tent appears facing you, with its entrance and campfire on your side.
 - The tent needs free room. If a tree, a rock or a wall is in the way, a message tells you there is not enough space and the crate is kept.
@@ -124,15 +153,17 @@ There are two crates, the full one and the empty one.
 - Once the tent is up, the crate in your hand becomes "Small Tent (empty crate)" in the same inventory slot.
 - To pack the tent, aim at it and use the secondary click with the empty crate. The tent disappears and the crate is full again.
 - Only the player who set the tent up, or an operator, can pack it.
-- Anything left in the campfire drops on the ground when you pack the tent.
+- Anything left in the campfire drops on the ground when you pack the tent. The Large Tent also drops the contents of its two chests.
+- The empty crate of one tent does not fit the other tent. A message tells you so and nothing changes.
+- Do not stand on one of the ladders of the Large Tent when you pack it, you could fall.
 - While it stands, the tent cannot be broken and no block can be placed on it. You can still sleep in the bed, sit on the stool and cook on the campfire.
 
-### Hot air balloon crate
+### Hot air balloon crates
 
 - Use the secondary click on the ground with the crate. The balloon appears facing you and the crate is used up.
-- It needs a clear area of about 25 x 25 x 40 blocks, so pick an open field.
-- The balloon is locked once placed. You cannot break its blocks, and you cannot place blocks on it or inside the basket. You can still open its chests and the burner, sit on the stools, climb the ladder and pull the chain.
-- There is currently no way for a regular player to put a balloon back into a crate. An operator can remove one with the despawn command (see [Commands](#commands)) and receives the crate back.
+- The large balloon needs a clear area of about 25 x 25 x 40 blocks, so pick an open field. The small balloon needs about 7 x 14 x 7 blocks.
+- The balloon is locked once placed. You cannot break its blocks, and you cannot place blocks on it or inside the basket. You can still open the burner, climb the ladder and pull the chain. On the large balloon you can also open the chests and sit on the stools.
+- There is currently no way for a regular player to put a balloon back into a crate. An operator can remove one with the despawn command (see [Commands](#commands)) and receives the crate of that balloon back.
 
 ## Refuelling and flying the balloon
 
@@ -140,7 +171,7 @@ There are two crates, the full one and the empty one.
 
 The burner is the pipe above the chain, inside the basket. Open it with the use key to see its slots.
 
-![The burner interface](https://media.forgecdn.net/attachments/2008/838/balloon_burner_interface-png.png)
+![The burner interface](https://media.forgecdn.net/attachments/2010/597/balloon_burner_interface-png.png)
 
 - The three input slots only accept fuel such as planks, logs, sticks, bark or charcoal. Anything else is refused.
 - The output slots are for the charcoal the burner can produce while it burns. You can take it out but not put anything in.
@@ -176,14 +207,14 @@ When the balloon is set down in mid-air, it keeps burning fuel and comes down by
 
 ### Passengers and chests
 
-- Players standing in the basket when you take off are seated on the four stools and travel with you. They are set down next to their seat when the balloon lands.
-- The limit is the pilot plus 4 passengers. With more people on board, take-off is refused.
-- Items in the two chests and in the burner are kept during the flight and given back on landing, so there is no need to empty them first.
+- Large balloon: players standing in the basket when you take off are seated on the four stools and travel with you. They are set down next to their seat when the balloon lands.
+- The limit is the number of stools plus the pilot. The large balloon carries 5 people, the pilot and 4 passengers. The small balloon has no stool and carries the pilot alone. With more people on board, take-off is refused and a message gives the limit.
+- Items in the two chests of the large balloon and in the burner are kept during the flight and given back on landing, so there is no need to empty them first. The small balloon has no chest, only the burner.
 - Pets and other non-player creatures are not carried.
 
 ### When the fuel runs out
 
-You get a message and the flame goes out. The balloon then descends on its own at about 5 blocks per second until it touches the ground, and is set down in blocks. Everybody on board stays seated during the descent. Add fuel to the burner and pull the chain to take off again.
+You get a message and the flame goes out. The balloon then descends on its own at about 5 blocks per second until it touches the ground, and is set down in blocks. Everybody on board stays seated during the descent. On the small balloon, the pilot sits at the centre of the basket. Add fuel to the burner and pull the chain to take off again.
 
 ## Commands
 
@@ -191,7 +222,7 @@ Every `/orbishorizon` command is reserved for operators. In single player, the o
 
 Regular players do not need any command. They take off with the chain and land with a double jump.
 
-The commands below are all under `/orbishorizon balloon`.
+The commands below are all under `/orbishorizon balloon`. They work with both balloons.
 
 | Command | What it does |
 | --- | --- |
@@ -203,12 +234,12 @@ The following commands are for testing and fine tuning. You will rarely need the
 
 | Command | What it does |
 | --- | --- |
-| `debug` | Shows the positions, fuel level and state of your current flight (in English). |
+| `debug` | Shows the balloon type, positions, fuel level and state of your current flight (in English). |
 | `light on`, `off`, `radius:N`, `radius:default` or `show` | Turns the lights of the balloon in flight on or off, or changes their range. Options can be combined with `+`. |
 | `passengers mount` or `teleport` | Chooses how passengers are held on the balloon. Teleport is a fallback if mounting looks wrong. |
 | `seatpose <options>` | Changes how seated passengers are shown during flight. Applies to the next take-off. |
 | `seatheight <y>` | Sets the height of the passenger seats above the floor, in blocks. Applies to the next take-off. |
 | `attach on` or `off` | Attaches the balloon display to the pilot or not. Applies to the next take-off. |
 | `offset <x> <y> <z>` | Shifts the display of the flight model, in blocks. It is not saved. |
-| `model <id>` | Chooses the 3D model used in flight. |
+| `model <id>` | Forces the 3D model used in flight for every balloon, for tests. `model default` goes back to each balloon's own model. |
 | `spawnmodel <id>` | Shows a still model about 15 blocks in front of you, for tests. |
