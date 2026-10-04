@@ -1,6 +1,4 @@
-# Orbis Horizon wiki
-
-This page explains how to use the Orbis Horizon mod in game, from crafting to flying.
+<img width="1584" height="672" alt="image" src="https://github.com/user-attachments/assets/022e8855-f5d8-4329-8ec6-06702ade7b59" />
 
 ## Contents
 
