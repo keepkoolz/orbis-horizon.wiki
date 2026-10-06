@@ -9,20 +9,26 @@ This page explains how to use the Orbis Horizon mod in game, from crafting to fl
    - [Small Tent](#small-tent)
    - [Large Tent](#large-tent)
    - [Hot air balloons](#hot-air-balloons)
+   - [Cloudwork airship](#cloudwork-airship)
 3. [Using the crates](#using-the-crates)
    - [Tent crates](#tent-crates)
    - [Hot air balloon crates](#hot-air-balloon-crates)
+   - [Airship crate](#airship-crate)
 4. [Refuelling and flying the balloon](#refuelling-and-flying-the-balloon)
    - [Refuelling](#refuelling)
    - [Taking off and flying](#taking-off-and-flying)
    - [Landing](#landing)
    - [Passengers and chests](#passengers-and-chests)
    - [When the fuel runs out](#when-the-fuel-runs-out)
-5. [Commands](#commands)
+5. [Flying the airship](#flying-the-airship)
+   - [Fuel and take-off](#fuel-and-take-off)
+   - [Flying and landing](#flying-and-landing)
+   - [Passengers](#passengers)
+6. [Commands](#commands)
 
 ## About the mod
 
-Orbis Horizon is an adventure mod. It adds vehicles and camping gear that you craft, set up from a crate and pack away again. Four items exist today, the Small Tent, the Large Tent and two hot air balloons, a small one-person balloon and a large one. More flying vehicles and more camping gear are planned.
+Orbis Horizon is an adventure mod. It adds vehicles and camping gear that you craft, set up from a crate and pack away again. Five items exist today, the Small Tent, the Large Tent, two hot air balloons (a small one-person balloon and a large one) and the Cloudwork airship. More flying vehicles and more camping gear are planned.
 
 ![A deployed Small Tent](https://media.forgecdn.net/attachments/2010/525/deployed_little_tent-png.png)
 
@@ -30,13 +36,13 @@ The Small Tent gives you a bed, a campfire, a stool and a lantern wherever you s
 
 ![A deployed hot air balloon](https://media.forgecdn.net/attachments/2010/526/deployed_small_balloon-png.png)
 
-The hot air balloons are structures you place with a crate. You fill the burner with fuel, climb into the basket, pull the chain and fly freely. The small balloon carries the pilot alone. The large balloon carries the pilot and up to 4 passengers. A deployed balloon or tent is locked, so nobody can break it or build on it by accident.
+The hot air balloons are structures you place with a crate. You fill the burner with fuel, climb into the basket, pull the chain and fly freely. The small balloon carries the pilot alone. The large balloon carries the pilot and up to 4 passengers. The Cloudwork airship is a large ship that turns freely toward the direction you fly and carries up to 15 passengers. It is a late game item. A deployed balloon, airship or tent is locked, so nobody can break it or build on it by accident.
 
 The mod is still in development and some features have not been tested in game yet. If something behaves differently from what is written here, the game is right and this page needs updating.
 
 ## Crafting
 
-Everything is crafted at the basic workbench, in the Tinkering tab. The items are listed by difficulty, starting with the easiest. No recipe has to be learnt for any of them.
+Everything is crafted at the basic workbench, in the Tinkering tab. The items are listed by difficulty, starting with the easiest.
 
 Quantities are balance proposals and may change in a later version.
 
@@ -128,8 +134,6 @@ Each deployment crate takes 3 seconds to craft. The small balloon crate is the c
 
 ![Large balloon crate recipe](https://media.forgecdn.net/attachments/2010/545/large_balloon_crate_craft-png.png)
 
-| Ingredient | Quantity |
-| --- | --- |
 | Large balloon crate | Quantity |
 | --- | --- |
 | Hot air balloon burner | 1 |
@@ -138,6 +142,46 @@ Each deployment crate takes 3 seconds to craft. The small balloon crate is the c
 | White wool block | 50 |
 | Hardwood planks | 48 |
 | Iron bar | 12 |
+
+### Cloudwork airship
+
+The airship is crafted at a tier 3 basic workbench, in the Tinkering tab. It needs three special parts, then the crate. The parts use late game materials, including fire essence, which only drops as loot.
+
+| Engine (8 seconds) | Quantity |
+| --- | --- |
+| Iron bar | 24 |
+| Thorium bar | 12 |
+| Adamantite bar | 8 |
+| Charcoal | 20 |
+| Fire essence | 10 |
+
+| Fuel tank (6 seconds) | Quantity |
+| --- | --- |
+| Iron bar | 36 |
+| Copper bar | 16 |
+| Cobalt bar | 12 |
+| Medium leather | 6 |
+
+| Burner outlet (5 seconds) | Quantity |
+| --- | --- |
+| Iron bar | 12 |
+| Cobalt bar | 6 |
+| Thorium bar | 4 |
+| Fire essence | 4 |
+
+The crate takes 5 seconds. The airship carries all its workbenches, so you must bring one of each as an item.
+
+| Airship crate | Quantity |
+| --- | --- |
+| Airship engine | 1 |
+| Airship fuel tank | 1 |
+| Airship burner outlet | 2 |
+| Basic workbench | 1 |
+| Furnace | 2 |
+| Campfire, cooking bench, farming bench, furniture bench, tannery, salvage bench, armour bench, weapon bench, alchemy bench, arcane bench | 1 of each |
+| White wool block | 90 |
+| Softwood planks | 90 |
+| Iron bar | 20 |
 
 ## Using the crates
 
@@ -164,6 +208,13 @@ Each tent has two crates, the full one and the empty one. The steps below use th
 - The large balloon needs a clear area of about 25 x 25 x 40 blocks, so pick an open field. The small balloon needs about 7 x 14 x 7 blocks.
 - The balloon is locked once placed. You cannot break its blocks, and you cannot place blocks on it or inside the basket. You can still open the burner, climb the ladder and pull the chain. On the large balloon you can also open the chests and sit on the stools.
 - There is currently no way for a regular player to put a balloon back into a crate. An operator can remove one with the despawn command (see [Commands](#commands)) and receives the crate of that balloon back.
+
+### Airship crate
+
+- Use the secondary click on the ground with the crate. The airship appears in front of you, facing the same way as you, about one block above the ground. The crate is used up.
+- It needs a clear area of about 11 x 17 x 31 blocks.
+- Once placed it is locked, like the balloons. You can still use its workbenches, chests, beds, benches and lever.
+- An operator can remove it with `/orbishorizon airship despawn` and receives the crate back.
 
 ## Refuelling and flying the balloon
 
@@ -197,7 +248,7 @@ The balloon stops at the surface of water and other liquids, so it never sinks. 
 
 ### Landing
 
-- Double jump to stop. The balloon is set back down in blocks where you are, on the ground or in the air.
+- Pull the chain again (it stays above your head in flight) to stop. The balloon is set back down in blocks where you are, on the ground or in the air. A double jump no longer stops the flight.
 - Once set down, you can walk in the basket, open the chests and the burner, and pull the chain to leave again.
 - If the balloon cannot be set down because something is in the way, you stay in flight and a message tells you so.
 - If you leave the game during a flight, the balloon is set down where it is, with its contents.
@@ -216,11 +267,36 @@ When the balloon is set down in mid-air, it keeps burning fuel and comes down by
 
 You get a message and the flame goes out. The balloon then descends on its own at about 5 blocks per second until it touches the ground, and is set down in blocks. Everybody on board stays seated during the descent. On the small balloon, the pilot sits at the centre of the basket. Add fuel to the burner and pull the chain to take off again.
 
+## Flying the airship
+
+### Fuel and take-off
+
+- The fuel tank is the pipe between the two furnaces. Open it to put in fuel such as wood or charcoal. The engine under it glows while the tank has fuel.
+- The airship stays in the air without fuel. Climbing, descending and hovering cost nothing. Fuel is only burnt while you move sideways.
+- Empty every workbench and furnace on board before taking off, otherwise take-off is refused.
+- Stand on the pilot spot at the front, next to the lever, and pull the lever to take off. You then fly freely, and the ship follows you.
+
+### Flying and landing
+
+- The airship turns on its own toward the direction you fly. It does not turn when you fly backwards or sideways.
+- Two burners at the back spit short flames when you move forwards. At rest they only give a light smoke.
+- When the fuel runs out, the flames stop and you can no longer move sideways, but you can still climb, descend and land.
+- Pull the lever again, which stays beside you in flight, to land. The ship lines up with the grid and is set down in blocks. A double jump does not stop the flight.
+- If something is in the way, you stay in flight and a message tells you so.
+- Workbench levels and chest contents are kept during the flight and given back on landing.
+- If you leave the game or die in flight, the airship lands by itself.
+
+### Passengers
+
+- Other players standing on board at take-off are seated automatically. There are 15 seats, 7 stools and 4 benches of 2 places.
+- With more than 15 passengers, take-off is refused.
+- Passengers are set down next to their seat when the airship lands.
+
 ## Commands
 
 Every `/orbishorizon` command is reserved for operators. In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an existing operator uses `/op add <player>`.
 
-Regular players do not need any command. They take off with the chain and land with a double jump.
+Regular players do not need any command. They take off and land with the chain.
 
 The commands below are all under `/orbishorizon balloon`. They work with both balloons.
 
@@ -229,6 +305,8 @@ The commands below are all under `/orbishorizon balloon`. They work with both ba
 | `takeoff` | Takes off with the balloon you are standing in, like the chain does. |
 | `land` | Sets the balloon down where it is, in the direction you are facing. |
 | `despawn` (or `remove`) | Removes the nearest balloon within 48 blocks, placed or flying. The contents of the burner and chests drop on the ground, the people on board are set on the ground and you receive a balloon crate. If your inventory is full, the crate drops at your feet. |
+
+The airship has its own commands under `/orbishorizon airship`: `takeoff`, `land`, `despawn`, and the test commands `steer`, `yawsign`, `input`, `tune` and `debug`. `despawn` works like the balloon one and gives back the airship crate.
 
 The following commands are for testing and fine tuning. You will rarely need them.
 
