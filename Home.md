@@ -145,7 +145,11 @@ Each deployment crate takes 3 seconds to craft. The small balloon crate is the c
 
 ### Cloudwork airship
 
+![A deployed airship](https://media.forgecdn.net/attachments/2019/477/deployed_airship-png.png)
+
 The airship is crafted at a tier 3 basic workbench, in the Tinkering tab. It needs three special parts, then the crate. The parts use late game materials, including fire essence, which only drops as loot.
+
+![Airship engine recipe](https://media.forgecdn.net/attachments/2019/479/airship_engine_craft-png.png)
 
 | Engine (8 seconds) | Quantity |
 | --- | --- |
@@ -155,12 +159,16 @@ The airship is crafted at a tier 3 basic workbench, in the Tinkering tab. It nee
 | Charcoal | 20 |
 | Fire essence | 10 |
 
+![Airship fuel tank recipe](https://media.forgecdn.net/attachments/2019/478/airship_fuel_tank_craft-png.png)
+
 | Fuel tank (6 seconds) | Quantity |
 | --- | --- |
 | Iron bar | 36 |
 | Copper bar | 16 |
 | Cobalt bar | 12 |
 | Medium leather | 6 |
+
+![Airship burner outlet recipe](https://media.forgecdn.net/attachments/2019/480/airship_burner_outlet_craft-png.png)
 
 | Burner outlet (5 seconds) | Quantity |
 | --- | --- |
@@ -170,6 +178,8 @@ The airship is crafted at a tier 3 basic workbench, in the Tinkering tab. It nee
 | Fire essence | 4 |
 
 The crate takes 5 seconds. The airship carries all its workbenches, so you must bring one of each as an item.
+
+![Airship crate recipe](https://media.forgecdn.net/attachments/2019/481/airship_crate_craft-png.png)
 
 | Airship crate | Quantity |
 | --- | --- |
@@ -270,6 +280,10 @@ You get a message and the flame goes out. The balloon then descends on its own a
 ## Flying the airship
 
 ### Fuel and take-off
+
+![Airship fuel tank access](https://media.forgecdn.net/attachments/2019/512/airship_fuel_tank-png.png)
+
+![Aitship fuel tank interface](https://media.forgecdn.net/attachments/2019/504/airship_fuel_tank_interface-png.png)
 
 - The fuel tank is the pipe between the two furnaces. Open it to put in fuel such as wood or charcoal. The engine under it glows while the tank has fuel.
 - The airship stays in the air without fuel. Climbing, descending and hovering cost nothing. Fuel is only burnt while you move sideways.
