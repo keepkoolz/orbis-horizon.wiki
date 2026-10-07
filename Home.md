@@ -1,4 +1,4 @@
-# Orbis Horizon wiki
+![Orbis Horizon](https://github.com/keepkoolz/orbis-horizon/raw/main/images/orbis-horizon-header-3.jpg)
 
 This page walks you through the mod in game, from your first tent to your first flight.
 
