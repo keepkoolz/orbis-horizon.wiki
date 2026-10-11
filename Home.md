@@ -16,6 +16,8 @@ There are three hot air balloons. The small one is for travelling alone. The lar
 
 The Cloudwork airship is the big goal of the mod: a flying ship with every workbench on board and seats for a whole crew.
 
+Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
+
 The mod is still in development, and more gear is on the way.
 
 ## Crafting
@@ -61,127 +63,95 @@ Crafting takes 4 seconds and gives one Large Tent crate. The campfire, the beds 
 
 ![A deployed Large Hotair Balloon](https://media.forgecdn.net/attachments/2010/539/deployed_large_balloon-png.png)
 
-Each balloon needs a burner and a chain, then its crate. The chain is the same for every balloon. The small balloon uses the regular burner, the large balloon and the animal transport balloon use the large balloon burner.
+Each balloon is crafted in one go: its crate already includes the burner and the take-off chain, so there are no separate parts to make first. Parts crafted with an older version stay in your inventory but have no use. No recipe needs more than 40 stacks in your inventory.
 
 | Item | Workbench tier | Time |
 | --- | --- | --- |
-| Burner | 2 | 3 s |
-| Chain | 2 | 1 s |
-| Large balloon burner | 2 | 5 s |
 | Small balloon crate | 2 | 3 s |
 | Animal transport balloon crate | 2 | 3 s |
 | Large balloon crate | 3 | 3 s |
 
-![Burner recipe](https://media.forgecdn.net/attachments/2010/542/balloon_burner_craft-png.png)
-
-| Burner | Quantity |
-| --- | --- |
-| Iron bar | 36 |
-| Copper bar | 18 |
-| Charcoal | 12 |
-
-![Chain recipe](https://media.forgecdn.net/attachments/2010/541/balloon_burner_chain_craft-png.png)
-
-| Chain | Quantity |
-| --- | --- |
-| Iron bar | 2 |
-
-![Large balloon burner recipe](https://media.forgecdn.net/attachments/2024/633/large_balloon_burner_craft-png.png)
-
-| Large balloon burner | Quantity |
-| --- | --- |
-| Iron bar | 12 |
-| Cobalt bar | 6 |
-| Thorium bar | 4 |
-| Fire essence | 4 |
-
-![Small balloon crate recipe](https://media.forgecdn.net/attachments/2024/608/small_balloon_crate_craft-png.png)
-
 | Small balloon crate | Quantity |
 | --- | --- |
-| Hot air balloon burner | 1 |
-| Hot air balloon burner chain | 1 |
+| Iron bar | 38 |
+| Copper bar | 18 |
+| Charcoal | 12 |
 | White wool block | 37 |
 | Blue wool block | 25 |
 | Hardwood planks | 6 |
 
-
 ![A deployed transport balloon](https://media.forgecdn.net/attachments/2024/606/transport_balloon_1-png.png)
-![Transport balloon crate recipe](https://media.forgecdn.net/attachments/2024/607/transport_balloon_crate_craft-png.png)
 
 | Animal transport balloon crate | Quantity |
 | --- | --- |
-| Large hot air balloon burner | 1 |
-| Hot air balloon burner chain | 1 |
+| Iron bar | 44 |
+| Cobalt bar | 6 |
+| Thorium bar | 4 |
+| Fire essence | 4 |
 | White wool block | 250 |
 | Green wool block | 300 |
 | Hardwood planks | 24 |
-| Iron bar | 30 |
-
-![Large balloon crate recipe](https://media.forgecdn.net/attachments/2024/612/large_balloon_crate_craft-png.png)
 
 | Large balloon crate | Quantity |
 | --- | --- |
-| Large hot air balloon burner | 1 |
-| Hot air balloon burner chain | 1 |
+| Iron bar | 26 |
+| Cobalt bar | 6 |
+| Thorium bar | 4 |
+| Fire essence | 4 |
 | Red wool block | 300 |
 | White wool block | 250 |
 | Hardwood planks | 48 |
-| Iron bar | 12 |
 
 ### Cloudwork airship
 
 ![A deployed airship](https://media.forgecdn.net/attachments/2019/477/deployed_airship-png.png)
 
-The airship needs a tier 3 workbench, three special parts and then its crate. The parts use late game materials, including fire essence, which only drops as loot.
-
-![Airship engine recipe](https://media.forgecdn.net/attachments/2024/650/airship_engine_craft-png.png)
-
-| Engine (8 seconds) | Quantity |
-| --- | --- |
-| Iron bar | 72 |
-| Thorium bar | 36 |
-| Adamantite bar | 40 |
-| Charcoal | 60 |
-| Fire essence | 30 |
-
-![Airship fuel tank recipe](https://media.forgecdn.net/attachments/2024/651/airship_fuel_tank_craft-png.png)
-
-| Fuel tank (6 seconds) | Quantity |
-| --- | --- |
-| Iron bar | 36 |
-| Copper bar | 16 |
-| Cobalt bar | 12 |
-| Heavy leather | 6 |
-
-![Airship burner outlet recipe](https://media.forgecdn.net/attachments/2024/649/airship_burner_outlet_craft-png.png)
-
-| Burner outlet (5 seconds) | Quantity |
-| --- | --- |
-| Iron bar | 36 |
-| Cobalt bar | 18 |
-| Thorium bar | 12 |
-| Fire essence | 12 |
-
-The crate takes 5 seconds. The airship carries all its workbenches, so you bring one of each as an item.
-
-![Airship crate recipe](https://media.forgecdn.net/attachments/2024/626/airship_crate_craft-png.png)
+The airship needs a tier 3 workbench and a single recipe: its crate already includes the engine, the fuel tank and the two burner outlets. It uses late game materials, including fire essence, which only drops as loot. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
 
 | Airship crate | Quantity |
 | --- | --- |
-| Airship engine | 1 |
-| Airship fuel tank | 1 |
-| Airship burner outlet | 2 |
+| Iron bar | 200 |
+| Thorium bar | 60 |
+| Adamantite bar | 40 |
+| Cobalt bar | 48 |
+| Copper bar | 16 |
+| Charcoal | 60 |
+| Fire essence | 54 |
+| Heavy leather | 6 |
 | Basic workbench | 1 |
 | Furnace | 2 |
 | Campfire, cooking bench, farming bench, furniture bench, tannery, salvage bench, armour bench, weapon bench, alchemy bench, arcane bench | 1 of each |
 | White wool block | 750 |
 | Softwood planks | 90 |
-| Iron bar | 20 |
+
+### Balloon station
+
+![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
+
+The Balloon station crate sets up stairs up to a raised stone walkway, a landing pad at its end next to the boarding steps, a hut and a station master. Stations are public: every station in the world is a destination for every player. An operator decides whether its recipe exists on the server (see Commands). When it is on, everyone learns it and can craft the crate. When it is off, only the crate from creative mode works, and only an operator can place it.
+
+![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
+
+| Item | Workbench tier | Time |
+| --- | --- | --- |
+| Balloon station crate | 3 | 3 s |
+
+The crate is made from the raw materials of the station itself. Any kind of stone or cobblestone counts for the stone, and any kind of log for the wood.
+
+![Balloon Station crate recipe](https://media.forgecdn.net/attachments/2040/89/balloon_station_crate_craft-png.png)
+
+| Balloon station crate | Quantity |
+| --- | --- |
+| Stone (any) | 800 |
+| Log (any) | 48 |
+| Red wool block | 8 |
+| White wool block | 8 |
+| Iron bar | 12 |
+| Charcoal | 8 |
 
 ### Space needed
 
-Each structure needs this much free room (width x height x length, in blocks). Grass and flowers are fine, they get replaced.
+Each structure needs this much free room (width x height x length, in blocks). Grass and flowers are fine, they get replaced. No crate can be placed under water.
 
 | Structure | Free space |
 | --- | --- |
@@ -189,12 +159,13 @@ Each structure needs this much free room (width x height x length, in blocks). G
 | Large balloon | 25 x 37 x 25 |
 | Animal transport balloon | 23 x 41 x 23 |
 | Cloudwork airship | 11 x 17 x 31 |
+| Balloon station | about 25 x 11 x 17, with the landing pad ahead of you. At least 64 blocks from another station |
 
 The airship appears one block above the ground.
 
 ## Setting up and packing away
 
-Hold the crate and use the secondary click (usually right click) on the ground a few blocks in front of you. The structure appears facing you.
+Hold the crate and use the secondary click (usually right click) on the ground a few blocks in front of you. While you hold the crate, a preview shows where the structure will go and which way it will face. The structure appears facing you.
 
 ### Tents
 
@@ -211,6 +182,31 @@ Hold the crate and use the secondary click (usually right click) on the ground a
 - The crate is used up when the vehicle appears.
 - Once placed, balloons and the airship are locked: their blocks cannot be broken and nothing can be built on them. The burner, the chain, the chests, the seats and the workbenches still work.
 - A balloon cannot go back into its crate. An operator can remove one with a command and gets the crate back.
+
+## Travelling between stations
+
+Balloon stations are for travelling without piloting or refuelling anything.
+
+When you set up a station, a window asks for its name (3 to 24 characters, each name used once). If you close it, the station is called "Station N". A tree or a real bump in the terrain refuses the placement, and the message names the block in the way and its position. The stone path replaces the ground.
+
+1. Walk up to the station master in the hut and use him. He looks like a player and always faces the foot of the stairs. A window shows the state of the pad, the departures already planned, and the other stations of the world sorted by name, with their direction, distance in blocks and estimated flight time.
+2. Click a destination. It joins the queue of the station (five destinations at most, the same one only once). Everyone within 20 blocks of the station is told.
+3. A balloon appears above the landing pad, comes down and lands. A message tells you it is at the dock, with a countdown of thirty seconds and a reminder every ten seconds.
+4. Climb into the basket and sit on one of the 12 stools before the countdown ends. Players left outside stay on the pad. If the balloon is full, the others wait for the next one.
+5. At the end of the countdown the balloon takes off with the people on board, flies in a straight line high above the land and climbs over anything in its way.
+6. During the trip you see the world from your seat, looking towards the destination, a little to the outside of your seat. If you were already seated when the balloon left, you keep the direction you were looking at. The ride is smooth, but you cannot look around while you travel. Other players see you as a seated mannequin with your skin. The normal view comes back when you arrive.
+7. At the destination it comes down, sets you on the boarding platform and shows the name of the station in the middle of the screen. The balloon waits five seconds on the pad, then rises and disappears. Two balloons on the same pad are kept ten seconds apart.
+
+Good to know:
+
+- Only one player at a time can talk to the station master. If he is busy, wait a moment.
+- The braziers of the station do not burn and cannot be put out.
+- An operator who removes a station gets the crate back, and the holes left in the ground are filled.
+- If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
+- With nobody on board, the balloon leaves empty and the destination leaves the queue.
+- If a station is removed while you travel, the balloon takes you to the station you left, or to the nearest one. With no station left it lands on the ground.
+- If you leave the game during a trip, you are put on the boarding platform of the destination when you come back.
+- If the server stops during a trip, no balloon is left in the sky and everyone is put on the destination platform.
 
 ## Flying a hot air balloon
 
@@ -235,11 +231,11 @@ The flame roars when you climb. At night, the balloon lights up around you. Mess
 
 To land, use the chain again (it is above your head). The balloon settles where it is, on the ground or in mid air. You can then walk around the basket, refuel, and pull the chain to leave again. A balloon left in mid air keeps burning its fuel and comes down by itself when it runs out.
 
-Balloons stop at the surface of water and lava, so you never sink.
+Balloons stop at the surface of water and lava, so you never sink. The ladders fold away in flight. The large balloon has a candle on one side of the basket, and it stays lit in flight.
 
 ### Travelling together
 
-- Players standing in the basket when you take off are seated and travel with you. They are set down next to their seat on landing.
+- Players standing in the basket when you take off are seated and travel with you. They see the world from their seat, in the direction they were looking if they were already seated, otherwise towards the inside of the basket, and cannot look around. Others see them as seated mannequins, and see the pilot as a standing mannequin in the basket. They are set down next to their seat on landing.
 - The large balloon carries the pilot and 4 friends, the animal transport balloon the pilot and one friend, and the small balloon the pilot alone.
 - Chests and the burner keep their contents during the flight. No need to empty them.
 
@@ -254,6 +250,7 @@ The animal transport balloon has an iron cage hanging from a chain under its bas
 - The cage lever lowers the cage while the balloon hovers, and raises it back. Pull it again to stop the cage halfway.
 - The gate lever opens and closes the front of the cage. It only opens when the cage floor rests on the ground, so an animal never falls.
 - The balloon cannot take off while the cage is lowered or open.
+- A balloon left hovering with its cage lowered burns fuel like any other. If it runs dry while the cage rests on the ground, it comes down onto the cage and the animals stay put.
 
 Catching is a job for two. The pilot flies over the animal, lowers the cage to the ground and opens it. The other player lures the animal in, and the pilot closes the cage. Up to 3 animals fit in the cage. They stay calm and safe in there for the whole trip, even if you leave the game, and walk out when you open the cage again.
 
@@ -290,7 +287,7 @@ Do not stand in the cage or on its roof while it rises.
 - The ship floats without fuel. It only burns fuel while you move or turn. It turns towards where you fly, and when you stop it turns to face where you look.
 - The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
 - Use the helm again to land. The ship lines up and settles in blocks.
-- Friends on board at take-off are seated on the stools and benches, up to 15 of them, and set down on landing.
+- Friends on board at take-off are seated on the stools and benches, up to 15 of them, and set down on landing. They see the world from their seat in a fixed horizontal direction and cannot look around. The view does not turn with the ship. Others see them as seated mannequins, and see the pilot standing at the helm.
 - Workbench upgrades and chest contents travel with you.
 
 ## Good to know
@@ -310,5 +307,11 @@ Players need no command: the chain and the helm do everything. The `/orbishorizo
 | `/orbishorizon balloon land` | Sets your balloon down where it is. |
 | `/orbishorizon balloon despawn` | Removes the nearest balloon within 48 blocks, placed or flying. Its contents drop to the ground, people on board are set on the ground, and you get its crate. |
 | `/orbishorizon airship takeoff`, `land`, `despawn` | The same for the airship. |
+| `/orbishorizon station list` | Lists the stations of the world with their position and queue. |
+| `/orbishorizon station tp <name>` | Teleports you to the boarding platform of a station. Write spaces as `_`. Names are suggested while you type. |
+| `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
+| `/orbishorizon station recipe on\|off\|show` | Turns the crate recipe on or off for the whole server, or shows its state. It is off by default. |
+| `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Bring back the old way of holding passengers on their seat, instead of the seat view. |
+| `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
 
-Other `/orbishorizon` commands (`debug`, `cage`, `tune`, `render` and a few more) are used to test and tune the mod. You should not need them.
+Other `/orbishorizon` commands (`debug`, `cage`, `tune`, `render`, `station debug` and a few more) are used to test and tune the mod. You should not need them.
