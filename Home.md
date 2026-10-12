@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-The mod is still in development, and more gear is on the way.
+The mod is still in development, and more gear is on the way. Version 1.6 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 ## Crafting
 
@@ -247,7 +247,7 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 
 The animal transport balloon has an iron cage hanging from a chain under its basket, and two levers in the basket.
 
-- The cage lever lowers the cage while the balloon hovers, and raises it back. Pull it again to stop the cage halfway.
+- The cage lever lowers the cage while the balloon hovers, and raises it back. Pull it again to stop the cage halfway. The gate must be closed for the cage to move.
 - The gate lever opens and closes the front of the cage. It only opens when the cage floor rests on the ground, so an animal never falls.
 - The balloon cannot take off while the cage is lowered or open.
 - A balloon left hovering with its cage lowered burns fuel like any other. If it runs dry while the cage rests on the ground, it comes down onto the cage and the animals stay put.
