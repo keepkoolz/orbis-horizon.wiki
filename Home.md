@@ -303,6 +303,8 @@ Do not stand in the cage or on its roof while it rises.
 
 ## Your vehicles on the map
 
+![Icons on the map](https://media.forgecdn.net/attachments/2055/834/icons_on_the_map-png.png)
+
 Every hot air balloon, airship and tent you set up shows on your world map with its own small icon and the name of its type, for example "Small hot air balloon" or "Large tent". The icon follows the vehicle when it flies, and it stays at its new place after you land. Other players do not see it unless you share it from the menu of its icon, and then they read "<type> of <your name>". The one who set up the crate owns the vehicle for good: a friend who pilots it does not get it on their own map.
 
 To let everyone in the world see one of your vehicles or tents, open the world map, pick its icon and choose Share. Choose Stop sharing to hide it again. Only the owner can do this. Stations and the balloons of the public transport are not part of this: stations are always on the map.
