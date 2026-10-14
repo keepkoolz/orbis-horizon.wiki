@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-The mod is still in development, and more gear is on the way. Version 1.6 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+The mod is still in development, and more gear is on the way. Version 1.7 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 ## Crafting
 
@@ -194,13 +194,14 @@ When you set up a station, a window asks for its name (3 to 24 characters, each 
 3. A balloon appears above the landing pad, comes down and lands. A message tells you it is at the dock, with a countdown of thirty seconds and a reminder every ten seconds.
 4. Climb into the basket and sit on one of the 12 stools before the countdown ends. Players left outside stay on the pad. If the balloon is full, the others wait for the next one.
 5. At the end of the countdown the balloon takes off with the people on board, flies in a straight line high above the land and climbs over anything in its way.
-6. During the trip you see the world from your seat, looking towards the destination, a little to the outside of your seat. If you were already seated when the balloon left, you keep the direction you were looking at. The ride is smooth, but you cannot look around while you travel. Other players see you as a seated mannequin with your skin. The normal view comes back when you arrive.
+6. During the trip you see the balloon from the outside, from behind and a little above, so you can watch it fly. The ride is smooth, but you cannot look around while you travel. You and the other players see you as a seated mannequin with your skin. The normal view comes back when you arrive.
 7. At the destination it comes down, sets you on the boarding platform and shows the name of the station in the middle of the screen. The balloon waits five seconds on the pad, then rises and disappears. Two balloons on the same pad are kept ten seconds apart.
 
 Good to know:
 
 - Only one player at a time can talk to the station master. If he is busy, wait a moment.
 - The braziers of the station do not burn and cannot be put out.
+- Every station of the world appears on the world map with a balloon icon and its name, once you have explored that part of the map. Select a station on the map to highlight it and follow it with the compass.
 - An operator who removes a station gets the crate back, and the holes left in the ground are filled.
 - If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
 - With nobody on board, the balloon leaves empty and the destination leaves the queue.
@@ -235,8 +236,10 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 
 ### Travelling together
 
-- Players standing in the basket when you take off are seated and travel with you. They see the world from their seat, in the direction they were looking if they were already seated, otherwise towards the inside of the basket, and cannot look around. Others see them as seated mannequins, and see the pilot as a standing mannequin in the basket. They are set down next to their seat on landing.
+- Players standing in the basket when you take off are seated and travel with you. They see the balloon from the outside, from behind and a little above, and cannot look around. Everybody sees them as seated mannequins, and see the pilot as a standing mannequin in the basket. They are set down next to their seat on landing.
 - The large balloon carries the pilot and 4 friends, the animal transport balloon the pilot and one friend, and the small balloon the pilot alone.
+- Passengers are safe while they travel. They cannot be hurt and monsters do not notice them. The pilot is not protected, so keep an eye out.
+- If the pilot dies, the balloon is set down where it is, even in mid-air, and the passengers are freed in the basket. One of them can pull the chain to take the pilot's place and carry on. If there is no room to set it down, it comes down by itself with everybody seated.
 - Chests and the burner keep their contents during the flight. No need to empty them.
 
 ### When the fuel runs out
@@ -288,6 +291,7 @@ Do not stand in the cage or on its roof while it rises.
 - The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
 - Use the helm again to land. The ship lines up and settles in blocks.
 - Friends on board at take-off are seated on the stools and benches, up to 15 of them, and set down on landing. They see the world from their seat in a fixed horizontal direction and cannot look around. The view does not turn with the ship. Others see them as seated mannequins, and see the pilot standing at the helm.
+- Passengers are safe on board, like in a balloon. If the pilot dies, the ship is set down where it is and the passengers are freed on the deck. One of them can use the helm to take off again.
 - Workbench upgrades and chest contents travel with you.
 
 ## Good to know
@@ -297,9 +301,17 @@ Do not stand in the cage or on its roof while it rises.
 - Changing game mode in flight makes you leave the vehicle, which is set down where it is.
 - Other players see your balloon or airship fly by, flames and lights included. Only the pilot can land it.
 
+## Your vehicles on the map
+
+Every hot air balloon, airship and tent you set up shows on your world map with its own small icon and the name of its type, for example "Small hot air balloon" or "Large tent". The icon follows the vehicle when it flies, and it stays at its new place after you land. Other players do not see it unless you share it from the menu of its icon, and then they read "<type> of <your name>". The one who set up the crate owns the vehicle for good: a friend who pilots it does not get it on their own map.
+
+To let everyone in the world see one of your vehicles or tents, open the world map, pick its icon and choose Share. Choose Stop sharing to hide it again. Only the owner can do this. Stations and the balloons of the public transport are not part of this: stations are always on the map.
+
+A balloon you set up before this was added has no owner yet. It gets one, the pilot, the next time it lands.
+
 ## Commands
 
-Players need no command: the chain and the helm do everything. The `/orbishorizon` commands are for operators. In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
+Players need no command: the chain and the helm do everything. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
 
 | Command | What it does |
 | --- | --- |
@@ -311,7 +323,9 @@ Players need no command: the chain and the helm do everything. The `/orbishorizo
 | `/orbishorizon station tp <name>` | Teleports you to the boarding platform of a station. Write spaces as `_`. Names are suggested while you type. |
 | `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
 | `/orbishorizon station recipe on\|off\|show` | Turns the crate recipe on or off for the whole server, or shows its state. It is off by default. |
+| `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
 | `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Bring back the old way of holding passengers on their seat, instead of the seat view. |
 | `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
+| `/orbishorizon passengers protect full\|damage\|off` | Chooses how passengers are protected: `full` stops damage and hides them from monsters (default), `damage` only stops damage, `off` turns the protection off. It applies to the next boarding. |
 
 Other `/orbishorizon` commands (`debug`, `cage`, `tune`, `render`, `station debug` and a few more) are used to test and tune the mod. You should not need them.
