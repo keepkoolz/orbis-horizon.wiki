@@ -211,8 +211,9 @@ Good to know:
 - If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
 - With nobody on board, the balloon leaves empty and the destination leaves the queue.
 - If a station is removed while you travel, the balloon takes you to the station you left, or to the nearest one. With no station left it lands on the ground.
-- If you leave the game during a trip, you are put on the boarding platform of the destination when you come back.
-- If the server stops during a trip, no balloon is left in the sky and everyone is put on the destination platform.
+- If you leave the game during a trip, you are put back on the boarding platform of the station you left when you come back. Logging out is no shortcut to the destination.
+- If the server stops during a trip, no balloon is left in the sky and everyone is put back on the boarding platform of the departure station.
+- A passenger of a balloon or airship flown by someone else who leaves the game during the flight is put back where they boarded.
 
 ## Flying a hot air balloon
 
