@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-The mod is still in development, and more gear is on the way. Version 1.7 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+The mod is still in development, and more gear is on the way. Version 1.8 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 ## Crafting
 
@@ -156,12 +156,16 @@ Each structure needs this much free room (width x height x length, in blocks). G
 | Structure | Free space |
 | --- | --- |
 | Small balloon | 7 x 14 x 7 |
+| Small tent | 7 x 2 x 5, with its chest outside |
+| Large tent | 7 x 4 x 8 |
 | Large balloon | 25 x 37 x 25 |
 | Animal transport balloon | 23 x 41 x 23 |
 | Cloudwork airship | 11 x 17 x 31 |
 | Balloon station | about 25 x 11 x 17, with the landing pad ahead of you. At least 64 blocks from another station |
 
 The airship appears one block above the ground.
+
+You cannot set up a balloon, an airship or a tent close to a station's landing pad. The message names the station. You can only own one airship at a time, so a second airship crate is refused while the first one is on the ground or in flight.
 
 ## Setting up and packing away
 
@@ -172,7 +176,8 @@ Hold the crate and use the secondary click (usually right click) on the ground a
 - The tent opens towards you, campfire on your side. If a tree, a rock or a wall is in the way, a message tells you and you keep the crate.
 - The crate in your hand becomes an empty crate. When you want to leave, use it on the tent and the tent packs itself away.
 - Only the player who set up the tent, or an operator, can pack it.
-- Anything left in the campfire or the chests drops to the ground when you pack, so empty them first.
+- What you left in the campfire and the chests stays with the tent. It goes into the full crate when you pack, and comes back into the same chests and campfire when you set the crate up again, wherever that is.
+- The Small Tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the crate like the rest.
 - Each tent has its own empty crate. The Small Tent crate does not fit the Large Tent.
 - In the Small Tent, when you get out of bed or wake up in the morning, you step out by the entrance. If the bed is your respawn point, you come back there too.
 - The ladders at the entrance of the Large Tent are decoration. You cannot climb them.
@@ -232,6 +237,8 @@ The flame roars when you climb. At night, the balloon lights up around you. Mess
 
 To land, use the chain again (it is above your head). The balloon settles where it is, on the ground or in mid air. You can then walk around the basket, refuel, and pull the chain to leave again. A balloon left in mid air keeps burning its fuel and comes down by itself when it runs out.
 
+You cannot choose to land close to a station's landing pad, the vehicle keeps flying and you set down further away. If the fuel runs out or the pilot dies there, the vehicle is still set down safely.
+
 Balloons stop at the surface of water and lava, so you never sink. The ladders fold away in flight. The large balloon has a candle on one side of the basket, and it stays lit in flight.
 
 ### Travelling together
@@ -240,6 +247,7 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 - The large balloon carries the pilot and 4 friends, the animal transport balloon the pilot and one friend, and the small balloon the pilot alone.
 - Passengers are safe while they travel. They cannot be hurt and monsters do not notice them. The pilot is not protected, so keep an eye out.
 - If the pilot dies, the balloon is set down where it is, even in mid-air, and the passengers are freed in the basket. One of them can pull the chain to take the pilot's place and carry on. If there is no room to set it down, it comes down by itself with everybody seated.
+- Passengers can jump. Take a glider in hand while you fly as a passenger and wait a moment: a countdown appears in the middle of the screen. When it ends you drop out under the vehicle with the glider still in your hand, and you click to open it and glide. Switch to another item during the countdown to cancel. The pilot cannot jump, set the vehicle down first. The vehicle flies on without you.
 - Chests and the burner keep their contents during the flight. No need to empty them.
 
 ### When the fuel runs out
@@ -285,19 +293,48 @@ Do not stand in the cage or on its roof while it rises.
 ![Airship fuel tank interface](https://media.forgecdn.net/attachments/2019/504/airship_fuel_tank_interface-png.png)
 
 - The fuel tank is the pipe between the two furnaces. Fill it with wood or charcoal. The engine below glows while there is fuel.
-- Empty the workbenches and furnaces on board before leaving.
+- You do not need to empty the workbenches and furnaces on board: what is inside them (furnaces, campfire, tannery and salvage bench) stays there during the flight and is put back when you land, like the chests. Cooking and other work in progress pauses while you fly.
 - Stand at the pilot spot at the bow and use the helm (the window in front of you) to take off.
 - The ship floats without fuel. It only burns fuel while you move or turn. It turns towards where you fly, and when you stop it turns to face where you look.
 - The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
 - Use the helm again to land. The ship lines up and settles in blocks.
-- Friends on board at take-off are seated on the stools and benches, up to 15 of them, and set down on landing. They see the world from their seat in a fixed horizontal direction and cannot look around. The view does not turn with the ship. Others see them as seated mannequins, and see the pilot standing at the helm.
+- Friends on board at take-off are seated on the stools and benches, up to 15 of them (14 if you have a pilot), and set down on landing. They see the airship from the outside, from behind its movement and a little above, like balloon passengers, and cannot look around. Others see them as seated mannequins, and see the pilot standing at the helm.
 - Passengers are safe on board, like in a balloon. If the pilot dies, the ship is set down where it is and the passengers are freed on the deck. One of them can use the helm to take off again.
-- Workbench upgrades and chest contents travel with you.
+- Passengers can jump with a glider the same way as in a balloon.
+- Workbench upgrades and the contents of chests and workbenches travel with you.
+
+### Hiring a pilot
+
+- A pilot looks after the helm for you. Buy a pilot contract from the stationmaster of any balloon station: the Hire a pilot button in his window costs 30 gold bars, 20 silver bars and 10 concentrated life essences.
+- Use the contract on the helm of your own landed airship. The contract is used up and your pilot appears at the helm. Each airship has one pilot, and only its captain can hire one.
+- Talk to your pilot to give orders. Tell the pilot "I take the helm" and the pilot walks through the cabin door to the stool and sits there, so you can fly. Ask the pilot to "Take the helm back" and the pilot walks back to the helm. Nobody else gives orders to your pilot.
+- While the pilot holds the helm, or has not sat down yet, the helm refuses to take off and tells you why. You take off with the pilot seated on the stool.
+- The stool of the pilot is no passenger seat, so a ship with a pilot carries the captain and 14 passengers. During the flight the pilot is shown as a seated mannequin on the stool, and sits down for real once you land.
+- If you remove the airship with the admin command, the pilot goes with it and no contract is given back.
+- If your pilot ever gets stuck, stand within 48 blocks of the airship and type `/orbishorizon airship pilot reset`. The captain (or an admin) can use it: the pilot is put back at their post. A pilot that cannot reach a post also puts itself back there after a short while.
+
+### Going on a trip with your pilot
+
+- You can also pick a destination on the chart on the desk in the cabin, without talking to the pilot. If the pilot is at the helm, you leave right away. If the pilot is on the stool, they walk to the helm first and then you are off. Only the captain can use the chart, and it needs a pilot.
+- Talk to your pilot at the helm and pick Take us to.... The window lists your map markers (your own and those shared with the world) first, then the balloon stations, nearest first. Nothing closer than 32 blocks is offered.
+- You need a free slot in your action bar, because the pilot hands you the captain's map. Other players on board take the 15 seats. You sit in the captain's chair.
+- The pilot flies the airship alone, climbs over obstacles and burns fuel like a pilot would. It sets down in the air above your marker, or 70 blocks from the pad of a station, on the side you come from. It avoids setting down inside the protected area of a station, but after 10 refused landings it may set down where it is, possibly inside one.
+- To stop on the way, select the captain's map. A countdown 3, 2, 1 shows, then the pilot stops and lands where the airship is. Change item to cancel. The map disappears at the end of every trip, and you cannot place it. If you drop it, it is deleted.
+- The pilot also stops by himself when the fuel runs out or when the way is blocked. If you die, leave the game, jump off with a glider or change game mode, the airship is set down where it is.
+
+### Calling your airship to a station
+
+- If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if it is already in the air, if a recall is already under way or if the quay is busy.
+- You have one minute to climb the ladder. Anyone who is still on the ladder when the airship takes off is lifted onto the deck and comes along. Departure is announced at 30 and 10 seconds.
+- You can leave early: give the pilot a destination order or take the helm yourself.
+- When the minute is over, with you aboard and the pilot at the helm, the pilot asks where to go. Pick a destination, or close the window and the airship moves away. If you are not aboard, the airship also moves about 70 blocks from the station and waits for you in the air there, so the quay is free again. Its pilot is back at the helm when it stops.
+- Nothing lands above the station. If the station is removed the airship sets down where it is, and after a server restart a ship that was flying in is put down at its waiting spot away from the station, and one that was waiting above the station leaves at once for that spot. Players who were offline aboard are put on the quay when they come back.
 
 ## Good to know
 
 - If the pilot leaves the game or dies during a flight, the vehicle comes down safely by itself.
 - Vehicles stop at the height limit of the world.
+- A station keeps its landing pad clear: you cannot set up or choose to land a vehicle close to it.
 - Changing game mode in flight makes you leave the vehicle, which is set down where it is.
 - Other players see your balloon or airship fly by, flames and lights included. Only the pilot can land it.
 
@@ -325,8 +362,8 @@ Players need no command: the chain and the helm do everything. The `/orbishorizo
 | `/orbishorizon station tp <name>` | Teleports you to the boarding platform of a station. Write spaces as `_`. Names are suggested while you type. |
 | `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
 | `/orbishorizon station recipe on\|off\|show` | Turns the crate recipe on or off for the whole server, or shows its state. It is off by default. |
-| `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
-| `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Bring back the old way of holding passengers on their seat, instead of the seat view. |
+| `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon and airship passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
+| `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Bring back the old way of holding passengers on their seat, instead of the outside view. |
 | `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
 | `/orbishorizon passengers protect full\|damage\|off` | Chooses how passengers are protected: `full` stops damage and hides them from monsters (default), `damage` only stops damage, `off` turns the protection off. It applies to the next boarding. |
 
