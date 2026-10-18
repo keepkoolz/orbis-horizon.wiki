@@ -323,10 +323,21 @@ Do not stand in the cage or on its roof while it rises.
 - To stop on the way, select the captain's map. A countdown 3, 2, 1 shows, then the pilot stops and lands where the airship is. Change item to cancel. The map disappears at the end of every trip, and you cannot place it. If you drop it, it is deleted.
 - The pilot also stops by himself when the fuel runs out or when the way is blocked. If you die, leave the game, jump off with a glider or change game mode, the airship is set down where it is.
 
+### Rope ladders
+
+- A landed airship has a rope ladder on each side, next to the gates. Two levers, one beside each gate, lower and raise it. Anyone on board can use them, only while the airship is parked in blocks.
+- The ladder comes down one rung every quarter of a second, up to 48 rungs. It stops above the first block or liquid it meets, so it can hang in the air if the ground is far.
+- The lever is down while the ladder is down or lowering. Pull it again while the ladder moves to reverse it.
+- If you are climbing when the ladder rises, you can finish the climb if you are above the rung that goes away. If the rope catches you, you are set on the ground without harm.
+- Before the airship takes off, the ladders rise first, then the airship leaves by itself. Asking again while they rise only shows a message, and the levers are refused until it has left.
+- An airship set up before this version has wooden rungs and no levers. It gets the rope ladders and levers when it lands next.
+- The gate above each ladder opens by itself when the ladder is fully down and closes when it is fully up. A gate you opened by hand is left alone.
+- If you jump off with a glider or die during a trip with your pilot, the airship goes down until the bottom of the ladder on your side is at most 30 blocks above the ground, lands in blocks and lowers only that ladder. The passengers still on board hear the pilot say so.
+
 ### Calling your airship to a station
 
-- If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if it is already in the air, if a recall is already under way or if the quay is busy.
-- You have one minute to climb the ladder. Anyone who is still on the ladder when the airship takes off is lifted onto the deck and comes along. Departure is announced at 30 and 10 seconds.
+- If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a rope ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if it is already in the air, if a recall is already under way or if the quay is busy.
+- The ladder comes down rung by rung, and the minute starts when it touches the bottom. Anyone who is still on the ladder when the airship leaves is set on the ground. Departure is announced at 30 and 10 seconds.
 - You can leave early: give the pilot a destination order or take the helm yourself.
 - When the minute is over, with you aboard and the pilot at the helm, the pilot asks where to go. Pick a destination, or close the window and the airship moves away. If you are not aboard, the airship also moves about 70 blocks from the station and waits for you in the air there, so the quay is free again. Its pilot is back at the helm when it stops.
 - Nothing lands above the station. If the station is removed the airship sets down where it is, and after a server restart a ship that was flying in is put down at its waiting spot away from the station, and one that was waiting above the station leaves at once for that spot. Players who were offline aboard are put on the quay when they come back.
