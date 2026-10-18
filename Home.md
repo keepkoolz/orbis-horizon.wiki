@@ -1,14 +1,14 @@
-![Orbis Horizon](https://github.com/keepkoolz/orbis-horizon/raw/main/images/orbis-horizon-header-3.jpg)
+![Orbis Horizon](https://github.com/keepkoolz/orbis-horizon/raw/main/images/logo/orbis-horizon-header-3.jpg)
 
 This page walks you through the mod in game, from your first tent to your first flight.
 
 ## About the mod
 
-Orbis Horizon is about setting off. You craft your gear, carry it in a crate and set it up wherever you stop: a tent for the night, a balloon to see what lies beyond the hills, an airship for the long journeys.
+Orbis Horizon is about setting off. You craft your gear, carry it in a crate or a pack and set it up wherever you stop: a tent for the night, a balloon to see what lies beyond the hills, an airship for the long journeys.
 
-![A deployed Small Tent](https://media.forgecdn.net/attachments/2010/525/deployed_little_tent-png.png)
+![A deployed Small tent](https://media.forgecdn.net/attachments/2010/525/deployed_little_tent-png.png)
 
-The Small Tent is the first thing you can make. It gives you a bed, a campfire, a stool and a lantern wherever you stop. The Large Tent is a base camp for two, with chests for what you bring back.
+The sleeping bag is the first thing you can make, a straw bed and a lit brazier for one night. Mind the brazier, it burns if you walk into it. The Small tent comes next. It gives you a bed, a campfire, a stool and a lantern wherever you stop. The Large tent is a base camp for two, with chests for what you bring back.
 
 ![A deployed hot air balloon](https://media.forgecdn.net/attachments/2010/526/deployed_small_balloon-png.png)
 
@@ -24,40 +24,66 @@ The mod is still in development, and more gear is on the way. Version 1.8 needs 
 
 Everything is crafted at the basic workbench, in the Tinkering tab. The recipes are listed from the easiest to the hardest. Quantities may change in a later version.
 
-### Small Tent
+### Camp packs
 
-The Small Tent needs a tier 1 workbench, so a freshly built one is enough.
+Tents now come in camp packs, a leather backpack that you carry. The three packs are a chain: each one is an upgrade of the one before, and an upgrade keeps what was inside. All three are crafted at the basic workbench.
 
-![Small Tent crate recipe](https://media.forgecdn.net/attachments/2010/540/small_tent_crate_craft-png.png)
+#### Sleeping bag
+
+![A sleeping bag set up, with its pack on the ground](https://github.com/keepkoolz/orbis-horizon/raw/main/images/sleepingbag_with_backpack.png)
+
+The sleeping bag needs a tier 1 workbench. It gives you a straw bed and a little fire for one night.
 
 | Ingredient | Quantity |
 | --- | --- |
+| Crude bed | 1 |
+| Fibre | 20 |
+| Light hide | 6 |
+| Stick | 10 |
+
+Crafting takes 3 seconds.
+
+![Sleeping bag recipe](https://github.com/keepkoolz/orbis-horizon/raw/main/images/sleepingbag_backpack_craft.png)
+
+#### Small tent
+
+![A Small tent set up, with its pack at the entrance](https://github.com/keepkoolz/orbis-horizon/raw/main/images/small_tent_with_backpack.png)
+
+The Small tent needs a tier 2 workbench and a sleeping bag.
+
+| Ingredient | Quantity |
+| --- | --- |
+| Sleeping bag | 1 |
 | Fibre | 40 |
 | Medium hide | 10 |
 | Stick | 20 |
 | Campfire | 1 |
-| Crude bed | 1 |
+| Small crude chest | 1 |
 
-Crafting takes 3 seconds and gives one Small Tent crate. The campfire and the bed are game items that you craft beforehand.
+Crafting takes 3 seconds.
 
-### Large Tent
+![Small tent pack recipe](https://github.com/keepkoolz/orbis-horizon/raw/main/images/small_tent_backpack_craft.png)
 
-![A deployed Large Tent](https://media.forgecdn.net/attachments/2010/538/deployed_large_tent-png.png)
+#### Large tent
 
-The Large Tent needs a tier 2 workbench.
+![A Large tent set up, with its pack at the entrance](https://github.com/keepkoolz/orbis-horizon/raw/main/images/large_tent_with_backpack.png)
 
-![Large Tent crate recipe](https://media.forgecdn.net/attachments/2010/544/large_tent_crate_craft-png.png)
+The Large tent needs a tier 3 workbench and a Small tent pack.
 
 | Ingredient | Quantity |
 | --- | --- |
-| Fibre | 80 |
-| Medium hide | 20 |
-| Stick | 30 |
-| Campfire | 1 |
-| Crude bed | 2 |
-| Small crude chest | 2 |
+| Small tent pack | 1 |
+| Fibre | 60 |
+| Medium hide | 15 |
+| Stick | 20 |
+| Crude bed | 1 |
+| Small crude chest | 1 |
 
-Crafting takes 4 seconds and gives one Large Tent crate. The campfire, the beds and the chests are game items that you craft beforehand.
+Crafting takes 3 seconds. The campfire, the beds and the chests are game items that you craft beforehand.
+
+![Large tent pack recipe](https://github.com/keepkoolz/orbis-horizon/raw/main/images/large_tent_backpack_craft.png)
+
+When you upgrade, keep the lower pack on you (in your bar, your bag or your backpack, not in a chest). Its contents move into the new pack, and a Small tent chest and campfire move into the matching Large tent ones. Carry only one lower pack that has things inside, or the craft is refused. In creative mode, nothing is moved.
 
 ### Hot air balloons
 
@@ -156,6 +182,7 @@ Each structure needs this much free room (width x height x length, in blocks). G
 | Structure | Free space |
 | --- | --- |
 | Small balloon | 7 x 14 x 7 |
+| Sleeping bag | about 3 x 2 x 3 |
 | Small tent | 7 x 2 x 5, with its chest outside |
 | Large tent | 7 x 4 x 8 |
 | Large balloon | 25 x 37 x 25 |
@@ -171,16 +198,23 @@ You cannot set up a balloon, an airship or a tent close to a station's landing p
 
 Hold the crate and use the secondary click (usually right click) on the ground a few blocks in front of you. While you hold the crate, a preview shows where the structure will go and which way it will face. The structure appears facing you.
 
-### Tents
+### Camps
 
-- The tent opens towards you, campfire on your side. If a tree, a rock or a wall is in the way, a message tells you and you keep the crate.
-- The crate in your hand becomes an empty crate. When you want to leave, use it on the tent and the tent packs itself away.
-- Only the player who set up the tent, or an operator, can pack it.
-- What you left in the campfire and the chests stays with the tent. It goes into the full crate when you pack, and comes back into the same chests and campfire when you set the crate up again, wherever that is.
-- The Small Tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the crate like the rest.
-- Each tent has its own empty crate. The Small Tent crate does not fit the Large Tent.
-- In the Small Tent, when you get out of bed or wake up in the morning, you step out by the entrance. If the bed is your respawn point, you come back there too.
-- The ladders at the entrance of the Large Tent are decoration. You cannot climb them.
+![A camp pack worn on the back](https://github.com/keepkoolz/orbis-horizon/raw/main/images/backpack_view.png)
+
+- Hold a camp pack and right-click the ground. The camp appears in front of you and the pack leaves your hand. If a tree, a rock or a wall is in the way, a message tells you and you keep the pack. The camp shows a little pack on the ground, at the entrance (at the head of the bed for the sleeping bag).
+- When you want to leave, use the pack on the ground. The camp packs itself away and the pack comes back to you, or falls at your feet if your inventory is full.
+- Only the player who set up the camp, or an operator, can pack it.
+- What you left in the campfire and the chests stays with the camp. It goes into the pack when you pack, and comes back into the same chests and campfire when you set the pack up again, wherever that is.
+- A camping pack cannot be put in the chest of a tent, whether it is full or empty. If one ends up there anyway, it falls on the ground when you pack the tent.
+- The sleeping bag packs itself when you wake up after a full night. If you get up early, die or leave the game, it stays where it is until you pack it by hand.
+- The Small tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the pack like the rest.
+- Whenever you sleep in a camp, that camp becomes your camp respawn point in this world. Only one at a time, and your normal beds are not touched. Packing the camp does not remove it: you come back where you last slept. If the spot is blocked, you are moved to a free spot within 8 blocks.
+- A camp pack in your inventory shows on your back, with the colour of its level (brown, green, orange). Operators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
+- Old tent crates are converted into packs of the same level when you join a world, with their contents. Empty old crates disappear. Crates left in chests or on the ground still work (a full one sets its camp up, an empty one packs a tent and gives you the pack).
+- Tents set up before this version get a pack on the ground at their entrance. If a block is in the way, a message tells you, and `/orbishorizon camping pack` packs the nearest tent within 8 blocks if it is yours.
+- In the Small tent, when you get out of bed or wake up in the morning, you step out by the entrance.
+- The ladders at the entrance of the Large tent are decoration. You cannot climb them.
 
 ### Balloons and airship
 
@@ -306,6 +340,8 @@ Do not stand in the cage or on its roof while it rises.
 
 ### Hiring a pilot
 
+![The airship pilot at the helm](https://github.com/keepkoolz/orbis-horizon/raw/main/images/airship_pilot.png)
+
 - A pilot looks after the helm for you. Buy a pilot contract from the stationmaster of any balloon station: the Hire a pilot button in his window costs 30 gold bars, 20 silver bars and 10 concentrated life essences.
 - Use the contract on the helm of your own landed airship. The contract is used up and your pilot appears at the helm. Each airship has one pilot, and only its captain can hire one.
 - Talk to your pilot to give orders. Tell the pilot "I take the helm" and the pilot walks through the cabin door to the stool and sits there, so you can fly. Ask the pilot to "Take the helm back" and the pilot walks back to the helm. Nobody else gives orders to your pilot.
@@ -315,6 +351,8 @@ Do not stand in the cage or on its roof while it rises.
 - If your pilot ever gets stuck, stand within 48 blocks of the airship and type `/orbishorizon airship pilot reset`. The captain (or an admin) can use it: the pilot is put back at their post. A pilot that cannot reach a post also puts itself back there after a short while.
 
 ### Going on a trip with your pilot
+
+![The chart on the captain's desk](https://github.com/keepkoolz/orbis-horizon/raw/main/images/captain_map.png)
 
 - You can also pick a destination on the chart on the desk in the cabin, without talking to the pilot. If the pilot is at the helm, you leave right away. If the pilot is on the stool, they walk to the helm first and then you are off. Only the captain can use the chart, and it needs a pilot.
 - Talk to your pilot at the helm and pick Take us to.... The window lists your map markers (your own and those shared with the world) first, then the balloon stations, nearest first. Nothing closer than 32 blocks is offered.
@@ -335,6 +373,8 @@ Do not stand in the cage or on its roof while it rises.
 - If you jump off with a glider or die during a trip with your pilot, the airship goes down until the bottom of the ladder on your side is at most 30 blocks above the ground, lands in blocks and lowers only that ladder. The passengers still on board hear the pilot say so.
 
 ### Calling your airship to a station
+
+![A recalled airship above a station, its rope ladder down](https://github.com/keepkoolz/orbis-horizon/raw/main/images/airship_recall.png)
 
 - If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a rope ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if it is already in the air, if a recall is already under way or if the quay is busy.
 - The ladder comes down rung by rung, and the minute starts when it touches the bottom. Anyone who is still on the ladder when the airship leaves is set on the ground. Departure is announced at 30 and 10 seconds.
@@ -370,6 +410,8 @@ Players need no command: the chain and the helm do everything. The `/orbishorizo
 | `/orbishorizon balloon land` | Sets your balloon down where it is. |
 | `/orbishorizon balloon despawn` | Removes the nearest balloon within 48 blocks, placed or flying. Its contents drop to the ground, people on board are set on the ground, and you get its crate. |
 | `/orbishorizon airship takeoff`, `land`, `despawn` | The same for the airship. |
+| `/orbishorizon camping back on`, `off` | Shows or hides the camp pack on players' backs, for everyone. |
+| `/orbishorizon camping pack` | Anyone: packs your nearest tent within 8 blocks (for tents set up before camp packs). |
 | `/orbishorizon station list` | Lists the stations of the world with their position and queue. |
 | `/orbishorizon station tp <name>` | Teleports you to the boarding platform of a station. Write spaces as `_`. Names are suggested while you type. |
 | `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
