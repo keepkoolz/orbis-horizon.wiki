@@ -255,8 +255,6 @@ Good to know:
 
 The burner is the pipe above the chain, inside the basket. Open it with the use key.
 
-![The burner interface](https://media.forgecdn.net/attachments/2010/597/balloon_burner_interface-png.png)
-
 - It takes any fuel: planks, logs, sticks, bark, charcoal. A stack of planks keeps you in the air for a few minutes.
 - A flame lights up on the burner as soon as it has fuel.
 - Nothing burns while the balloon is on the ground. A little charcoal may appear in the output slots after a flight.
@@ -324,8 +322,6 @@ Do not stand in the cage or on its roof while it rises.
 ## Flying the airship
 
 ![Airship fuel tank access](https://media.forgecdn.net/attachments/2019/512/airship_fuel_tank-png.png)
-
-![Airship fuel tank interface](https://media.forgecdn.net/attachments/2019/504/airship_fuel_tank_interface-png.png)
 
 - The fuel tank is the pipe between the two furnaces. Fill it with wood or charcoal. The engine below glows while there is fuel.
 - You do not need to empty the workbenches and furnaces on board: what is inside them (furnaces, campfire, tannery and salvage bench) stays there during the flight and is put back when you land, like the chests. Cooking and other work in progress pauses while you fly.
@@ -399,6 +395,22 @@ Every hot air balloon, airship and tent you set up shows on your world map with 
 To let everyone in the world see one of your vehicles or tents, open the world map, pick its icon and choose Share. Choose Stop sharing to hide it again. Only the owner can do this. Stations and the balloons of the public transport are not part of this: stations are always on the map.
 
 A balloon you set up before this was added has no owner yet. It gets one, the pilot, the next time it lands.
+
+## Telemetry
+
+The mod sends a few anonymous numbers to help its author see how it is used and fix what breaks. It does this through [Beacon](https://github.com/Alechilles/Beacon), a small telemetry library by Alechilles that is built into the mod. Beacon shows its own consent window to the server owner.
+
+What is sent:
+
+- The number of servers and players, the version of the mod and the version of the game.
+- The country of the server, worked out by Beacon.
+- Once an hour, how many times each feature was used on the server, for example how many camp packs were set up or how many balloons took off. Each feature is a simple counter with no detail attached.
+- When the mod catches one of its own errors, a short report of it, with the place in the code where it happened and no error message. The same error is sent at most once an hour.
+- Crashes of the mod that nothing caught.
+
+What is never sent: player names or identifiers, positions, world names, station names, chat, and the contents of chests or inventories.
+
+To switch it all off, answer no in the Beacon consent window, use the `/beacon` commands, or turn the project off in the file `mods/Alechilles_Beacon/Settings/projects/<id>.json`. Beacon's own crash and server statistics reports are covered by the same switch-off settings as the rest. The mod plays exactly the same when telemetry is off. If another mod already ships Beacon, or Beacon is installed on its own, they share a single copy and the same settings.
 
 ## Commands
 
