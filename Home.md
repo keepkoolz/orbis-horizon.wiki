@@ -150,6 +150,26 @@ The airship needs a tier 3 workbench and a single recipe: its crate already incl
 | White wool block | 750 |
 | Softwood planks | 90 |
 
+### Steamboat
+
+The steamboat needs a tier 3 workbench and a single recipe: its crate already includes the engine and the fuel tank. It uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
+
+| Steamboat crate | Quantity |
+| --- | --- |
+| Iron bar | 120 |
+| Thorium bar | 36 |
+| Adamantite bar | 40 |
+| Cobalt bar | 12 |
+| Copper bar | 16 |
+| Charcoal | 60 |
+| Fire essence | 30 |
+| Heavy leather | 6 |
+| Basic workbench | 1 |
+| Furnace | 2 |
+| Campfire, cooking bench, farming bench, furniture bench, tannery, salvage bench, armour bench, weapon bench, alchemy bench, arcane bench | 1 of each |
+| Softwood planks | 100 |
+| Goldenwood planks | 20 |
+
 ### Balloon station
 
 ![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
@@ -287,6 +307,19 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 
 The flame goes out and the balloon sinks slowly back to the ground, with everybody seated. Once it touches down, refuel and pull the chain to leave again.
 
+## Sailing the steamboat
+
+![The steamboat on a lake at night, its paddle wheels in the water](https://github.com/keepkoolz/orbis-horizon/raw/main/images/steamboat.png)
+
+- Use the crate while aiming at a lake, a river or the sea. The boat settles on the water, so it needs open water under its whole hull and room above. If the water is too shallow or a block is in the way, a message tells you and you keep the crate.
+- Fill the fuel tank with wood or charcoal, stand at the pilot spot and use the helm to cast off. Use it again to moor.
+- The boat stays on the surface. It sails where you steer, turns to face where you go, and backs up slowly when you move backwards, with its stern following. It stops at the shore, in the shallows and at higher water.
+- It only burns fuel while it moves or turns. Without fuel the boat drifts to a halt and can still moor.
+- The two paddle wheels turn as you go forward, backward and turn, each at its own speed.
+- Smoke rises lightly from the chimneys while the boat is moored with fuel in the tank, and thickens while it sails.
+- Friends on board when you cast off sit on the seats, 12 of them, and are set down when you moor. For now nobody can jump off with a glider from the boat.
+- The crate is used up when the boat appears. Once moored, the boat is locked like the other vehicles, and an operator can remove it with `/orbishorizon steamboat despawn` and get the crate back.
+
 ## Catching animals
 
 The animal transport balloon has an iron cage hanging from a chain under its basket, and two levers in the basket.
@@ -325,9 +358,9 @@ Do not stand in the cage or on its roof while it rises.
 
 - The fuel tank is the pipe between the two furnaces. Fill it with wood or charcoal. The engine below glows while there is fuel.
 - You do not need to empty the workbenches and furnaces on board: what is inside them (furnaces, campfire, tannery and salvage bench) stays there during the flight and is put back when you land, like the chests. Cooking and other work in progress pauses while you fly.
-- Stand at the pilot spot at the bow and use the helm (the window in front of you) to take off.
+- Stand at the pilot spot at the bow and use the helm (the stone statue with its golden wheel, in front of you) to take off.
 - The ship floats without fuel. It only burns fuel while you move or turn. It turns towards where you fly, and when you stop it turns to face where you look.
-- The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
+- While the airship is parked with fuel in its tank, a light smoke rises from its two rear burner outlets. The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
 - Use the helm again to land. The ship lines up and settles in blocks.
 - Friends on board at take-off are seated on the stools and benches, up to 15 of them (14 if you have a pilot), and set down on landing. They see the airship from the outside, from behind its movement and a little above, like balloon passengers, and cannot look around. Others see them as seated mannequins, and see the pilot standing at the helm.
 - Passengers are safe on board, like in a balloon. If the pilot dies, the ship is set down where it is and the passengers are freed on the deck. One of them can use the helm to take off again.
