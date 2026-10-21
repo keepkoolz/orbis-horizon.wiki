@@ -22,17 +22,66 @@ The mod is still in development, and more gear is on the way. Version 1.8 needs 
 
 ## Crafting
 
-Everything is crafted at the basic workbench, in the Tinkering tab. The recipes are listed from the easiest to the hardest. Quantities may change in a later version.
+Everything in the mod is crafted at the Explorer's workbench. You make it first at the basic workbench of the game, in the Crafting tab with the other benches, then upgrade it twice. Its tier decides what you can craft, and its look changes with each tier: plans and little models of what you can now build appear on top of it. No recipe needs more than 40 stacks in your inventory. Quantities may change in a later version.
+
+### Explorer's workbench
+
+![The Explorer's workbench at tier 3, with a tent and a steamboat on it and a balloon and an airship floating above](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_workbench.png)
+
+The Explorer's workbench is crafted at a tier 1 basic workbench. It takes 3 seconds.
+
+| Ingredient | Quantity |
+| --- | --- |
+| Log (any) | 6 |
+| Stone (any) | 4 |
+| Fibre | 20 |
+| Light hide | 4 |
+| Stick | 10 |
+
+It has two tabs. The Camp tab holds the camp packs. The Transport tab holds the balloons, the airship, the steamboat and the balloon station.
+
+| Tab | Tier 1 | Tier 2 | Tier 3 |
+| --- | --- | --- | --- |
+| Camp | Sleeping bag | Small tent | Large tent |
+| Transport | Nothing yet | Small balloon, animal transport balloon | Large balloon, airship, steamboat, balloon station |
+
+![The Camp tab of the Explorer's workbench](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_bench_camp.png)
+
+![The Transport tab of the Explorer's workbench](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_bench_transport.png)
+
+You upgrade the workbench with its upgrade button, like the workbenches of the game. Each tier also makes crafting a little faster. The tier 2 workbench crafts 15 percent faster than tier 1 and the tier 3 workbench crafts 30 percent faster.
+
+| Upgrade to tier 2 | Quantity |
+| --- | --- |
+| Iron bar | 30 |
+| Copper bar | 20 |
+| Medium hide | 15 |
+| White wool block | 40 |
+| Charcoal | 10 |
+
+The upgrade takes 5 seconds. At tier 2 the plan of the sleeping bag is joined by a small model of the tent, and a little hot air balloon floats above the bench.
+
+| Upgrade to tier 3 | Quantity |
+| --- | --- |
+| Cobalt bar | 20 |
+| Thorium bar | 20 |
+| Heavy leather | 15 |
+| Fire essence | 10 |
+| White wool block | 80 |
+
+The upgrade takes 10 seconds. At tier 3 a model of the steamboat sits next to the tent, and a balloon and an airship float side by side above the bench.
+
+Items you crafted at the basic workbench before this version still work. Only the place where you craft them changes.
 
 ### Camp packs
 
-Tents now come in camp packs, a leather backpack that you carry. The three packs are a chain: each one is an upgrade of the one before, and an upgrade keeps what was inside. All three are crafted at the basic workbench.
+Tents now come in camp packs, a leather backpack that you carry. The three packs are a chain: each one is an upgrade of the one before, and an upgrade keeps what was inside. All three are crafted at the Explorer's workbench, in the Camp tab.
 
 #### Sleeping bag
 
 ![A sleeping bag set up, with its pack on the ground](https://github.com/keepkoolz/orbis-horizon/raw/main/images/sleepingbag_with_backpack.png)
 
-The sleeping bag needs a tier 1 workbench. It gives you a straw bed and a little fire for one night.
+The sleeping bag needs a tier 1 Explorer's workbench. It gives you a straw bed and a little fire for one night.
 
 | Ingredient | Quantity |
 | --- | --- |
@@ -43,13 +92,12 @@ The sleeping bag needs a tier 1 workbench. It gives you a straw bed and a little
 
 Crafting takes 3 seconds.
 
-![Sleeping bag recipe](https://github.com/keepkoolz/orbis-horizon/raw/main/images/sleepingbag_backpack_craft.png)
 
 #### Small tent
 
 ![A Small tent set up, with its pack at the entrance](https://github.com/keepkoolz/orbis-horizon/raw/main/images/small_tent_with_backpack.png)
 
-The Small tent needs a tier 2 workbench and a sleeping bag.
+The Small tent needs a tier 2 Explorer's workbench and a sleeping bag.
 
 | Ingredient | Quantity |
 | --- | --- |
@@ -62,13 +110,12 @@ The Small tent needs a tier 2 workbench and a sleeping bag.
 
 Crafting takes 3 seconds.
 
-![Small tent pack recipe](https://github.com/keepkoolz/orbis-horizon/raw/main/images/small_tent_backpack_craft.png)
 
 #### Large tent
 
 ![A Large tent set up, with its pack at the entrance](https://github.com/keepkoolz/orbis-horizon/raw/main/images/large_tent_with_backpack.png)
 
-The Large tent needs a tier 3 workbench and a Small tent pack.
+The Large tent needs a tier 3 Explorer's workbench and a Small tent pack.
 
 | Ingredient | Quantity |
 | --- | --- |
@@ -81,7 +128,6 @@ The Large tent needs a tier 3 workbench and a Small tent pack.
 
 Crafting takes 3 seconds. The campfire, the beds and the chests are game items that you craft beforehand.
 
-![Large tent pack recipe](https://github.com/keepkoolz/orbis-horizon/raw/main/images/large_tent_backpack_craft.png)
 
 When you upgrade, keep the lower pack on you (in your bar, your bag or your backpack, not in a chest). Its contents move into the new pack, and a Small tent chest and campfire move into the matching Large tent ones. Carry only one lower pack that has things inside, or the craft is refused. In creative mode, nothing is moved.
 
@@ -89,9 +135,9 @@ When you upgrade, keep the lower pack on you (in your bar, your bag or your back
 
 ![A deployed Large Hotair Balloon](https://media.forgecdn.net/attachments/2010/539/deployed_large_balloon-png.png)
 
-Each balloon is crafted in one go: its crate already includes the burner and the take-off chain, so there are no separate parts to make first. Parts crafted with an older version stay in your inventory but have no use. No recipe needs more than 40 stacks in your inventory.
+Each balloon is crafted in the Transport tab in one go: its crate already includes the burner and the take-off chain, so there are no separate parts to make first. Parts crafted with an older version stay in your inventory but have no use. No recipe needs more than 40 stacks in your inventory.
 
-| Item | Workbench tier | Time |
+| Item | Explorer's workbench tier | Time |
 | --- | --- | --- |
 | Small balloon crate | 2 | 3 s |
 | Animal transport balloon crate | 2 | 3 s |
@@ -110,10 +156,9 @@ Each balloon is crafted in one go: its crate already includes the burner and the
 
 | Animal transport balloon crate | Quantity |
 | --- | --- |
-| Iron bar | 44 |
-| Cobalt bar | 6 |
-| Thorium bar | 4 |
-| Fire essence | 4 |
+| Iron bar | 35 |
+| Thorium bar | 15 |
+| Concentrated life essence | 4 |
 | White wool block | 250 |
 | Green wool block | 300 |
 | Hardwood planks | 24 |
@@ -132,7 +177,7 @@ Each balloon is crafted in one go: its crate already includes the burner and the
 
 ![A deployed airship](https://media.forgecdn.net/attachments/2019/477/deployed_airship-png.png)
 
-The airship needs a tier 3 workbench and a single recipe: its crate already includes the engine, the fuel tank and the two burner outlets. It uses late game materials, including fire essence, which only drops as loot. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
+The airship needs a tier 3 Explorer's workbench and a single recipe: its crate already includes the engine, the fuel tank and the two burner outlets. It uses late game materials, including fire essence, which only drops as loot. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
 
 | Airship crate | Quantity |
 | --- | --- |
@@ -152,7 +197,7 @@ The airship needs a tier 3 workbench and a single recipe: its crate already incl
 
 ### Steamboat
 
-The steamboat needs a tier 3 workbench and a single recipe: its crate already includes the engine and the fuel tank. It uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
+The steamboat needs a tier 3 Explorer's workbench and a single recipe: its crate already includes the engine and the fuel tank. It uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
 
 | Steamboat crate | Quantity |
 | --- | --- |
@@ -178,13 +223,11 @@ The Balloon station crate sets up stairs up to a raised stone walkway, a landing
 
 ![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
 
-| Item | Workbench tier | Time |
+| Item | Explorer's workbench tier | Time |
 | --- | --- | --- |
 | Balloon station crate | 3 | 3 s |
 
 The crate is made from the raw materials of the station itself. Any kind of stone or cobblestone counts for the stone, and any kind of log for the wood.
-
-![Balloon Station crate recipe](https://media.forgecdn.net/attachments/2040/89/balloon_station_crate_craft-png.png)
 
 | Balloon station crate | Quantity |
 | --- | --- |
@@ -421,7 +464,7 @@ Do not stand in the cage or on its roof while it rises.
 
 ## Your vehicles on the map
 
-![Icons on the map](https://media.forgecdn.net/attachments/2055/834/icons_on_the_map-png.png)
+![Your vehicles, tents and stations on the world map](https://github.com/keepkoolz/orbis-horizon/raw/main/images/map_with_markers.png)
 
 Every hot air balloon, airship and tent you set up shows on your world map with its own small icon and the name of its type, for example "Small hot air balloon" or "Large tent". The icon follows the vehicle when it flies, and it stays at its new place after you land. Other players do not see it unless you share it from the menu of its icon, and then they read "<type> of <your name>". The one who set up the crate owns the vehicle for good: a friend who pilots it does not get it on their own map.
 
