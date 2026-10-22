@@ -71,11 +71,9 @@ The upgrade takes 5 seconds. At tier 2 the plan of the sleeping bag is joined by
 
 The upgrade takes 10 seconds. At tier 3 a model of the steamboat sits next to the tent, and a balloon and an airship float side by side above the bench.
 
-Items you crafted at the basic workbench before this version still work. Only the place where you craft them changes.
-
 ### Camp packs
 
-Tents now come in camp packs, a leather backpack that you carry. The three packs are a chain: each one is an upgrade of the one before, and an upgrade keeps what was inside. All three are crafted at the Explorer's workbench, in the Camp tab.
+Tents come in camp packs, a leather backpack that you carry. The three packs are a chain: each one is an upgrade of the one before, and an upgrade keeps what was inside. All three are crafted at the Explorer's workbench, in the Camp tab.
 
 #### Sleeping bag
 
@@ -135,7 +133,7 @@ When you upgrade, keep the lower pack on you (in your bar, your bag or your back
 
 ![A deployed Large Hotair Balloon](https://media.forgecdn.net/attachments/2010/539/deployed_large_balloon-png.png)
 
-Each balloon is crafted in the Transport tab in one go: its crate already includes the burner and the take-off chain, so there are no separate parts to make first. Parts crafted with an older version stay in your inventory but have no use. No recipe needs more than 40 stacks in your inventory.
+Each balloon crate is crafted in the Transport tab.
 
 | Item | Explorer's workbench tier | Time |
 | --- | --- | --- |
@@ -177,7 +175,7 @@ Each balloon is crafted in the Transport tab in one go: its crate already includ
 
 ![A deployed airship](https://media.forgecdn.net/attachments/2019/477/deployed_airship-png.png)
 
-The airship needs a tier 3 Explorer's workbench and a single recipe: its crate already includes the engine, the fuel tank and the two burner outlets. It uses late game materials, including fire essence, which only drops as loot. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
+The airship needs a tier 3 Explorer's workbench. It uses late game materials, including fire essence, which only drops as loot. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
 
 | Airship crate | Quantity |
 | --- | --- |
@@ -197,7 +195,7 @@ The airship needs a tier 3 Explorer's workbench and a single recipe: its crate a
 
 ### Steamboat
 
-The steamboat needs a tier 3 Explorer's workbench and a single recipe: its crate already includes the engine and the fuel tank. It uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
+The steamboat needs a tier 3 Explorer's workbench. It uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
 
 | Steamboat crate | Quantity |
 | --- | --- |
@@ -272,7 +270,7 @@ Hold the crate and use the secondary click (usually right click) on the ground a
 - A camping pack cannot be put in the chest of a tent, whether it is full or empty. If one ends up there anyway, it falls on the ground when you pack the tent.
 - The sleeping bag packs itself when you wake up after a full night. If you get up early, die or leave the game, it stays where it is until you pack it by hand.
 - The Small tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the pack like the rest.
-- Whenever you sleep in a camp, that camp becomes your camp respawn point in this world. Only one at a time, and your normal beds are not touched. Packing the camp does not remove it: you come back where you last slept. If the spot is blocked, you are moved to a free spot within 8 blocks.
+- Whenever you sleep in a camp, that camp becomes your camp respawn point in this world. Only one at a time, and your normal beds are not touched. Packing the camp does not remove it: you come back where you last slept. If the spot is blocked, you are moved to a free spot within 8 blocks. To forget it, open the world map, open the menu of the house icon of that camp and choose "Forget this respawn point" (this works even after the camp is packed). Your normal beds keep their icon without this entry. Your camp spot and your beds never replace each other, even when the game's window says it will replace a nearby point: the mod puts the other one back. When you fall, you come back to whichever spot is nearest.
 - A camp pack in your inventory shows on your back, with the colour of its level (brown, green, orange). Operators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
 - Old tent crates are converted into packs of the same level when you join a world, with their contents. Empty old crates disappear. Crates left in chests or on the ground still work (a full one sets its camp up, an empty one packs a tent and gives you the pack).
 - Tents set up before this version get a pack on the ground at their entrance. If a block is in the way, a message tells you, and `/orbishorizon camping pack` packs the nearest tent within 8 blocks if it is yours.
@@ -344,7 +342,7 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 - Passengers are safe while they travel. They cannot be hurt and monsters do not notice them. The pilot is not protected, so keep an eye out.
 - If the pilot dies, the balloon is set down where it is, even in mid-air, and the passengers are freed in the basket. One of them can pull the chain to take the pilot's place and carry on. If there is no room to set it down, it comes down by itself with everybody seated.
 - Passengers can jump. Take a glider in hand while you fly as a passenger and wait a moment: a countdown appears in the middle of the screen. When it ends you drop out under the vehicle with the glider still in your hand, and you click to open it and glide. Switch to another item during the countdown to cancel. The pilot cannot jump, set the vehicle down first. The vehicle flies on without you.
-- Chests and the burner keep their contents during the flight. No need to empty them.
+- Chests and the burner keep their contents during the flight.
 
 ### When the fuel runs out
 
@@ -400,7 +398,7 @@ Do not stand in the cage or on its roof while it rises.
 ![Airship fuel tank access](https://media.forgecdn.net/attachments/2019/512/airship_fuel_tank-png.png)
 
 - The fuel tank is the pipe between the two furnaces. Fill it with wood or charcoal. The engine below glows while there is fuel.
-- You do not need to empty the workbenches and furnaces on board: what is inside them (furnaces, campfire, tannery and salvage bench) stays there during the flight and is put back when you land, like the chests. Cooking and other work in progress pauses while you fly.
+- What is inside the workbenches on board (furnaces, campfire, tannery and salvage bench) stays there during the flight and is put back when you land, like the chests. Cooking and other work in progress pauses while you fly.
 - Stand at the pilot spot at the bow and use the helm (the stone statue with its golden wheel, in front of you) to take off.
 - The ship floats without fuel. It only burns fuel while you move or turn. It turns towards where you fly, and when you stop it turns to face where you look.
 - While the airship is parked with fuel in its tank, a light smoke rises from its two rear burner outlets. The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
@@ -414,7 +412,7 @@ Do not stand in the cage or on its roof while it rises.
 
 ![The airship pilot at the helm](https://github.com/keepkoolz/orbis-horizon/raw/main/images/airship_pilot.png)
 
-- A pilot looks after the helm for you. Buy a pilot contract from the stationmaster of any balloon station: the Hire a pilot button in his window costs 30 gold bars, 20 silver bars and 10 concentrated life essences.
+- A pilot looks after the helm for you. Buy a pilot contract from the stationmaster of any balloon station: the Hire a pilot button in his window costs 50 gold bars, 35 silver bars and 15 concentrated life essences.
 - Use the contract on the helm of your own landed airship. The contract is used up and your pilot appears at the helm. Each airship has one pilot, and only its captain can hire one.
 - Talk to your pilot to give orders. Tell the pilot "I take the helm" and the pilot walks through the cabin door to the stool and sits there, so you can fly. Ask the pilot to "Take the helm back" and the pilot walks back to the helm. Nobody else gives orders to your pilot.
 - While the pilot holds the helm, or has not sat down yet, the helm refuses to take off and tells you why. You take off with the pilot seated on the stool.
@@ -490,7 +488,7 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 ## Commands
 
-Players need no command: the chain and the helm do everything. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
+The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
 
 | Command | What it does |
 | --- | --- |
@@ -505,8 +503,8 @@ Players need no command: the chain and the helm do everything. The `/orbishorizo
 | `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
 | `/orbishorizon station recipe on\|off\|show` | Turns the crate recipe on or off for the whole server, or shows its state. It is off by default. |
 | `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon and airship passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
-| `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Bring back the old way of holding passengers on their seat, instead of the outside view. |
+| `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Holds passengers on their seat with their own view, instead of the outside view. |
 | `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
 | `/orbishorizon passengers protect full\|damage\|off` | Chooses how passengers are protected: `full` stops damage and hides them from monsters (default), `damage` only stops damage, `off` turns the protection off. It applies to the next boarding. |
 
-Other `/orbishorizon` commands (`debug`, `cage`, `tune`, `render`, `station debug` and a few more) are used to test and tune the mod. You should not need them.
+Other `/orbishorizon` commands (`debug`, `cage`, `tune`, `render`, `station debug` and a few more) are used to test and tune the mod.
