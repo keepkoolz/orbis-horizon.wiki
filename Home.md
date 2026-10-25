@@ -38,7 +38,7 @@ The Explorer's workbench is crafted at a tier 1 basic workbench. It takes 3 seco
 | Light hide | 4 |
 | Stick | 10 |
 
-It has two tabs. The Camp tab holds the camp packs. The Transport tab holds the balloons, the airship, the steamboat and the balloon station.
+It has two tabs. The Camp tab holds the camp packs. The Transport tab holds the balloons, the airship, the steamboat and the balloon and boat stations.
 
 | Tab | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
@@ -236,6 +236,34 @@ The crate is made from the raw materials of the station itself. Any kind of ston
 | Iron bar | 12 |
 | Charcoal | 8 |
 
+### Boat station
+
+The Boat station crate sets up a small harbour on a shore: a wooden pier running out over the water, a station master and a mooring for the shuttle boat that will serve it. Aim at the bank right at the water's edge, looking at the water, so the pier reaches out over the lake or the sea. The station adjusts to the water level, and its planks and posts are built from the wood of the trees around it: birch in a birch forest, fir in a fir forest, palm on a tropical beach. The station master sells the pilot contract, like the one at a balloon station. Choose another boat station in his window and a shuttle boat sails in to the pier, driverless, by a water route it charts between the two stations. Step aboard from the pier while the 30 second countdown runs: the small boat seats up to 6 travellers, and anyone left over stays on the pier. It sails to the other station, sets you down on that pier with a welcome and sails off again. If the destination pier is busy, it waits its turn offshore. Only stations on the same sea or lake can be linked: a destination with no water route between them is dropped from the queue.
+
+| Item | Explorer's workbench tier | Time |
+| --- | --- | --- |
+| Boat station crate | 3 | 3 s |
+
+| Boat station crate | Quantity |
+| --- | --- |
+| Log (any) | 80 |
+| White wool block | 7 |
+| Blue wool block | 7 |
+| Iron bar | 4 |
+
+The same operator switch as the balloon station decides whether the recipe exists (see Commands). The placement is refused far from the water, and the message tells you when the boat could not moor. Its window lists the other boat stations of the world, with their direction and distance. Boat stations appear on the world map like the balloon stations. Quitting the game during a crossing never gets you there early: you wait on the pier you left from. If a station is removed while a shuttle sails to it, the shuttle turns back to the station it left from, or to the nearest other one.
+
+### Diving gear
+
+The Gear tab of the Explorer's workbench holds the crude diving outfit: a mask, a suit, gloves and fins. Each piece is crafted at a tier 2 Explorer's workbench and takes 4 seconds. The mask gives you more air under water. While you wear the outfit, the mod's own air bar replaces the game's one, so it no longer flickers.
+
+| Piece | Iron bar | Medium leather | Linen scraps | Empty vial |
+| --- | --- | --- | --- | --- |
+| Diving mask | 6 | 4 | 2 | 2 |
+| Diving suit | 10 | 8 | 4 | |
+| Diving gloves | 3 | 3 | 2 | |
+| Diving fins | 6 | 6 | 3 | |
+
 ### Space needed
 
 Each structure needs this much free room (width x height x length, in blocks). Grass and flowers are fine, they get replaced. No crate can be placed under water.
@@ -250,6 +278,7 @@ Each structure needs this much free room (width x height x length, in blocks). G
 | Animal transport balloon | 23 x 41 x 23 |
 | Cloudwork airship | 11 x 17 x 31 |
 | Balloon station | about 25 x 11 x 17, with the landing pad ahead of you. At least 64 blocks from another station |
+| Boat station | a bank at the water's edge with a pier over the water. At least 64 blocks from another boat station |
 
 The airship appears one block above the ground.
 
@@ -300,6 +329,8 @@ When you set up a station, a window asks for its name (3 to 24 characters, each 
 Good to know:
 
 - Only one player at a time can talk to the station master. If he is busy, wait a moment.
+- A ticket costs 100 life essences, or 1 concentrated life essence if you have fewer than 100 essences. The player who picks a destination pays once for it, creative mode included, and the price is shown in the window. A destination that is already queued, or a full queue, costs nothing.
+- A ticket is refunded in full if the trip never happens: the destination station is removed, a boat station has no water route or its shuttle cannot leave. If you are offline when it happens, you get it back when you return, and if your inventory is full the refund falls at your feet. A balloon that leaves empty or a trip that has already started is not refunded.
 - The braziers of the station do not burn and cannot be put out.
 - Every station of the world appears on the world map with a balloon icon and its name, once you have explored that part of the map. Select a station on the map to highlight it and follow it with the compass.
 - An operator who removes a station gets the crate back, and the holes left in the ground are filled.
@@ -344,6 +375,15 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 - Passengers can jump. Take a glider in hand while you fly as a passenger and wait a moment: a countdown appears in the middle of the screen. When it ends you drop out under the vehicle with the glider still in your hand, and you click to open it and glide. Switch to another item during the countdown to cancel. The pilot cannot jump, set the vehicle down first. The vehicle flies on without you.
 - Chests and the burner keep their contents during the flight.
 
+### A pilot for the large balloon
+
+- The large balloon can have a pilot too. Buy a pilot contract at a station master and use it on the chain of your own landed balloon. Your pilot appears under the chain.
+- Talk to your pilot to take the burner yourself, or to give it back to the pilot. While the pilot is at the burner or still walking, the chain refuses to lift off and tells you why. Take off with the pilot seated on the stool.
+- The pilot's stool is no passenger seat, so a balloon with a pilot has one place fewer. During the flight the pilot is shown as a seated mannequin.
+- Ask your pilot for a trip with Take us to... and pick a map marker, a balloon station or a boat station. You need a free slot in your action bar for the captain's map, and you count as one of the travellers.
+- The pilot flies alone, in a straight line, climbs over obstacles and burns fuel like a pilot would. At the end the balloon is set down on the ground close to your destination, outside the protected area of any station. If there is no free spot, it sets down where it is.
+- Select the captain's map to stop on the way. A countdown shows, then the pilot lands where the balloon is. The same happens if you run out of fuel during the trip. If the captain jumps, dies or leaves the game, the balloon also sets down.
+
 ### When the fuel runs out
 
 The flame goes out and the balloon sinks slowly back to the ground, with everybody seated. Once it touches down, refuel and pull the chain to leave again.
@@ -359,7 +399,17 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 - The two paddle wheels turn as you go forward, backward and turn, each at its own speed.
 - Smoke rises lightly from the chimneys while the boat is moored with fuel in the tank, and thickens while it sails.
 - Friends on board when you cast off sit on the seats, 12 of them, and are set down when you moor. For now nobody can jump off with a glider from the boat.
+- The steamboat can have a pilot too. Use a pilot contract on its helm: the pilot stands at the helm, and you can ask them to take the helm or to rest in the chair of the upper cabin. Your pilot can also take you on trips, see below.
 - The crate is used up when the boat appears. Once moored, the boat is locked like the other vehicles, and an operator can remove it with `/orbishorizon steamboat despawn` and get the crate back.
+
+### Trips with the steamboat pilot
+
+- While you sail, tell your pilot "Note this place" to keep a stop. The boat remembers the stops you noted and the boat stations you have reached.
+- Talk to your pilot and pick Take us to.... The window lists your stops first, then the boat stations you have already reached, nearest first. Pick one and the pilot sails there alone, by the way you went and across open water where it is clear, then moors.
+- The boat only goes where it has already been. A place you never sailed to is not offered.
+- Press Forget next to a stop to remove it from the list.
+- The chart on the desk in the cabin does the same without talking to the pilot.
+- If the pilot cannot find a place to moor, the boat sails back along its route and tries again. If no place fits even there, the pilot sets everyone down on the water beside the boat, stays aboard and moors as soon as there is room.
 
 ## Catching animals
 
@@ -399,7 +449,7 @@ Do not stand in the cage or on its roof while it rises.
 
 - The fuel tank is the pipe between the two furnaces. Fill it with wood or charcoal. The engine below glows while there is fuel.
 - What is inside the workbenches on board (furnaces, campfire, tannery and salvage bench) stays there during the flight and is put back when you land, like the chests. Cooking and other work in progress pauses while you fly.
-- Stand at the pilot spot at the bow and use the helm (the stone statue with its golden wheel, in front of you) to take off.
+- Stand at the pilot spot at the bow and use the helm (the wooden ship's wheel in front of you) to take off.
 - The ship floats without fuel. It only burns fuel while you move or turn. It turns towards where you fly, and when you stop it turns to face where you look.
 - While the airship is parked with fuel in its tank, a light smoke rises from its two rear burner outlets. The rear burners spit flames as you move. Without fuel, you can still go up, down and land, but no longer move forward.
 - Use the helm again to land. The ship lines up and settles in blocks.
@@ -412,8 +462,8 @@ Do not stand in the cage or on its roof while it rises.
 
 ![The airship pilot at the helm](https://github.com/keepkoolz/orbis-horizon/raw/main/images/airship_pilot.png)
 
-- A pilot looks after the helm for you. Buy a pilot contract from the stationmaster of any balloon station: the Hire a pilot button in his window costs 50 gold bars, 35 silver bars and 15 concentrated life essences.
-- Use the contract on the helm of your own landed airship. The contract is used up and your pilot appears at the helm. Each airship has one pilot, and only its captain can hire one.
+- A pilot looks after the helm for you. Buy a pilot contract from the station master of a balloon station or of a boat station: the Hire a pilot button in his window costs 50 gold bars, 35 silver bars and 15 concentrated life essences.
+- A pilot can be hired for an airship or for a steamboat. Use the contract on the helm of your own landed vehicle. The contract is used up and your pilot appears at the helm. Each vehicle needs its own contract and has one pilot, and only its owner can hire one.
 - Talk to your pilot to give orders. Tell the pilot "I take the helm" and the pilot walks through the cabin door to the stool and sits there, so you can fly. Ask the pilot to "Take the helm back" and the pilot walks back to the helm. Nobody else gives orders to your pilot.
 - While the pilot holds the helm, or has not sat down yet, the helm refuses to take off and tells you why. You take off with the pilot seated on the stool.
 - The stool of the pilot is no passenger seat, so a ship with a pilot carries the captain and 14 passengers. During the flight the pilot is shown as a seated mannequin on the stool, and sits down for real once you land.
@@ -425,7 +475,7 @@ Do not stand in the cage or on its roof while it rises.
 ![The chart on the captain's desk](https://github.com/keepkoolz/orbis-horizon/raw/main/images/captain_map.png)
 
 - You can also pick a destination on the chart on the desk in the cabin, without talking to the pilot. If the pilot is at the helm, you leave right away. If the pilot is on the stool, they walk to the helm first and then you are off. Only the captain can use the chart, and it needs a pilot.
-- Talk to your pilot at the helm and pick Take us to.... The window lists your map markers (your own and those shared with the world) first, then the balloon stations, nearest first. Nothing closer than 32 blocks is offered.
+- Talk to your pilot at the helm and pick Take us to.... The window lists your map markers (your own and those shared with the world) first, then the balloon stations and boat stations, nearest first. Nothing closer than 32 blocks is offered.
 - You need a free slot in your action bar, because the pilot hands you the captain's map. Other players on board take the 15 seats. You sit in the captain's chair.
 - The pilot flies the airship alone, climbs over obstacles and burns fuel like a pilot would. It sets down in the air above your marker, or 70 blocks from the pad of a station, on the side you come from. It avoids setting down inside the protected area of a station, but after 10 refused landings it may set down where it is, possibly inside one.
 - To stop on the way, select the captain's map. A countdown 3, 2, 1 shows, then the pilot stops and lands where the airship is. Change item to cancel. The map disappears at the end of every trip, and you cannot place it. If you drop it, it is deleted.
