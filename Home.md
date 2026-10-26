@@ -143,7 +143,7 @@ Each balloon crate is crafted in the Transport tab.
 
 | Small balloon crate | Quantity |
 | --- | --- |
-| Iron bar | 38 |
+| Iron bar | 20 |
 | Copper bar | 18 |
 | Charcoal | 12 |
 | White wool block | 37 |
@@ -155,42 +155,42 @@ Each balloon crate is crafted in the Transport tab.
 | Animal transport balloon crate | Quantity |
 | --- | --- |
 | Iron bar | 35 |
-| Thorium bar | 15 |
+| Thorium bar | 10 |
 | Concentrated life essence | 4 |
-| White wool block | 250 |
-| Green wool block | 300 |
+| White wool block | 150 |
+| Green wool block | 150 |
 | Hardwood planks | 24 |
 
 | Large balloon crate | Quantity |
 | --- | --- |
-| Iron bar | 26 |
-| Cobalt bar | 6 |
-| Thorium bar | 4 |
-| Fire essence | 4 |
-| Red wool block | 300 |
-| White wool block | 250 |
-| Hardwood planks | 48 |
+| Iron bar | 20 |
+| Thorium bar | 10 |
+| Red wool block | 150 |
+| White wool block | 150 |
+| Hardwood planks | 30 |
 
 ### Cloudwork airship
 
 ![A deployed airship](https://media.forgecdn.net/attachments/2019/477/deployed_airship-png.png)
 
-The airship needs a tier 3 Explorer's workbench. It uses late game materials, including fire essence, which only drops as loot. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
+The airship needs a tier 3 Explorer's workbench. It is the last vehicle of your journey. Its thrusters only run on the core of the Gobliterator, so you must defeat that machine before you can fly. It also uses late game materials, including fire essence, which only drops as loot. The four gems you bring wait for you in the chest of the captain's cabin. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
 
 | Airship crate | Quantity |
 | --- | --- |
 | Iron bar | 200 |
-| Thorium bar | 60 |
-| Adamantite bar | 40 |
-| Cobalt bar | 48 |
-| Copper bar | 16 |
+| Thorium bar | 200 |
+| Adamantite bar | 200 |
+| Cobalt bar | 200 |
+| Copper bar | 200 |
 | Charcoal | 60 |
-| Fire essence | 54 |
-| Heavy leather | 6 |
+| Fire essence | 100 |
+| Heavy leather | 30 |
+| Zephyr, sapphire, ruby, emerald | 1 of each |
+| Gobliterator core | 1 |
 | Basic workbench | 1 |
 | Furnace | 2 |
 | Campfire, cooking bench, farming bench, furniture bench, tannery, salvage bench, armour bench, weapon bench, alchemy bench, arcane bench | 1 of each |
-| White wool block | 750 |
+| White wool block | 500 |
 | Softwood planks | 90 |
 
 ### Steamboat
@@ -217,7 +217,7 @@ The steamboat needs a tier 3 Explorer's workbench. It uses late game materials, 
 
 ![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
 
-The Balloon station crate sets up stairs up to a raised stone walkway, a landing pad at its end next to the boarding steps, a hut and a station master. Stations are public: every station in the world is a destination for every player. An operator decides whether its recipe exists on the server (see Commands). When it is on, everyone learns it and can craft the crate. When it is off, only the crate from creative mode works, and only an operator can place it.
+The Balloon station crate sets up stairs up to a raised stone walkway, a landing pad at its end next to the boarding steps, a hut and a station master. Stations are public to build on, but each traveller only sees the ones they have discovered or that were shared with them. An operator decides whether its recipe exists on the server (see Commands). When it is on, everyone learns it and can craft the crate. When it is off, only the crate from creative mode works, and only an operator can place it.
 
 ![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
 
@@ -318,7 +318,7 @@ Balloon stations are for travelling without piloting or refuelling anything.
 
 When you set up a station, a window asks for its name (3 to 24 characters, each name used once). If you close it, the station is called "Station N". A tree or a real bump in the terrain refuses the placement, and the message names the block in the way and its position. The stone path replaces the ground.
 
-1. Walk up to the station master in the hut and use him. He looks like a player and always faces the foot of the stairs. A window shows the state of the pad, the departures already planned, and the other stations of the world sorted by name, with their direction, distance in blocks and estimated flight time.
+1. Walk up to the station master in the hut and use him. He looks like a player and always faces the foot of the stairs. A window shows the state of the pad, the departures already planned, and the other stations you know, sorted by name (the ones you discovered, set up yourself or that a traveller shared), with their direction, distance in blocks and estimated flight time.
 2. Click a destination. It joins the queue of the station (five destinations at most, the same one only once). Everyone within 20 blocks of the station is told.
 3. A balloon appears above the landing pad, comes down and lands. A message tells you it is at the dock, with a countdown of thirty seconds and a reminder every ten seconds.
 4. Climb into the basket and sit on one of the 12 stools before the countdown ends. Players left outside stay on the pad. If the balloon is full, the others wait for the next one.
@@ -332,7 +332,7 @@ Good to know:
 - A ticket costs 100 life essences, or 1 concentrated life essence if you have fewer than 100 essences. The player who picks a destination pays once for it, creative mode included, and the price is shown in the window. A destination that is already queued, or a full queue, costs nothing.
 - A ticket is refunded in full if the trip never happens: the destination station is removed, a boat station has no water route or its shuttle cannot leave. If you are offline when it happens, you get it back when you return, and if your inventory is full the refund falls at your feet. A balloon that leaves empty or a trip that has already started is not refunded.
 - The braziers of the station do not burn and cannot be put out.
-- Every station of the world appears on the world map with a balloon icon and its name, once you have explored that part of the map. Select a station on the map to highlight it and follow it with the compass.
+- A station appears on your world map with a balloon icon and its name once you have discovered it, by walking or flying close to it, or by setting it up yourself. A title announces each new station. Pick a station's icon on the map and choose Share station to let every traveller of the world know it. They get a title too, and the station shows on their map. A station you have not discovered is missing from the map and from the station master's window, so walk or fly close to it first. Select a station on the map to highlight it and follow it with the compass.
 - An operator who removes a station gets the crate back, and the holes left in the ground are filled.
 - If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
 - With nobody on board, the balloon leaves empty and the destination leaves the queue.
@@ -380,7 +380,7 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 - The large balloon can have a pilot too. Buy a pilot contract at a station master and use it on the chain of your own landed balloon. Your pilot appears under the chain.
 - Talk to your pilot to take the burner yourself, or to give it back to the pilot. While the pilot is at the burner or still walking, the chain refuses to lift off and tells you why. Take off with the pilot seated on the stool.
 - The pilot's stool is no passenger seat, so a balloon with a pilot has one place fewer. During the flight the pilot is shown as a seated mannequin.
-- Ask your pilot for a trip with Take us to... and pick a map marker, a balloon station or a boat station. You need a free slot in your action bar for the captain's map, and you count as one of the travellers.
+- Ask your pilot for a trip with Take us to... and pick a map marker, a balloon station or a boat station. The pilot only offers places this balloon has already flown past. You need a free slot in your action bar for the captain's map, and you count as one of the travellers.
 - The pilot flies alone, in a straight line, climbs over obstacles and burns fuel like a pilot would. At the end the balloon is set down on the ground close to your destination, outside the protected area of any station. If there is no free spot, it sets down where it is.
 - Select the captain's map to stop on the way. A countdown shows, then the pilot lands where the balloon is. The same happens if you run out of fuel during the trip. If the captain jumps, dies or leaves the game, the balloon also sets down.
 
@@ -405,7 +405,7 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 ### Trips with the steamboat pilot
 
 - While you sail, tell your pilot "Note this place" to keep a stop. The boat remembers the stops you noted and the boat stations you have reached.
-- Talk to your pilot and pick Take us to.... The window lists your stops first, then the boat stations you have already reached, nearest first. Pick one and the pilot sails there alone, by the way you went and across open water where it is clear, then moors.
+- Talk to your pilot and pick Take us to.... The window lists your stops first, then the boat stations you have already reached, nearest first. A title announces each boat station the first time you reach it. Pick one and the pilot sails there alone, by the way you went and across open water where it is clear, then moors.
 - The boat only goes where it has already been. A place you never sailed to is not offered.
 - Press Forget next to a stop to remove it from the list.
 - The chart on the desk in the cabin does the same without talking to the pilot.
@@ -475,7 +475,7 @@ Do not stand in the cage or on its roof while it rises.
 ![The chart on the captain's desk](https://github.com/keepkoolz/orbis-horizon/raw/main/images/captain_map.png)
 
 - You can also pick a destination on the chart on the desk in the cabin, without talking to the pilot. If the pilot is at the helm, you leave right away. If the pilot is on the stool, they walk to the helm first and then you are off. Only the captain can use the chart, and it needs a pilot.
-- Talk to your pilot at the helm and pick Take us to.... The window lists your map markers (your own and those shared with the world) first, then the balloon stations and boat stations, nearest first. Nothing closer than 32 blocks is offered.
+- Talk to your pilot at the helm and pick Take us to.... The window lists the map markers (yours and those shared with the world) and the balloon and boat stations that this airship has already flown past, nearest first. A brand new airship knows no destination until it has flown somewhere. Nothing closer than 32 blocks is offered.
 - You need a free slot in your action bar, because the pilot hands you the captain's map. Other players on board take the 15 seats. You sit in the captain's chair.
 - The pilot flies the airship alone, climbs over obstacles and burns fuel like a pilot would. It sets down in the air above your marker, or 70 blocks from the pad of a station, on the side you come from. It avoids setting down inside the protected area of a station, but after 10 refused landings it may set down where it is, possibly inside one.
 - To stop on the way, select the captain's map. A countdown 3, 2, 1 shows, then the pilot stops and lands where the airship is. Change item to cancel. The map disappears at the end of every trip, and you cannot place it. If you drop it, it is deleted.
@@ -496,7 +496,7 @@ Do not stand in the cage or on its roof while it rises.
 
 ![A recalled airship above a station, its rope ladder down](https://github.com/keepkoolz/orbis-horizon/raw/main/images/airship_recall.png)
 
-- If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a rope ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if it is already in the air, if a recall is already under way or if the quay is busy.
+- If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world that your airship has already visited and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a rope ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if your pilot has never been to that station, if it is already in the air, if a recall is already under way or if the quay is busy.
 - The ladder comes down rung by rung, and the minute starts when it touches the bottom. Anyone who is still on the ladder when the airship leaves is set on the ground. Departure is announced at 30 and 10 seconds.
 - You can leave early: give the pilot a destination order or take the helm yourself.
 - When the minute is over, with you aboard and the pilot at the helm, the pilot asks where to go. Pick a destination, or close the window and the airship moves away. If you are not aboard, the airship also moves about 70 blocks from the station and waits for you in the air there, so the quay is free again. Its pilot is back at the helm when it stops.
@@ -516,7 +516,7 @@ Do not stand in the cage or on its roof while it rises.
 
 Every hot air balloon, airship and tent you set up shows on your world map with its own small icon and the name of its type, for example "Small hot air balloon" or "Large tent". The icon follows the vehicle when it flies, and it stays at its new place after you land. Other players do not see it unless you share it from the menu of its icon, and then they read "<type> of <your name>". The one who set up the crate owns the vehicle for good: a friend who pilots it does not get it on their own map.
 
-To let everyone in the world see one of your vehicles or tents, open the world map, pick its icon and choose Share. Choose Stop sharing to hide it again. Only the owner can do this. Stations and the balloons of the public transport are not part of this: stations are always on the map.
+To let everyone in the world see one of your vehicles or tents, open the world map, pick its icon and choose Share. Choose Stop sharing to hide it again. Only the owner can do this. The balloons of the public transport are not part of this. Stations have their own Share station choice: a station is on your map once you discovered it.
 
 A balloon you set up before this was added has no owner yet. It gets one, the pilot, the next time it lands.
 
@@ -538,7 +538,7 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 ## Commands
 
-The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
+The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use, and `/orbishorizon map sharestation`, which any traveller can use for a station they know (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
 
 | Command | What it does |
 | --- | --- |
