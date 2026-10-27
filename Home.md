@@ -535,6 +535,7 @@ What is sent:
 - The number of servers and players, the version of the mod and the version of the game.
 - The country of the server, worked out by Beacon.
 - Once an hour, how many times each feature was used on the server, for example how many camp packs were set up or how many balloons took off. Each feature is a simple counter with no detail attached.
+- Slow moments, as durations only. A take-off, a landing or the building of a generated station that takes 50 milliseconds or more is reported with the type of vehicle or station. Once an hour, the worst and the average duration of the flight updates are reported if the worst one reached 50 milliseconds. Faster moments are never sent.
 - When the mod catches one of its own errors, a short report of it, with the place in the code where it happened and no error message. The same error is sent at most once an hour.
 - Crashes of the mod that nothing caught.
 
