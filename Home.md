@@ -217,7 +217,7 @@ The steamboat needs a tier 3 Explorer's workbench. It uses late game materials, 
 
 ![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
 
-The Balloon station crate sets up stairs up to a raised stone walkway, a landing pad at its end next to the boarding steps, a hut and a station master. Stations are public to build on, but each traveller only sees the ones they have discovered or that were shared with them. An operator decides whether its recipe exists on the server (see Commands). When it is on, everyone learns it and can craft the crate. When it is off, only the crate from creative mode works, and only an operator can place it.
+The Balloon station crate sets up stairs up to a raised stone walkway, a landing pad at its end next to the boarding steps, a hut and a station master. The stone matches the region (sandstone in the desert, shale in the cold lands, volcanic stone near the volcanoes) and the wood comes from the trees around it. Stations are public to build on, but each traveller only sees the ones they have discovered or that were shared with them. An operator decides whether its recipe exists on the server (see Commands). When it is on, everyone learns it and can craft the crate. When it is off, only the crate from creative mode works, and only an operator can place it.
 
 ![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
 
@@ -251,7 +251,7 @@ The Boat station crate sets up a small harbour on a shore: a wooden pier running
 | Blue wool block | 7 |
 | Iron bar | 4 |
 
-The same operator switch as the balloon station decides whether the recipe exists (see Commands). The placement is refused far from the water, and the message tells you when the boat could not moor. Its window lists the other boat stations of the world, with their direction and distance. Boat stations appear on the world map like the balloon stations. Quitting the game during a crossing never gets you there early: you wait on the pier you left from. If a station is removed while a shuttle sails to it, the shuttle turns back to the station it left from, or to the nearest other one.
+The same operator switch as the balloon station decides whether the recipe exists (see Commands). The placement is refused far from the water, or where the shuttle boat would have no way out to open water, and the message tells you when the boat could not moor. Its window lists the other boat stations of the world, with their direction and distance. Boat stations appear on the world map like the balloon stations. Quitting the game during a crossing never gets you there early: you wait on the pier you left from. If a station is removed while a shuttle sails to it, the shuttle turns back to the station it left from, or to the nearest other one.
 
 ### Diving gear
 
@@ -315,6 +315,12 @@ Hold the crate and use the secondary click (usually right click) on the ground a
 ## Travelling between stations
 
 Balloon stations are for travelling without piloting or refuelling anything.
+
+### Stations found in the wild
+
+You do not have to build every station yourself. As new land is generated, the world gets its own stations. A balloon station stands a short walk from each portal of the Forgotten Temple, and ports are built along the sea coasts, each one with a partner port across the water so the shuttle boat has somewhere to go. Each one has an invented name that fits its region, and the ports' names start with "Port". Stations of the same kind are always far apart.
+
+They belong to nobody, and they work like the stations you set up: discover one by passing near it, talk to its station master, pay your ticket and go. Only an operator can remove one, and it never comes back. Land that was already explored before the mod was installed never gets one, so head for new horizons. An operator can switch them off for the whole server (see For server operators).
 
 When you set up a station, a window asks for its name (3 to 24 characters, each name used once). If you close it, the station is called "Station N". A tree or a real bump in the terrain refuses the placement, and the message names the block in the way and its position. The stone path replaces the ground.
 
@@ -536,6 +542,10 @@ What is never sent: player names or identifiers, positions, world names, station
 
 To switch it all off, answer no in the Beacon consent window, use the `/beacon` commands, or turn the project off in the file `mods/Alechilles_Beacon/Settings/projects/<id>.json`. Beacon's own crash and server statistics reports are covered by the same switch-off settings as the rest. The mod plays exactly the same when telemetry is off. If another mod already ships Beacon, or Beacon is installed on its own, they share a single copy and the same settings.
 
+## For server operators
+
+Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether stations are generated with the world, whether players can share map markers, whether camp packs show on players' backs, and how passengers are protected. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
+
 ## Commands
 
 The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use, and `/orbishorizon map sharestation`, which any traveller can use for a station they know (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
@@ -551,10 +561,14 @@ The chain and the helm do everything in play. The `/orbishorizon` commands are f
 | `/orbishorizon station list` | Lists the stations of the world with their position and queue. |
 | `/orbishorizon station tp <name>` | Teleports you to the boarding platform of a station. Write spaces as `_`. Names are suggested while you type. |
 | `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
+| `/orbishorizon station nearest` | Teleports you to the nearest station of the world, of any kind. |
+| `/orbishorizon station planned` | Teleports you above the nearest generated station that is still waiting for its land to be generated. |
+| `/orbishorizon station worldgen on\|off\|show` | Turns the stations generated with the world on or off for the whole server, or shows their state. It is on by default. |
 | `/orbishorizon station recipe on\|off\|show` | Turns the crate recipe on or off for the whole server, or shows its state. It is off by default. |
 | `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon and airship passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
 | `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Holds passengers on their seat with their own view, instead of the outside view. |
 | `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
+| `/orbishorizon config` | Opens the configuration window (see above). |
 | `/orbishorizon passengers protect full\|damage\|off` | Chooses how passengers are protected: `full` stops damage and hides them from monsters (default), `damage` only stops damage, `off` turns the protection off. It applies to the next boarding. |
 
 Other `/orbishorizon` commands (`debug`, `cage`, `tune`, `render`, `station debug` and a few more) are used to test and tune the mod.
