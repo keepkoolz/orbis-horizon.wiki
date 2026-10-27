@@ -546,6 +546,8 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether stations are generated with the world, whether players can share map markers, whether camp packs show on players' backs, and how passengers are protected. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
 
+![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
+
 ## Commands
 
 The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use, and `/orbishorizon map sharestation`, which any traveller can use for a station they know (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
