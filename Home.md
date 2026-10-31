@@ -292,10 +292,11 @@ Hold the crate and use the secondary click (usually right click) on the ground a
 
 ![A camp pack worn on the back](https://github.com/keepkoolz/orbis-horizon/raw/main/images/backpack_view.png)
 
-- Hold a camp pack and right-click the ground. The camp appears in front of you and the pack leaves your hand. If a tree, a rock or a wall is in the way, a message tells you and you keep the pack. The camp shows a little pack on the ground, at the entrance (at the head of the bed for the sleeping bag).
+- Hold a camp pack, crouch and right-click the ground. The camp appears in front of you and the pack leaves your hand. If a tree, a rock or a wall is in the way, a message tells you and you keep the pack. The camp shows a little pack on the ground, at the entrance (at the head of the bed for the sleeping bag).
 - When you want to leave, use the pack on the ground. The camp packs itself away and the pack comes back to you, or falls at your feet if your inventory is full.
 - Only the player who set up the camp, or an operator, can pack it.
 - What you left in the campfire and the chests stays with the camp. It goes into the pack when you pack, and comes back into the same chests and campfire when you set the pack up again, wherever that is.
+- Stand up and use a Small or Large tent pack to open the chests it carries, without setting the camp up. You can take things out and put things in, right from your backpack, and the next camp you set up holds them. The sleeping bag has no chest, so using it standing only reminds you to crouch.
 - A camping pack cannot be put in the chest of a tent, whether it is full or empty. If one ends up there anyway, it falls on the ground when you pack the tent.
 - The sleeping bag packs itself when you wake up after a full night. If you get up early, die or leave the game, it stays where it is until you pack it by hand.
 - The Small tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the pack like the rest.
