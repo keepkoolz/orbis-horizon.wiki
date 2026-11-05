@@ -1,4 +1,4 @@
-![Orbis Horizon](https://github.com/keepkoolz/orbis-horizon/raw/main/images/logo/orbis-horizon-header-3.jpg)
+![Orbis Horizon](https://github.com/keepkoolz/orbis-horizon/raw/main/images/logo/orbis-horizon-header-4.png)
 
 This page walks you through the mod in game, from your first tent to your first flight.
 
@@ -18,114 +18,41 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-The mod is still in development, and more gear is on the way. Version 1.8 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.0 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+
+Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
 ## Crafting
 
-Everything in the mod is crafted at the Explorer's workbench. You make it first at the basic workbench of the game, in the Crafting tab with the other benches, then upgrade it twice. Its tier decides what you can craft, and its look changes with each tier: plans and little models of what you can now build appear on top of it. No recipe needs more than 40 stacks in your inventory. Quantities may change in a later version.
+Everything in the mod is crafted at the Explorer's workbench. You make it first at the basic workbench of the game, in the Crafting tab with the other benches, then upgrade it twice with its upgrade button. Its tier decides what you can craft, and its look changes with each tier: plans and little models of what you can now build appear on top of it. No recipe needs more than 40 stacks in your inventory.
 
 ### Explorer's workbench
 
 ![The Explorer's workbench at tier 3, with a tent and a steamboat on it and a balloon and an airship floating above](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_workbench.png)
 
-The Explorer's workbench is crafted at a tier 1 basic workbench. It takes 3 seconds.
-
-| Ingredient | Quantity |
-| --- | --- |
-| Log (any) | 6 |
-| Stone (any) | 4 |
-| Fibre | 20 |
-| Light hide | 4 |
-| Stick | 10 |
-
-It has two tabs. The Camp tab holds the camp packs. The Transport tab holds the balloons, the airship, the steamboat and the balloon and boat stations.
+The Camp tab holds the camp packs, the Transport tab the balloons, the airship and the steamboat, and the Gear tab the diving outfit.
 
 | Tab | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
 | Camp | Sleeping bag | Small tent | Large tent |
-| Transport | Nothing yet | Small balloon, animal transport balloon | Large balloon, airship, steamboat, balloon station |
+| Transport | Nothing yet | Small balloon, animal transport balloon | Large balloon, airship, steamboat |
+| Gear | Nothing yet | Diving outfit | Diving outfit |
 
 ![The Camp tab of the Explorer's workbench](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_bench_camp.png)
 
 ![The Transport tab of the Explorer's workbench](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_bench_transport.png)
 
-You upgrade the workbench with its upgrade button, like the workbenches of the game. Each tier also makes crafting a little faster. The tier 2 workbench crafts 15 percent faster than tier 1 and the tier 3 workbench crafts 30 percent faster.
-
-| Upgrade to tier 2 | Quantity |
-| --- | --- |
-| Iron bar | 30 |
-| Copper bar | 20 |
-| Medium hide | 15 |
-| White wool block | 40 |
-| Charcoal | 10 |
-
-The upgrade takes 5 seconds. At tier 2 the plan of the sleeping bag is joined by a small model of the tent, and a little hot air balloon floats above the bench.
-
-| Upgrade to tier 3 | Quantity |
-| --- | --- |
-| Cobalt bar | 20 |
-| Thorium bar | 20 |
-| Heavy leather | 15 |
-| Fire essence | 10 |
-| White wool block | 80 |
-
-The upgrade takes 10 seconds. At tier 3 a model of the steamboat sits next to the tent, and a balloon and an airship float side by side above the bench.
+At tier 2 the plan of the sleeping bag is joined by a small model of the tent, and a little hot air balloon floats above the bench. At tier 3 a model of the steamboat sits next to the tent, and a balloon and an airship float side by side above the bench.
 
 ### Camp packs
 
-Tents come in camp packs, a leather backpack that you carry. The three packs are a chain: each one is an upgrade of the one before, and an upgrade keeps what was inside. All three are crafted at the Explorer's workbench, in the Camp tab.
-
-#### Sleeping bag
+Tents come in camp packs, a leather backpack that you carry. The three packs are a chain: the sleeping bag, then the Small tent, then the Large tent. Each one is crafted from the one before, and the campfire, beds and chests they need are game items that you craft beforehand.
 
 ![A sleeping bag set up, with its pack on the ground](https://github.com/keepkoolz/orbis-horizon/raw/main/images/sleepingbag_with_backpack.png)
 
-The sleeping bag needs a tier 1 Explorer's workbench. It gives you a straw bed and a little fire for one night.
-
-| Ingredient | Quantity |
-| --- | --- |
-| Crude bed | 1 |
-| Fibre | 20 |
-| Light hide | 6 |
-| Stick | 10 |
-
-Crafting takes 3 seconds.
-
-
-#### Small tent
-
 ![A Small tent set up, with its pack at the entrance](https://github.com/keepkoolz/orbis-horizon/raw/main/images/small_tent_with_backpack.png)
 
-The Small tent needs a tier 2 Explorer's workbench and a sleeping bag.
-
-| Ingredient | Quantity |
-| --- | --- |
-| Sleeping bag | 1 |
-| Fibre | 40 |
-| Medium hide | 10 |
-| Stick | 20 |
-| Campfire | 1 |
-| Small crude chest | 1 |
-
-Crafting takes 3 seconds.
-
-
-#### Large tent
-
 ![A Large tent set up, with its pack at the entrance](https://github.com/keepkoolz/orbis-horizon/raw/main/images/large_tent_with_backpack.png)
-
-The Large tent needs a tier 3 Explorer's workbench and a Small tent pack.
-
-| Ingredient | Quantity |
-| --- | --- |
-| Small tent pack | 1 |
-| Fibre | 60 |
-| Medium hide | 15 |
-| Stick | 20 |
-| Crude bed | 1 |
-| Small crude chest | 1 |
-
-Crafting takes 3 seconds. The campfire, the beds and the chests are game items that you craft beforehand.
-
 
 When you upgrade, keep the lower pack on you (in your bar, your bag or your backpack, not in a chest). Its contents move into the new pack, and a Small tent chest and campfire move into the matching Large tent ones. Carry only one lower pack that has things inside, or the craft is refused. In creative mode, nothing is moved.
 
@@ -133,160 +60,61 @@ When you upgrade, keep the lower pack on you (in your bar, your bag or your back
 
 ![A deployed Large Hotair Balloon](https://media.forgecdn.net/attachments/2010/539/deployed_large_balloon-png.png)
 
-Each balloon crate is crafted in the Transport tab.
-
-| Item | Explorer's workbench tier | Time |
-| --- | --- | --- |
-| Small balloon crate | 2 | 3 s |
-| Animal transport balloon crate | 2 | 3 s |
-| Large balloon crate | 3 | 3 s |
-
-| Small balloon crate | Quantity |
-| --- | --- |
-| Iron bar | 20 |
-| Copper bar | 18 |
-| Charcoal | 12 |
-| White wool block | 37 |
-| Blue wool block | 25 |
-| Hardwood planks | 6 |
-
 ![A deployed transport balloon](https://media.forgecdn.net/attachments/2024/606/transport_balloon_1-png.png)
 
-| Animal transport balloon crate | Quantity |
-| --- | --- |
-| Iron bar | 35 |
-| Thorium bar | 10 |
-| Concentrated life essence | 4 |
-| White wool block | 150 |
-| Green wool block | 150 |
-| Hardwood planks | 24 |
-
-| Large balloon crate | Quantity |
-| --- | --- |
-| Iron bar | 20 |
-| Thorium bar | 10 |
-| Red wool block | 150 |
-| White wool block | 150 |
-| Hardwood planks | 30 |
+Each balloon comes in a crate crafted in the Transport tab.
 
 ### Cloudwork airship
 
 ![A deployed airship](https://media.forgecdn.net/attachments/2019/477/deployed_airship-png.png)
 
-The airship needs a tier 3 Explorer's workbench. It is the last vehicle of your journey. Its thrusters only run on the core of the Gobliterator, so you must defeat that machine before you can fly. It also uses late game materials, including fire essence, which only drops as loot. The four gems you bring wait for you in the chest of the captain's cabin. The airship carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
-
-| Airship crate | Quantity |
-| --- | --- |
-| Iron bar | 200 |
-| Thorium bar | 200 |
-| Adamantite bar | 200 |
-| Cobalt bar | 200 |
-| Copper bar | 200 |
-| Charcoal | 60 |
-| Fire essence | 100 |
-| Heavy leather | 30 |
-| Zephyr, sapphire, ruby, emerald | 1 of each |
-| Gobliterator core | 1 |
-| Basic workbench | 1 |
-| Furnace | 2 |
-| Campfire, cooking bench, farming bench, furniture bench, tannery, salvage bench, armour bench, weapon bench, alchemy bench, arcane bench | 1 of each |
-| White wool block | 500 |
-| Softwood planks | 90 |
+The airship is the last vehicle of your journey. Its thrusters only run on the core of the Gobliterator, so you must defeat that machine before you can fly. It also uses late game materials, including fire essence, which only drops as loot. The four gems you bring wait for you in the chest of the captain's cabin. The airship carries all its workbenches, so you bring one of each as an item.
 
 ### Steamboat
 
-The steamboat needs a tier 3 Explorer's workbench. It uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item. The crate takes 5 seconds.
-
-| Steamboat crate | Quantity |
-| --- | --- |
-| Iron bar | 120 |
-| Thorium bar | 36 |
-| Adamantite bar | 40 |
-| Cobalt bar | 12 |
-| Copper bar | 16 |
-| Charcoal | 60 |
-| Fire essence | 30 |
-| Heavy leather | 6 |
-| Basic workbench | 1 |
-| Furnace | 2 |
-| Campfire, cooking bench, farming bench, furniture bench, tannery, salvage bench, armour bench, weapon bench, alchemy bench, arcane bench | 1 of each |
-| Softwood planks | 100 |
-| Goldenwood planks | 20 |
+The steamboat uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item.
 
 ### Balloon station
 
 ![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
 
-The Balloon station crate sets up stairs up to a raised stone walkway, a landing pad at its end next to the boarding steps, a hut and a station master. The stone matches the region (sandstone in the desert, shale in the cold lands, volcanic stone near the volcanoes) and the wood comes from the trees around it. Stations are public to build on, but each traveller only sees the ones they have discovered or that were shared with them. An operator decides whether its recipe exists on the server (see Commands). When it is on, everyone learns it and can craft the crate. When it is off, only the crate from creative mode works, and only an operator can place it.
+A station is not crafted. It comes from a contract that a station master sells in his window, for 1,000 life essences or, if you have fewer, 10 concentrated life essences. An operator can change the price (see For server operators) and can give contracts with a command. In a new world with no station, the first traveller to arrive is handed a balloon contract, once.
 
 ![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
 
-| Item | Explorer's workbench tier | Time |
-| --- | --- | --- |
-| Balloon station crate | 3 | 3 s |
+Founding a station takes three steps.
 
-The crate is made from the raw materials of the station itself. Any kind of stone or cobblestone counts for the stone, and any kind of log for the wood.
+1. Hold the contract and use it while aiming at a block you can stand on, with two free blocks above it. Your station master appears there, facing you. Another balloon station must be at least 64 blocks away.
+2. Talk to your station master. He offers two plans and hands you the one you choose. Landing pad only is a bare 7 x 7 pad. Complete station is the stone walkway with its stairs, the landing pad next to the boarding steps and a hut, and the station master moves into the hut. You can ask again until a pad stands.
+3. Hold the plan and a preview shows the pad or the station on the block you aim at. For the pad alone, its centre must be within 16 blocks of the station master and the space above it must be free (grass and flowers are cleared). Use the plan to place it. A window then asks for the name of the station.
 
-| Balloon station crate | Quantity |
-| --- | --- |
-| Stone (any) | 800 |
-| Log (any) | 48 |
-| Red wool block | 8 |
-| White wool block | 8 |
-| Iron bar | 12 |
-| Charcoal | 8 |
+The stone matches the region (sandstone in the desert, shale in the cold lands, volcanic stone near the volcanoes) and the wood comes from the trees around it. Stations are public, but each traveller only sees the ones they have discovered or that were shared with them.
+
+What is locked and what is free:
+
+- Only the 7 x 7 landing pad is locked, also in a complete station. Everything else is plain blocks that anyone can build, break and change, so dress the station to match your own buildings.
+- The balloon needs room. Above the pad, in a column 7 x 7, nothing can be placed up to the build limit. In the square of 25 x 25 blocks around the pad, nothing can be placed higher than 2 blocks above the pad. Further away it is free. The message names the station when a block is refused.
+- The decoration blocks of a station give you the matching game item when you break them.
 
 ### Boat station
 
-The Boat station crate sets up a small harbour on a shore: a wooden pier running out over the water, a station master and a mooring for the shuttle boat that will serve it. Aim at the bank right at the water's edge, looking at the water, so the pier reaches out over the lake or the sea. The station adjusts to the water level, and its planks and posts are built from the wood of the trees around it: birch in a birch forest, fir in a fir forest, palm on a tropical beach. The station master sells the pilot contract, like the one at a balloon station. Choose another boat station in his window and a shuttle boat sails in to the pier, driverless, by a water route it charts between the two stations. Step aboard from the pier while the 30 second countdown runs: the small boat seats up to 6 travellers, and anyone left over stays on the pier. It sails to the other station, sets you down on that pier with a welcome and sails off again. In frozen seas the shuttle boat breaks its way through the ice floes and sails around the icebergs. If the destination pier is busy, it waits its turn offshore. Only stations on the same sea or lake can be linked: a destination with no water route between them is dropped from the queue.
+The boat station works like the balloon station, with its own contract sold by the station master of a boat station. Use the contract on a block you can stand on, talk to your station master, then choose Pier end only or Complete station and place the plan. Aim at the water's edge, looking at the water, so the pier reaches out over the lake or the sea. For Pier end only, aim at the last block of your own pier: the pier end attaches right after it, toward the water, and carries on in the direction of your pier whatever the angle you look from. The station adjusts to the water level, and its planks and posts are built from the wood of the trees around it: birch in a birch forest, fir in a fir forest, palm on a tropical beach. The placement is refused where the shuttle boat would have no way out to open water, and the message tells you when the boat could not moor. A boat station must be at least 64 blocks from another boat station.
 
-| Item | Explorer's workbench tier | Time |
-| --- | --- | --- |
-| Boat station crate | 3 | 3 s |
+If the pier is set close to a beach, the sea floor in front of the pier end is dug into a natural bowl, up to 4 blocks deep along its middle, so the shuttle boat can moor. Only natural ground is dug: a block you built in the way refuses the placement and the message names it. Only the end of the pier is locked. In front of it, the corridor of the shuttle stays free: a strip 17 blocks wide and at least 20 blocks long, from one block under the water to 8 blocks above it. The rest is yours to build.
 
-| Boat station crate | Quantity |
-| --- | --- |
-| Log (any) | 80 |
-| White wool block | 7 |
-| Blue wool block | 7 |
-| Iron bar | 4 |
+After you name your boat station, the station master hands you one more plan, for the arrival point. Hold it and a lantern shows where travellers will stand, on top of the block you aim at. Use it on a solid block near the pier end and travellers who come in by shuttle are set down there instead of at the end of the pier. Place it again to move it. If you lose the plan, ask the station master for another one in his window. Only the owner of the station can choose the point.
 
-The same operator switch as the balloon station decides whether the recipe exists (see Commands). The placement is refused far from the water, or where the shuttle boat would have no way out to open water, and the message tells you when the boat could not moor. Its window lists the other boat stations of the world, with their direction and distance. Boat stations appear on the world map like the balloon stations. Quitting the game during a crossing never gets you there early: you wait on the pier you left from. If a station is removed while a shuttle sails to it, the shuttle turns back to the station it left from, or to the nearest other one.
+The station master sells the pilot contract, like the one at a balloon station. Choose another boat station in his window and a shuttle boat sails in to the pier, driverless, by a water route it charts between the two stations. Step aboard from the pier while the 30 second countdown runs: the small boat seats up to 6 travellers, and anyone left over stays on the pier. It sails to the other station, sets you down at the arrival point of that station, or at the end of its pier if none is chosen, with a welcome and sails off again. In frozen seas the shuttle boat breaks its way through the ice floes and sails around the icebergs. If the destination pier is busy, it waits its turn offshore. Only stations on the same sea or lake can be linked: a destination with no water route between them is dropped from the queue. Its window lists the other boat stations of the world, with their direction and distance. Boat stations appear on the world map like the balloon stations. Quitting the game during a crossing never gets you there early: you wait where you left from. If a station is removed while a shuttle sails to it, the shuttle turns back to the station it left from, or to the nearest other one.
 
 ### Diving gear
 
-The Gear tab of the Explorer's workbench holds the crude diving outfit: a mask, a suit, gloves and fins. Each piece is crafted at a tier 2 Explorer's workbench and takes 4 seconds. The mask gives you more air under water. While you wear the outfit, the mod's own air bar replaces the game's one, so it no longer flickers.
-
-| Piece | Iron bar | Medium leather | Linen scraps | Empty vial |
-| --- | --- | --- | --- | --- |
-| Diving mask | 6 | 4 | 2 | 2 |
-| Diving suit | 10 | 8 | 4 | |
-| Diving gloves | 3 | 3 | 2 | |
-| Diving fins | 6 | 6 | 3 | |
-
-### Space needed
-
-Each structure needs this much free room (width x height x length, in blocks). Grass and flowers are fine, they get replaced. No crate can be placed under water.
-
-| Structure | Free space |
-| --- | --- |
-| Small balloon | 7 x 14 x 7 |
-| Sleeping bag | about 3 x 2 x 3 |
-| Small tent | 7 x 2 x 5, with its chest outside |
-| Large tent | 7 x 4 x 8 |
-| Large balloon | 25 x 37 x 25 |
-| Animal transport balloon | 23 x 41 x 23 |
-| Cloudwork airship | 11 x 17 x 31 |
-| Balloon station | about 25 x 11 x 17, with the landing pad ahead of you. At least 64 blocks from another station |
-| Boat station | a bank at the water's edge with a pier over the water. At least 64 blocks from another boat station |
-
-The airship appears one block above the ground.
-
-You cannot set up a balloon, an airship or a tent close to a station's landing pad. The message names the station. You can only own one airship at a time, so a second airship crate is refused while the first one is on the ground or in flight.
+The Gear tab of the Explorer's workbench holds the crude diving outfit: a mask, a suit, gloves and fins. The mask gives you more air under water. While you wear the outfit, the mod's own air bar replaces the game's one.
 
 ## Setting up and packing away
 
-Hold the crate and use the secondary click (usually right click) on the ground a few blocks in front of you. While you hold the crate, a preview shows where the structure will go and which way it will face. The structure appears facing you.
+Hold the crate (or a station contract or plan) and use the secondary click (usually right click) on the ground a few blocks in front of you. While you hold it, a preview shows where the structure will go and which way it will face. The structure appears facing you. Grass and flowers are fine, they get replaced, but no crate can be placed under water.
+
+You cannot set up a balloon, an airship or a tent close to a station's landing pad. The message names the station. You can only own one airship at a time, so a second airship crate is refused while the first one is on the ground or in flight.
 
 ### Camps
 
@@ -302,8 +130,6 @@ Hold the crate and use the secondary click (usually right click) on the ground a
 - The Small tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the pack like the rest.
 - Whenever you sleep in a camp, that camp becomes your camp respawn point in this world. Only one at a time, and your normal beds are not touched. Packing the camp does not remove it: you come back where you last slept. If the spot is blocked, you are moved to a free spot within 8 blocks. To forget it, open the world map, open the menu of the house icon of that camp and choose "Forget this respawn point" (this works even after the camp is packed). Your normal beds keep their icon without this entry. Your camp spot and your beds never replace each other, even when the game's window says it will replace a nearby point: the mod puts the other one back. When you fall, you come back to whichever spot is nearest.
 - A camp pack in your inventory shows on your back, with the colour of its level (brown, green, orange). Operators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
-- Old tent crates are converted into packs of the same level when you join a world, with their contents. Empty old crates disappear. Crates left in chests or on the ground still work (a full one sets its camp up, an empty one packs a tent and gives you the pack).
-- Tents set up before this version get a pack on the ground at their entrance. If a block is in the way, a message tells you, and `/orbishorizon camping pack` packs the nearest tent within 8 blocks if it is yours.
 - In the Small tent, when you get out of bed or wake up in the morning, you step out by the entrance.
 - The ladders at the entrance of the Large tent are decoration. You cannot climb them.
 
@@ -319,19 +145,19 @@ Balloon stations are for travelling without piloting or refuelling anything.
 
 ### Stations found in the wild
 
-You do not have to build every station yourself. As new land is generated, the world gets its own stations. Balloon stations stand across the land, and near the portals of the Forgotten Temple you will find one a short walk away. Ports are built along the sea coasts, each one with a partner port across the water so the shuttle boat has somewhere to go. Each one has an invented name that fits its region, and the ports' names start with "Port". Stations of the same kind are always far apart.
+You do not have to build every station yourself, if you add the optional Orbis Horizon Worldgen add-on. You download it from the Orbis Horizon page on CurseForge, in the same project, and put its file in your Mods folder next to the mod itself. The game lists it switched off, like Orbis Horizon itself, both when you create a world and in a world you already play: tick both in that world's mod list (for a world you already play, reopen it afterwards). Without it, the world builds no stations of its own and you found your own with contracts. With it, as new land is generated, the world gets its own stations. Balloon stations stand across the land, and near the portals of the Forgotten Temple you will find one a short walk away. Ports are built along the sea coasts, each one with a partner port across the water so the shuttle boat has somewhere to go. Each one has an invented name that fits its region, and the ports' names start with "Port". Stations of the same kind are always far apart.
 
-They belong to nobody, and they work like the stations you set up: discover one by passing near it, talk to its station master, pay your ticket and go. Only an operator can remove one, and it never comes back. Land that was already explored before the mod was installed never gets one, so head for new horizons. An operator can switch them off for the whole server (see For server operators).
+Stations that already stand in your world keep working if you later remove the add-on, and one an operator removed is never rebuilt. They belong to nobody, they stay fully locked unless an operator lets players build on them (see For server operators), and they work like the stations you set up: discover one by passing near it, talk to its station master, pay your ticket and go. Only an operator can remove one, and it never comes back. Land that was already explored before the mod was installed never gets one, so head for new horizons. An operator can switch them off for the whole server (see For server operators), and the lines for it in the configuration window only appear with the add-on.
 
-When you set up a station, a window asks for its name (3 to 24 characters, each name used once). If you close it, the station is called "Station N". A tree or a real bump in the terrain refuses the placement, and the message names the block in the way and its position. The stone path replaces the ground.
+When you place the landing pad or the pier end of a station, a window asks for its name (3 to 24 characters, each name used once). If you close it, the station is called "Station N". A block in the way refuses the placement, and the message names the block and its position. A station only joins the network once its pad or pier stands.
 
-1. Walk up to the station master in the hut and use him. He looks like a player and always faces the foot of the stairs. A window shows the state of the pad, the departures already planned, and the other stations you know, sorted by name (the ones you discovered, set up yourself or that a traveller shared), with their direction, distance in blocks and estimated flight time.
+1. Walk up to the station master and use him. He looks like a player. A window shows the state of the pad, the departures already planned, and the other stations you know, sorted by name (the ones you discovered, set up yourself or that a traveller shared), with their direction, distance in blocks and estimated flight time.
 2. Click a destination. It joins the queue of the station (five destinations at most, the same one only once). Everyone within 20 blocks of the station is told.
 3. A balloon appears above the landing pad, comes down and lands. A message tells you it is at the dock, with a countdown of thirty seconds and a reminder every ten seconds.
 4. Climb into the basket and sit on one of the 12 stools before the countdown ends. Players left outside stay on the pad. If the balloon is full, the others wait for the next one.
 5. At the end of the countdown the balloon takes off with the people on board, flies in a straight line high above the land and climbs over anything in its way.
 6. During the trip you see the balloon from the outside, from behind and a little above, so you can watch it fly. The ride is smooth, but you cannot look around while you travel. You and the other players see you as a seated mannequin with your skin. The normal view comes back when you arrive.
-7. At the destination it comes down, sets you on the boarding platform and shows the name of the station in the middle of the screen. The balloon waits five seconds on the pad, then rises and disappears. Two balloons on the same pad are kept ten seconds apart.
+7. At the destination it comes down, sets you down near its station master and shows the name of the station in the middle of the screen. The balloon waits five seconds on the pad, then rises and disappears. Two balloons on the same pad are kept ten seconds apart.
 
 Good to know:
 
@@ -340,12 +166,12 @@ Good to know:
 - A ticket is refunded in full if the trip never happens: the destination station is removed, a boat station has no water route or its shuttle cannot leave. If you are offline when it happens, you get it back when you return, and if your inventory is full the refund falls at your feet. A balloon that leaves empty or a trip that has already started is not refunded.
 - The braziers of the station do not burn and cannot be put out.
 - A station appears on your world map with a balloon icon and its name once you have discovered it, by walking or flying close to it, or by setting it up yourself. A title announces each new station. Pick a station's icon on the map and choose Share station to let every traveller of the world know it. They get a title too, and the station shows on their map. A station you have not discovered yet shows on the map with its name only when it is near you, and it is missing from the station master's window until you walk or fly close enough to discover it. Select a station on the map to highlight it and follow it with the compass.
-- An operator who removes a station gets the crate back, and the holes left in the ground are filled.
+- An operator who removes a station gets its contract back. The landing pad or the pier end disappears, and what you built around it stays.
 - If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
 - With nobody on board, the balloon leaves empty and the destination leaves the queue.
 - If a station is removed while you travel, the balloon takes you to the station you left, or to the nearest one. With no station left it lands on the ground.
-- If you leave the game during a trip, you are put back on the boarding platform of the station you left when you come back. Logging out is no shortcut to the destination.
-- If the server stops during a trip, no balloon is left in the sky and everyone is put back on the boarding platform of the departure station.
+- If you leave the game during a trip, you are put back near the station master of the station you left when you come back. Logging out is no shortcut to the destination.
+- If the server stops during a trip, no balloon is left in the sky and everyone is put back near the station master of the departure station.
 - A passenger of a balloon or airship flown by someone else who leaves the game during the flight is put back where they boarded.
 
 ## Flying a hot air balloon
@@ -406,7 +232,7 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 - It only burns fuel while it moves or turns. Without fuel the boat drifts to a halt and can still moor.
 - The two paddle wheels turn as you go forward, backward and turn, each at its own speed.
 - Smoke rises lightly from the chimneys while the boat is moored with fuel in the tank, and thickens while it sails.
-- Friends on board when you cast off sit on the seats, 12 of them, and are set down when you moor. For now nobody can jump off with a glider from the boat.
+- Friends on board when you cast off sit on the seats, 12 of them, and are set down when you moor. Nobody can jump off with a glider from the boat.
 - The steamboat can have a pilot too. Use a pilot contract on its helm: the pilot stands at the helm, and you can ask them to take the helm or to rest in the chair of the upper cabin. Your pilot can also take you on trips, see below.
 - The crate is used up when the boat appears. Once moored, the boat is locked like the other vehicles, and an operator can remove it with `/orbishorizon steamboat despawn` and get the crate back.
 
@@ -496,7 +322,6 @@ Do not stand in the cage or on its roof while it rises.
 - The lever is down while the ladder is down or lowering. Pull it again while the ladder moves to reverse it.
 - If you are climbing when the ladder rises, you can finish the climb if you are above the rung that goes away. If the rope catches you, you are set on the ground without harm.
 - Before the airship takes off, the ladders rise first, then the airship leaves by itself. Asking again while they rise only shows a message, and the levers are refused until it has left.
-- An airship set up before this version has wooden rungs and no levers. It gets the rope ladders and levers when it lands next.
 - The gate above each ladder opens by itself when the ladder is fully down and closes when it is fully up. A gate you opened by hand is left alone.
 - If you jump off with a glider or die during a trip with your pilot, the airship goes down until the bottom of the ladder on your side is at most 30 blocks above the ground, lands in blocks and lowers only that ladder. The passengers still on board hear the pilot say so.
 
@@ -526,8 +351,6 @@ Every hot air balloon, airship and tent you set up shows on your world map with 
 
 To let everyone in the world see one of your vehicles or tents, open the world map, pick its icon and choose Share. Choose Stop sharing to hide it again. Only the owner can do this. The balloons of the public transport are not part of this. Stations have their own Share station choice: a station is on your map once you discovered it.
 
-A balloon you set up before this was added has no owner yet. It gets one, the pilot, the next time it lands.
-
 ## Telemetry
 
 The mod sends a few anonymous numbers to help its author see how it is used and fix what breaks. It does this through [Beacon](https://github.com/Alechilles/Beacon), a small telemetry library by Alechilles that is built into the mod. Beacon shows its own consent window to the server owner.
@@ -547,7 +370,7 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 ## For server operators
 
-Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether stations are generated with the world, whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
+Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
 
 ![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
 
@@ -562,14 +385,15 @@ The chain and the helm do everything in play. The `/orbishorizon` commands are f
 | `/orbishorizon balloon despawn` | Removes the nearest balloon within 48 blocks, placed or flying. Its contents drop to the ground, people on board are set on the ground, and you get its crate. |
 | `/orbishorizon airship takeoff`, `land`, `despawn` | The same for the airship. |
 | `/orbishorizon camping back on`, `off` | Shows or hides the camp pack on players' backs, for everyone. |
-| `/orbishorizon camping pack` | Anyone: packs your nearest tent within 8 blocks (for tents set up before camp packs). |
+| `/orbishorizon camping pack` | Anyone: packs your nearest tent within 8 blocks. |
 | `/orbishorizon station list` | Lists the stations of the world with their position and queue. |
-| `/orbishorizon station tp <name>` | Teleports you to the boarding platform of a station. Write spaces as `_`. Names are suggested while you type. |
-| `/orbishorizon station despawn` | Removes the nearest station within 48 blocks, with its station master and its balloon, and fills the holes left in the ground. Passengers in flight are sent to the departure station or the nearest one. You get the crate. |
+| `/orbishorizon station tp <name>` | Teleports you next to the station master of a station. Write spaces as `_`. Names are suggested while you type. |
+| `/orbishorizon station despawn [name]` | Removes the station whose master is nearest within 48 blocks, or the named one, with its station master, its balloon and its landing pad or pier end. What was built around it stays. Passengers in flight are sent to the departure station or the nearest one. You get the contract. |
+| `/orbishorizon station contract balloon\|boat [--player name]` | Gives a station contract to you or to the named player. |
+| `/orbishorizon station unlock <name>`, `lock <name>` | Unlocks a station so that everyone can build on it (only its landing pad or pier end stays locked), or locks it again. |
 | `/orbishorizon station nearest` | Teleports you to the nearest station of the world, of any kind. |
-| `/orbishorizon station planned` | Teleports you above the nearest generated station that is still waiting for its land to be generated. |
-| `/orbishorizon station worldgen on\|off\|show` | Turns the stations generated with the world on or off for the whole server, or shows their state. It is on by default. |
-| `/orbishorizon station recipe on\|off\|show` | Turns the crate recipe on or off for the whole server, or shows its state. It is off by default. |
+| `/orbishorizon station planned` | Teleports you above the nearest generated station that is still waiting for its land to be generated. Only with the Orbis Horizon Worldgen add-on. |
+| `/orbishorizon station worldgen on\|off\|show` | Turns the stations generated with the world on or off for the whole server, or shows their state. It is on by default. Only with the Orbis Horizon Worldgen add-on. |
 | `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon and airship passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
 | `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Holds passengers on their seat with their own view, instead of the outside view. |
 | `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
