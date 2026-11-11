@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.0 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.1 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -30,12 +30,12 @@ Everything in the mod is crafted at the Explorer's workbench. You make it first 
 
 ![The Explorer's workbench at tier 3, with a tent and a steamboat on it and a balloon and an airship floating above](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_workbench.png)
 
-The Camp tab holds the camp packs, the Transport tab the balloons, the airship and the steamboat, and the Gear tab the diving outfit.
+The Camp tab holds the camp packs, the Transport tab the balloons, the airship, the skiff and the steamboat, and the Gear tab the diving outfit.
 
 | Tab | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
 | Camp | Sleeping bag | Small tent | Large tent |
-| Transport | Nothing yet | Small balloon, animal transport balloon | Large balloon, airship, steamboat |
+| Transport | Nothing yet | Small balloon, animal transport balloon, skiff | Large balloon, airship, steamboat |
 | Gear | Nothing yet | Diving outfit | Diving outfit |
 
 ![The Camp tab of the Explorer's workbench](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_bench_camp.png)
@@ -73,6 +73,10 @@ The airship is the last vehicle of your journey. Its thrusters only run on the c
 ### Steamboat
 
 The steamboat uses late game materials, including fire essence, which only drops as loot. Like the airship, it carries all its workbenches, so you bring one of each as an item.
+
+### Skiff
+
+The skiff is a small propeller boat for a pilot and one passenger, made of palm wood. It is the one vehicle that goes back into its crate wherever you are, so it can follow you from one ocean to another.
 
 ### Balloon station
 
@@ -245,6 +249,16 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 - The chart on the desk in the cabin does the same without talking to the pilot.
 - If the pilot cannot find a place to moor, the boat sails back along its route and tries again. If no place fits even there, the pilot sets everyone down on the water beside the boat, stays aboard and moors as soon as there is room.
 
+## Sailing the skiff
+
+![The skiff on a lake at night, its pilot at the helm and the deck lamp lit](https://github.com/keepkoolz/orbis-horizon/raw/main/images/simple_boat.png)
+
+- Use the crate while aiming at a lake, a river or the sea, at the water where the stern should be. The skiff needs open water under its hull and room above, otherwise a message tells you and you keep the crate.
+- Stand behind the helm and use it to cast off, and again to stop. The skiff needs no fuel. It goes as fast as the shuttle boat, backs up slowly and stops at the shore. A stool seats your passenger.
+- To pack it away, use the crate standing on its deck and stay close to it while the bar fills up, 10 seconds. Walk away, or use it again, and the packing is called off. The skiff then goes back into a crate that lands in your inventory, or at your feet if it is full. Only you, or an operator, can pack it, nobody else may be aboard (you can be), and it must be moored: a skiff under way refuses.
+- The chest of the skiff keeps its contents in the crate. They stay out of reach until you set the skiff up again, in any ocean, and everything is back in the chest.
+- Once moored, the skiff is locked like the other vehicles. An operator can also remove it with `/orbishorizon steamboat despawn`.
+
 ## Catching animals
 
 The animal transport balloon has an iron cage hanging from a chain under its basket, and two levers in the basket.
@@ -386,6 +400,7 @@ The chain and the helm do everything in play. The `/orbishorizon` commands are f
 | `/orbishorizon airship takeoff`, `land`, `despawn` | The same for the airship. |
 | `/orbishorizon camping back on`, `off` | Shows or hides the camp pack on players' backs, for everyone. |
 | `/orbishorizon camping pack` | Anyone: packs your nearest tent within 8 blocks. |
+| `/orbishorizon boat pack` | Anyone: packs your nearest skiff within 8 blocks, under the same rules as the crate on its deck. |
 | `/orbishorizon station list` | Lists the stations of the world with their position and queue. |
 | `/orbishorizon station tp <name>` | Teleports you next to the station master of a station. Write spaces as `_`. Names are suggested while you type. |
 | `/orbishorizon station despawn [name]` | Removes the station whose master is nearest within 48 blocks, or the named one, with its station master, its balloon and its landing pad or pier end. What was built around it stays. Passengers in flight are sent to the departure station or the nearest one. You get the contract. |
