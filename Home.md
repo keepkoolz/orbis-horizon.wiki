@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.1 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.2 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -118,7 +118,7 @@ The Gear tab of the Explorer's workbench holds the crude diving outfit: a mask, 
 
 Hold the crate (or a station contract or plan) and use the secondary click (usually right click) on the ground a few blocks in front of you. While you hold it, a preview shows where the structure will go and which way it will face. The structure appears facing you. Grass and flowers are fine, they get replaced, but no crate can be placed under water.
 
-You cannot set up a balloon, an airship or a tent close to a station's landing pad. The message names the station. You can only own one airship at a time, so a second airship crate is refused while the first one is on the ground or in flight.
+You cannot set up a balloon, an airship or a tent close to a station's landing pad. The message names the station.
 
 ### Camps
 
@@ -160,7 +160,7 @@ When you place the landing pad or the pier end of a station, a window asks for i
 3. A balloon appears above the landing pad, comes down and lands. A message tells you it is at the dock, with a countdown of thirty seconds and a reminder every ten seconds.
 4. Climb into the basket and sit on one of the 12 stools before the countdown ends. Players left outside stay on the pad. If the balloon is full, the others wait for the next one.
 5. At the end of the countdown the balloon takes off with the people on board, flies in a straight line high above the land and climbs over anything in its way.
-6. During the trip you see the balloon from the outside, from behind and a little above, so you can watch it fly. The ride is smooth, but you cannot look around while you travel. You and the other players see you as a seated mannequin with your skin. The normal view comes back when you arrive.
+6. During the trip you see the balloon from the outside, from behind and a little above, so you can watch it fly. Move the mouse to swing the view around the balloon. You and the other players see you as a seated mannequin with your skin. The normal view comes back when you arrive.
 7. At the destination it comes down, sets you down near its station master and shows the name of the station in the middle of the screen. The balloon waits five seconds on the pad, then rises and disappears. Two balloons on the same pad are kept ten seconds apart.
 
 Good to know:
@@ -220,6 +220,7 @@ Balloons stop at the surface of water and lava, so you never sink. The ladders f
 - Ask your pilot for a trip with Take us to... and pick a map marker, a balloon station or a boat station. The pilot only offers places this balloon has already flown past. You need a free slot in your action bar for the captain's map, and you count as one of the travellers.
 - The pilot flies alone, in a straight line, climbs over obstacles and burns fuel like a pilot would. At the end the balloon is set down on the ground close to your destination, outside the protected area of any station. If there is no free spot, it sets down where it is.
 - Select the captain's map to stop on the way. A countdown shows, then the pilot lands where the balloon is. The same happens if you run out of fuel during the trip. If the captain jumps, dies or leaves the game, the balloon also sets down.
+- A large balloon with a pilot can be called to a balloon station it has already visited, see Calling a vehicle to a station.
 
 ### When the fuel runs out
 
@@ -315,6 +316,7 @@ Do not stand in the cage or on its roof while it rises.
 - Talk to your pilot to give orders. Tell the pilot "I take the helm" and the pilot walks through the cabin door to the stool and sits there, so you can fly. Ask the pilot to "Take the helm back" and the pilot walks back to the helm. Nobody else gives orders to your pilot.
 - While the pilot holds the helm, or has not sat down yet, the helm refuses to take off and tells you why. You take off with the pilot seated on the stool.
 - The stool of the pilot is no passenger seat, so a ship with a pilot carries the captain and 14 passengers. During the flight the pilot is shown as a seated mannequin on the stool, and sits down for real once you land.
+- Every airship, steamboat and large balloon you set down asks for a name (3 to 24 characters, each name used once among your vehicles). If you close the window, the vehicle is called after its type and a number, such as Airship 1. A vehicle that has no name yet is named the first time you talk to its pilot, who asks what the ship is called. Pick Rename the ship in the pilot's orders to change the name later.
 - If you remove the airship with the admin command, the pilot goes with it and no contract is given back.
 - If your pilot ever gets stuck, stand within 48 blocks of the airship and type `/orbishorizon airship pilot reset`. The captain (or an admin) can use it: the pilot is put back at their post. A pilot that cannot reach a post also puts itself back there after a short while.
 
@@ -339,15 +341,17 @@ Do not stand in the cage or on its roof while it rises.
 - The gate above each ladder opens by itself when the ladder is fully down and closes when it is fully up. A gate you opened by hand is left alone.
 - If you jump off with a glider or die during a trip with your pilot, the airship goes down until the bottom of the ladder on your side is at most 30 blocks above the ground, lands in blocks and lowers only that ladder. The passengers still on board hear the pilot say so.
 
-### Calling your airship to a station
+### Calling a vehicle to a station
 
 ![A recalled airship above a station, its rope ladder down](https://github.com/keepkoolz/orbis-horizon/raw/main/images/airship_recall.png)
 
-- If your airship is parked and has a pilot, talk to the stationmaster of any balloon station in the same world that your airship has already visited and pick Recall my airship. Your pilot sends a pigeon: the ship appears about 120 blocks away, flies in without using fuel and settles in blocks above the station, with a rope ladder hanging down to the boarding platform. The stationmaster refuses if you have no airship with a pilot, if your pilot has never been to that station, if it is already in the air, if a recall is already under way or if the quay is busy.
-- The ladder comes down rung by rung, and the minute starts when it touches the bottom. Anyone who is still on the ladder when the airship leaves is set on the ground. Departure is announced at 30 and 10 seconds.
-- You can leave early: give the pilot a destination order or take the helm yourself.
-- When the minute is over, with you aboard and the pilot at the helm, the pilot asks where to go. Pick a destination, or close the window and the airship moves away. If you are not aboard, the airship also moves about 70 blocks from the station and waits for you in the air there, so the quay is free again. Its pilot is back at the helm when it stops.
-- Nothing lands above the station. If the station is removed the airship sets down where it is, and after a server restart a ship that was flying in is put down at its waiting spot away from the station, and one that was waiting above the station leaves at once for that spot. Players who were offline aboard are put on the quay when they come back.
+- If an airship or a large balloon of yours is parked and has a pilot, talk to the stationmaster of any balloon station in the same world that the vehicle has already visited and pick Recall a vehicle. The window lists your vehicles with a pilot by name, type, direction and distance, the nearest first. Pick one and the pilot sends a pigeon. The stationmaster refuses if the vehicle has never been to that station, if it is already in the air, if a recall is already under way, if travellers are still aboard or if the quay is busy.
+- The vehicle appears about 120 blocks away and flies in without using fuel.
+- An airship settles in blocks above the station, with a rope ladder hanging down to the boarding platform. The ladder comes down rung by rung, and the minute starts when it touches the bottom. Anyone who is still on the ladder when the airship leaves is set on the ground.
+- A large balloon comes down onto the quay itself, where you walk into its basket. The minute starts when it is set down. If something blocks the quay, the balloon lands about 70 blocks away instead and the stationmaster tells you.
+- Departure is announced at 30 and 10 seconds. You can leave early: give an airship pilot a destination order or take the helm yourself.
+- When the minute is over, with you aboard and the pilot at the helm, the pilot asks where to go. Pick a destination, or close the window and the vehicle moves away with you. If you are not aboard, it moves about 70 blocks from the station and waits for you there, so the quay is free again. An airship waits in the air, a large balloon lands on the ground. Its pilot is back at the helm when it stops.
+- If the station is removed, a vehicle in flight sets down where it is, and a large balloon waiting on its quay stays there. After a server restart a vehicle that was flying in is put down at its waiting spot away from the station, and one that was waiting at the station leaves at once for that spot. Players who were offline aboard are put on the quay when they come back.
 
 ## Good to know
 
