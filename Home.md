@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.2 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.3 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -30,13 +30,13 @@ Everything in the mod is crafted at the Explorer's workbench. You make it first 
 
 ![The Explorer's workbench at tier 3, with a tent and a steamboat on it and a balloon and an airship floating above](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_workbench.png)
 
-The Camp tab holds the camp packs, the Transport tab the balloons, the airship, the skiff and the steamboat, and the Gear tab the diving outfit.
+The Camp tab holds the camp packs, the Transport tab the balloons, the airship, the skiff and the steamboat, and the Gear tab the explorer's journal and the diving outfit.
 
 | Tab | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
 | Camp | Sleeping bag | Small tent | Large tent |
 | Transport | Nothing yet | Small balloon, animal transport balloon, skiff | Large balloon, airship, steamboat |
-| Gear | Nothing yet | Diving outfit | Diving outfit |
+| Gear | Explorer's journal | Diving outfit | Diving outfit |
 
 ![The Camp tab of the Explorer's workbench](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorer_bench_camp.png)
 
@@ -113,6 +113,18 @@ The station master sells the pilot contract, like the one at a balloon station. 
 ### Diving gear
 
 The Gear tab of the Explorer's workbench holds the crude diving outfit: a mask, a suit, gloves and fins. The mask gives you more air under water. While you wear the outfit, the mod's own air bar replaces the game's one.
+
+## The explorer's journal
+
+The explorer's journal is a collection book. Aim at a piece of furniture, a bed in a village or a statue in a ruin, and use the secondary click (usually right click) to examine it. The journal notes it down and says so in the chat. Use the secondary click anywhere else, on the ground or in the air, and it opens your album. A door left open counts too, aim at it and you get the door.
+
+Each piece you find goes into your album, sorted by family. Nineteen families are waiting, from the ruins of a lost civilisation and the villages to frozen castles, desert temples, taverns and goblin lairs. A family only shows up in the album once you have found its first piece, so you never know how many pages are still to come. Use the primary click, or the secondary click away from any furniture, to open the album. The album opens like a book. The left page tells the story of a family, the right page holds its pieces, and a red bookmark brings you back to the index. The pieces you have found show their icon and name, the others stay a question mark. Pick a found piece to read what the explorer wrote about it and where you found it.
+
+![The explorer's journal open on its index, with the families found so far on the left page and the journal's story on the right page](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorers_journal.png)
+
+None of these pieces has a recipe in the game. Examining one teaches you how to build it, and you can then make it at the furniture bench of the game. A sound tells you when a recipe sinks in.
+
+Find every piece of a family and you are given a title, with a fanfare on screen. It shows in your album and stays yours. The album belongs to you alone, each traveller starts with a blank journal.
 
 ## Setting up and packing away
 
@@ -388,7 +400,7 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 ## For server operators
 
-Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
+Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
 
 ![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
 
