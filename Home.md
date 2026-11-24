@@ -404,6 +404,8 @@ Every recipe of the mod can be switched off, and a few world settings can be cha
 
 ![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
 
+With the Orbis Horizon Worldgen add-on, builders also get a chimney smoke block. It is invisible and you can walk through it. Set it just above the mouth of a chimney and a light grey plume rises several blocks high. It sits in the creative inventory under Decoration, among the effect blocks, and `/give Orbis_Chimney_Smoke` hands you one. Break it, aiming just above the chimney, to put the smoke out.
+
 ## Commands
 
 The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use, and `/orbishorizon map sharestation`, which any traveller can use for a station they know (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
