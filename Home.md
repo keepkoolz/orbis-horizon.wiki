@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.3 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.4 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -82,7 +82,7 @@ The skiff is a small propeller boat for a pilot and one passenger, made of palm 
 
 ![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
 
-A station is not crafted. It comes from a contract that a station master sells in his window, for 1,000 life essences or, if you have fewer, 10 concentrated life essences. An operator can change the price (see For server operators) and can give contracts with a command. In a new world with no station, the first traveller to arrive is handed a balloon contract, once.
+A station is not crafted. It comes from a contract that a station master sells in his window, for 1,000 life essences or, if you have fewer, 10 concentrated life essences. An administrator can change the price (see For server administrators) and can give contracts with a command. In a new world with no station, the first traveller to arrive is handed a balloon contract, once.
 
 ![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
 
@@ -102,13 +102,11 @@ What is locked and what is free:
 
 ### Boat station
 
-The boat station works like the balloon station, with its own contract sold by the station master of a boat station. Use the contract on a block you can stand on, talk to your station master, then choose Pier end only or Complete station and place the plan. Aim at the water's edge, looking at the water, so the pier reaches out over the lake or the sea. For Pier end only, aim at the last block of your own pier: the pier end attaches right after it, toward the water, and carries on in the direction of your pier whatever the angle you look from. The station adjusts to the water level, and its planks and posts are built from the wood of the trees around it: birch in a birch forest, fir in a fir forest, palm on a tropical beach. The placement is refused where the shuttle boat would have no way out to open water, and the message tells you when the boat could not moor. A boat station must be at least 64 blocks from another boat station.
+The boat station works like the balloon station, with its own contract sold by the station master of a boat station. Use the contract on a block you can stand on, talk to your station master, then choose Pier end only or Complete station and place the plan. Aim at the water's edge, looking at the water, so the pier reaches out over the lake or the sea. For Pier end only, aim at the last block of your own pier: the pier end attaches right after it, toward the water, and carries on in the direction of your pier whatever the angle you look from. The station adjusts to the water level, and its planks and posts are built from the wood of the trees around it: birch in a birch forest, fir in a fir forest, palm on a tropical beach. The placement is refused where a skiff could not moor at the pier end, and the message tells you why. A boat station must be at least 64 blocks from another boat station.
 
-If the pier is set close to a beach, the sea floor in front of the pier end is dug into a natural bowl, up to 4 blocks deep along its middle, so the shuttle boat can moor. Only natural ground is dug: a block you built in the way refuses the placement and the message names it. Only the end of the pier is locked. In front of it, the corridor of the shuttle stays free: a strip 17 blocks wide and at least 20 blocks long, from one block under the water to 8 blocks above it. The rest is yours to build.
+If the pier is set close to a beach, the sea floor in front of the pier end is dug into a natural bowl, up to 4 blocks deep along its middle, so a skiff can moor. Only natural ground is dug: a block you built in the way refuses the placement and the message names it. Only the end of the pier is locked. Beside it, the berth where the skiff moors, 5 blocks wide and 9 long, stays free of blocks. The rest is yours to build.
 
-After you name your boat station, the station master hands you one more plan, for the arrival point. Hold it and a lantern shows where travellers will stand, on top of the block you aim at. Use it on a solid block near the pier end and travellers who come in by shuttle are set down there instead of at the end of the pier. Place it again to move it. If you lose the plan, ask the station master for another one in his window. Only the owner of the station can choose the point.
-
-The station master sells the pilot contract, like the one at a balloon station. Choose another boat station in his window and a shuttle boat sails in to the pier, driverless, by a water route it charts between the two stations. Step aboard from the pier while the 30 second countdown runs: the small boat seats up to 6 travellers, and anyone left over stays on the pier. It sails to the other station, sets you down at the arrival point of that station, or at the end of its pier if none is chosen, with a welcome and sails off again. In frozen seas the shuttle boat breaks its way through the ice floes and sails around the icebergs. If the destination pier is busy, it waits its turn offshore. Only stations on the same sea or lake can be linked: a destination with no water route between them is dropped from the queue. Its window lists the other boat stations of the world, with their direction and distance. Boat stations appear on the world map like the balloon stations. Quitting the game during a crossing never gets you there early: you wait where you left from. If a station is removed while a shuttle sails to it, the shuttle turns back to the station it left from, or to the nearest other one.
+The station master of a boat station rents skiffs. Talk to him and choose Rent a skiff: a skiff appears at the berth by the end of the pier, ready to sail. You can rent one skiff at a time, and if the berth is busy you try again in a moment. The skiff goes away 30 seconds after nobody is left aboard, and the contents of its chest drop where it stood, so take your things with you. A rented skiff cannot be packed into a crate. His window also sells the pilot contract and the boat station contract, like at a balloon station. Boat stations appear on the world map like the balloon stations.
 
 ### Diving gear
 
@@ -120,7 +118,9 @@ The explorer's journal is a collection book. Aim at a piece of furniture, a bed 
 
 Each piece you find goes into your album, sorted by family. Nineteen families are waiting, from the ruins of a lost civilisation and the villages to frozen castles, desert temples, taverns and goblin lairs. A family only shows up in the album once you have found its first piece, so you never know how many pages are still to come. Use the primary click, or the secondary click away from any furniture, to open the album. The album opens like a book. The left page tells the story of a family, the right page holds its pieces, and a red bookmark brings you back to the index. The pieces you have found show their icon and name, the others stay a question mark. Pick a found piece to read what the explorer wrote about it and where you found it.
 
-![The explorer's journal open on its index, with the families found so far on the left page and the journal's story on the right page](https://github.com/keepkoolz/orbis-horizon/raw/main/images/explorers_journal.png)
+![The explorer's journal index in three parts, Travels, Tavern news and Furniture album, with the foreword and its quill and inkwell on the right page](https://github.com/keepkoolz/orbis-horizon/raw/main/images/homepage.png)
+
+![The explorer's journal open on the Ancient age family, its story on the left page and the pieces found so far among question marks on the right page](https://github.com/keepkoolz/orbis-horizon/raw/main/images/furnitures.png)
 
 None of these pieces has a recipe in the game. Examining one teaches you how to build it, and you can then make it at the furniture bench of the game. A sound tells you when a recipe sinks in.
 
@@ -138,14 +138,14 @@ You cannot set up a balloon, an airship or a tent close to a station's landing p
 
 - Hold a camp pack, crouch and right-click the ground. The camp appears in front of you and the pack leaves your hand. If a tree, a rock or a wall is in the way, a message tells you and you keep the pack. The camp shows a little pack on the ground, at the entrance (at the head of the bed for the sleeping bag).
 - When you want to leave, use the pack on the ground. The camp packs itself away and the pack comes back to you, or falls at your feet if your inventory is full.
-- Only the player who set up the camp, or an operator, can pack it.
+- Only the player who set up the camp, or an administrator, can pack it.
 - What you left in the campfire and the chests stays with the camp. It goes into the pack when you pack, and comes back into the same chests and campfire when you set the pack up again, wherever that is.
 - Stand up and use a Small or Large tent pack to open the chests it carries, without setting the camp up. You can take things out and put things in, right from your backpack, and the next camp you set up holds them. The sleeping bag has no chest, so using it standing only reminds you to crouch.
 - A camping pack cannot be put in the chest of a tent, whether it is full or empty. If one ends up there anyway, it falls on the ground when you pack the tent.
 - The sleeping bag packs itself when you wake up after a full night. If you get up early, die or leave the game, it stays where it is until you pack it by hand.
 - The Small tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the pack like the rest.
 - Whenever you sleep in a camp, that camp becomes your camp respawn point in this world. Only one at a time, and your normal beds are not touched. Packing the camp does not remove it: you come back where you last slept. If the spot is blocked, you are moved to a free spot within 8 blocks. To forget it, open the world map, open the menu of the house icon of that camp and choose "Forget this respawn point" (this works even after the camp is packed). Your normal beds keep their icon without this entry. Your camp spot and your beds never replace each other, even when the game's window says it will replace a nearby point: the mod puts the other one back. When you fall, you come back to whichever spot is nearest.
-- A camp pack in your inventory shows on your back, with the colour of its level (brown, green, orange). Operators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
+- A camp pack in your inventory shows on your back, with the colour of its level (brown, green, orange). Administrators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
 - In the Small tent, when you get out of bed or wake up in the morning, you step out by the entrance.
 - The ladders at the entrance of the Large tent are decoration. You cannot climb them.
 
@@ -153,7 +153,11 @@ You cannot set up a balloon, an airship or a tent close to a station's landing p
 
 - The crate is used up when the vehicle appears.
 - Once placed, balloons and the airship are locked: their blocks cannot be broken and nothing can be built on them. The burner, the chain, the chests, the seats and the workbenches still work.
-- A balloon cannot go back into its crate. An operator can remove one with a command and gets the crate back.
+- A balloon cannot go back into its crate. An administrator can remove one with a command and gets the crate back.
+
+The index has three parts: Travels, Tavern news and the furniture album, which each show up once they have something to list. Travels opens a map of the balloon stations you know, with each station as a red dot and its name, a compass rose and ink drawings of the mountains, forests and dunes around them. Pick a first station, then a second one, and the journal works out the route between them with the fewest legs. You tick the legs off as you go. Sea ports do not appear on this map. The journal never starts a trip, you still talk to the station master.
+
+![The station map of the explorer's journal, the stations as red dots with their names, a compass rose and ink drawings of mountains, forests and dunes](https://github.com/keepkoolz/orbis-horizon/raw/main/images/station_map.png)
 
 ## Travelling between stations
 
@@ -161,9 +165,11 @@ Balloon stations are for travelling without piloting or refuelling anything.
 
 ### Stations found in the wild
 
-You do not have to build every station yourself, if you add the optional Orbis Horizon Worldgen add-on. You download it from the Orbis Horizon page on CurseForge, in the same project, and put its file in your Mods folder next to the mod itself. The game lists it switched off, like Orbis Horizon itself, both when you create a world and in a world you already play: tick both in that world's mod list (for a world you already play, reopen it afterwards). Without it, the world builds no stations of its own and you found your own with contracts. With it, as new land is generated, the world gets its own stations. Balloon stations stand across the land, and near the portals of the Forgotten Temple you will find one a short walk away. Ports are built along the sea coasts, each one with a partner port across the water so the shuttle boat has somewhere to go. Each one has an invented name that fits its region, and the ports' names start with "Port". Stations of the same kind are always far apart.
+You do not have to build every station yourself, if you add the optional Orbis Horizon Worldgen add-on. You download it from the Orbis Horizon page on CurseForge, in the same project, and put its file in your Mods folder next to the mod itself. The game lists it switched off, like Orbis Horizon itself, both when you create a world and in a world you already play: tick both in that world's mod list (for a world you already play, reopen it afterwards). Without it, the world builds no stations of its own and you found your own with contracts. With it, as new land is generated, the world gets its own stations. Balloon stations stand across the land, and near the portals of the Forgotten Temple you will find one a short walk away. Ports are built along the sea coasts, each one with a partner port across the water. Each one has an invented name that fits its region, and the ports' names start with "Port". Stations of the same kind are always far apart.
 
-Stations that already stand in your world keep working if you later remove the add-on, and one an operator removed is never rebuilt. They belong to nobody, they stay fully locked unless an operator lets players build on them (see For server operators), and they work like the stations you set up: discover one by passing near it, talk to its station master, pay your ticket and go. Only an operator can remove one, and it never comes back. Land that was already explored before the mod was installed never gets one, so head for new horizons. An operator can switch them off for the whole server (see For server operators), and the lines for it in the configuration window only appear with the add-on.
+![A balloon station of dark timber with its stairs, among the houses of a desert village](https://github.com/keepkoolz/orbis-horizon/raw/main/images/station.png)
+
+Stations that already stand in your world keep working if you later remove the add-on, and one an administrator removed is never rebuilt. They belong to nobody, they stay fully locked unless an administrator lets players build on them (see For server administrators), and they work like the stations you set up: discover one by passing near it, talk to its station master, pay your ticket and go. Only an administrator can remove one, and it never comes back. Land that was already explored before the mod was installed never gets one, so head for new horizons. An administrator can switch them off for the whole server (see For server administrators), and the lines for it in the configuration window only appear with the add-on.
 
 When you place the landing pad or the pier end of a station, a window asks for its name (3 to 24 characters, each name used once). If you close it, the station is called "Station N". A block in the way refuses the placement, and the message names the block and its position. A station only joins the network once its pad or pier stands.
 
@@ -179,16 +185,80 @@ Good to know:
 
 - Only one player at a time can talk to the station master. If he is busy, wait a moment.
 - A ticket costs 100 life essences, or 1 concentrated life essence if you have fewer than 100 essences. The player who picks a destination pays once for it, creative mode included, and the price is shown in the window. A destination that is already queued, or a full queue, costs nothing.
-- A ticket is refunded in full if the trip never happens: the destination station is removed, a boat station has no water route or its shuttle cannot leave. If you are offline when it happens, you get it back when you return, and if your inventory is full the refund falls at your feet. A balloon that leaves empty or a trip that has already started is not refunded.
+- A ticket is refunded in full if the trip never happens: the destination station is removed. If you are offline when it happens, you get it back when you return, and if your inventory is full the refund falls at your feet. A balloon that leaves empty or a trip that has already started is not refunded.
 - The braziers of the station do not burn and cannot be put out.
 - A station appears on your world map with a balloon icon and its name once you have discovered it, by walking or flying close to it, or by setting it up yourself. A title announces each new station. Pick a station's icon on the map and choose Share station to let every traveller of the world know it. They get a title too, and the station shows on their map. A station you have not discovered yet shows on the map with its name only when it is near you, and it is missing from the station master's window until you walk or fly close enough to discover it. Select a station on the map to highlight it and follow it with the compass.
-- An operator who removes a station gets its contract back. The landing pad or the pier end disappears, and what you built around it stays.
+- An administrator who removes a station gets its contract back. The landing pad or the pier end disappears, and what you built around it stays.
 - If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
 - With nobody on board, the balloon leaves empty and the destination leaves the queue.
 - If a station is removed while you travel, the balloon takes you to the station you left, or to the nearest one. With no station left it lands on the ground.
 - If you leave the game during a trip, you are put back near the station master of the station you left when you come back. Logging out is no shortcut to the destination.
 - If the server stops during a trip, no balloon is left in the sky and everyone is put back near the station master of the departure station.
 - A passenger of a balloon or airship flown by someone else who leaves the game during the flight is put back where they boarded.
+
+## Villages and hamlets
+
+With the Orbis Horizon Worldgen add-on, new land gets villages and hamlets, each with residents who go about their day. Their buildings are locked like the stations, and hostile creatures do not spawn inside them, so a village is a safe place to rest. Some villages grow around a balloon station.
+
+![A village at sunset seen from a hill, smoke rising from the chimneys of the red tiled roofs and a tavern in the middle](https://github.com/keepkoolz/orbis-horizon/raw/main/images/village.png)
+
+Most villages have a tavern or a large inn. The barkeeper stands at the bar and sells meals and drinks. Waiters walk the room and regulars sit at the tables, each with a first name. The barkeeper is also the one to ask for the news (see Tavern rumours). Some days a pilot sits at the bar and can be hired, like at a station.
+
+![A two-storey tavern with tables on its terrace and a resident seated outside](https://github.com/keepkoolz/orbis-horizon/raw/main/images/tavern.png)
+
+![Inside a tavern lit by candle chandeliers, residents at the tables with their names above their heads](https://github.com/keepkoolz/orbis-horizon/raw/main/images/tavern2.png)
+
+![A large half-timbered inn with two wings](https://github.com/keepkoolz/orbis-horizon/raw/main/images/inn.png)
+
+Other buildings have a resident who sells what the place makes. Talk to them to open their shop. Goods are paid in life essences.
+
+- The baker sells bread and pies at the counter of the bakery.
+- The farmer works around the farm and sells crops, seeds and farm goods. The stock follows the climate of the site, so a farm in a cold region does not sell what grows in a warm one.
+- The trapper lives in a cabin outside the villages and sells raw hides.
+- The witch keeps house in her home and sells potions.
+
+![A two-storey bakery with a striped awning over its counter, a table and barrels outside](https://github.com/keepkoolz/orbis-horizon/raw/main/images/bakery.png)
+
+![A farmhouse with a red tiled roof, a vegetable garden, a fence, chickens on the roof and the farmer at the garden](https://github.com/keepkoolz/orbis-horizon/raw/main/images/farm.png)
+
+A shop restocks with the game day, so come back another day if a good is gone. Villagers sleep at home at night and spend the day at the tavern, the inn or the bakery. Some houses are for sale (see Houses for sale).
+
+## Houses for sale
+
+With the Orbis Horizon Worldgen add-on, some of the houses in the villages and hamlets are for sale. You spot them by the sign hanging near the door, painted with a key above a few gold coins. Not every house has one, and a village keeps at least one house that is not for sale.
+
+![A village house waiting for a buyer, its sign by the door](https://github.com/keepkoolz/orbis-horizon/raw/main/images/for_sale.png)
+
+Use the sign to open the offer. A small house costs 200 life essences and a medium one 500. Concentrated life essences count for 100 each and pay the hundreds first, and your life essences pay the rest. The sign comes down when you buy.
+
+Houses in a village are locked, like the rest of its buildings. Once you buy one, it is open to everyone on the server. You and any other player can change it, furnish it or knock it down to build something new on the plot. If an administrator has already opened the village, the sign tells you the house is free and costs nothing.
+
+### Villagers' houses
+
+A house that is not for sale belongs to a villager, and its sign shows a head in a straw hat. Use the sign to learn the villager's name. By day the villager spends time at the tavern, the inn or the bakery, sitting at a table, and comes home in the evening to sleep in bed until morning.
+
+You can buy the house from the villager. Talk to them and the offer opens, at twice the price of an empty house of the same size. Once you pay, the villager leaves the village for good and the house is yours, open to everyone like any house you buy.
+
+### Owner sign
+
+When you buy a house, a sign with a head in a gold frame takes the place of the for sale sign. Use it to show whose house it is. Only you can take the sign down. Break it and it goes into your inventory with your name on it, and you can put it up wherever you like, on another house or on a build of your own. If your inventory is full, the sign stays where it is until you make room. Other players cannot break it, and nobody else can place it.
+
+## Tavern rumours
+
+With the Orbis Horizon Worldgen add-on, the taverns and inns of the villages are full of talk. Every day the barkeeper knows one regular who has heard of a place. Use the barkeeper and pick Ask for the news. The chat tells you the regular's name and whether they sit at the bar or at a table, and from then on their first name shows above their head for the day. Until you have asked, they are an ordinary customer.
+
+Talk to the regular with empty hands and you only get a hint: a direction and a rough distance. Hold one of the barkeeper's mugs and use the regular again, and the mug is gone and the place goes on your world map. If you happen to bring their favourite drink, one chance in four, the map shows the exact spot. Otherwise the marker carries a question mark and the regular was only roughly right: the place lies somewhere within 120 blocks, so search around it.
+
+The regular may tell of a village, a hamlet, a trapper's cabin or a witch's house, or of a place where danger and treasure wait: a skeleton outpost, a mage tower, a Trork castle, an Outlander camp, the entrance of an Outlander temple or a portal temple. Villages, hamlets, cabins and witch houses are the likeliest, even before anyone has set foot there, since they have no marker on the map. The place is always between 300 and 2,000 blocks from the tavern. If the settlement is moved or given up before you arrive, the rumour follows it or fades with a short message.
+
+![The Rumours page of the explorer's journal, with a confirmed Outlander camp on the right page](https://github.com/keepkoolz/orbis-horizon/raw/main/images/rumours.png)
+
+- You carry three rumours at most. A tavern gives you only one a day, and you can ask the regular again for the hint but not for a second place.
+- Come within 32 blocks of the real place, and a title confirms the rumour and the marker disappears. Near a question-mark marker, only the real place counts, not the marker.
+- The explorer's journal keeps every confirmed rumour in its Rumours page, with the coordinates and a line about how you found it. A small quill beside each title strikes out a rumour you carry or erases a memory, after you confirm in ink. An erased memory leaves the book but the place stays known to you.
+- A place you have already found is never told to you again, whether you reached it by a rumour or simply walked by. A tavern may have nothing for you on a given day. The barkeeper then says so, and another tavern may know more.
+- A rumour is not shared with a player who already knows the place.
+- Pick the marker of a rumour on the map to share it with the other players of the world, or to forget it. Sharing follows the same server setting as shared stations.
 
 ## Flying a hot air balloon
 
@@ -251,13 +321,14 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 - Smoke rises lightly from the chimneys while the boat is moored with fuel in the tank, and thickens while it sails.
 - Friends on board when you cast off sit on the seats, 12 of them, and are set down when you moor. Nobody can jump off with a glider from the boat.
 - The steamboat can have a pilot too. Use a pilot contract on its helm: the pilot stands at the helm, and you can ask them to take the helm or to rest in the chair of the upper cabin. Your pilot can also take you on trips, see below.
-- The crate is used up when the boat appears. Once moored, the boat is locked like the other vehicles, and an operator can remove it with `/orbishorizon steamboat despawn` and get the crate back.
+- The crate is used up when the boat appears. Once moored, the boat is locked like the other vehicles, and an administrator can remove it with `/orbishorizon steamboat despawn` and get the crate back.
 
 ### Trips with the steamboat pilot
 
 - While you sail, tell your pilot "Note this place" to keep a stop. The boat remembers the stops you noted and the boat stations you have reached.
-- Talk to your pilot and pick Take us to.... The window lists your stops first, then the boat stations you have already reached, nearest first. A title announces each boat station the first time you reach it. Pick one and the pilot sails there alone, by the way you went and across open water where it is clear, then moors.
+- Talk to your pilot and pick Take us to.... The window lists your stops first, then the boat stations you have already reached, nearest first. A title announces each boat station the first time you reach it. Pick one and the pilot sails there alone, by the way you went, then moors.
 - The boat only goes where it has already been. A place you never sailed to is not offered.
+- If the log of your trips holds no way to a place, the pilot tells you they know no route there, and the boat stays where it is.
 - Press Forget next to a stop to remove it from the list.
 - The chart on the desk in the cabin does the same without talking to the pilot.
 - If the pilot cannot find a place to moor, the boat sails back along its route and tries again. If no place fits even there, the pilot sets everyone down on the water beside the boat, stays aboard and moors as soon as there is room.
@@ -267,10 +338,10 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 ![The skiff on a lake at night, its pilot at the helm and the deck lamp lit](https://github.com/keepkoolz/orbis-horizon/raw/main/images/simple_boat.png)
 
 - Use the crate while aiming at a lake, a river or the sea, at the water where the stern should be. The skiff needs open water under its hull and room above, otherwise a message tells you and you keep the crate.
-- Stand behind the helm and use it to cast off, and again to stop. The skiff needs no fuel. It goes as fast as the shuttle boat, backs up slowly and stops at the shore. A stool seats your passenger.
-- To pack it away, use the crate standing on its deck and stay close to it while the bar fills up, 10 seconds. Walk away, or use it again, and the packing is called off. The skiff then goes back into a crate that lands in your inventory, or at your feet if it is full. Only you, or an operator, can pack it, nobody else may be aboard (you can be), and it must be moored: a skiff under way refuses.
+- Stand behind the helm and use it to cast off, and again to stop. The skiff needs no fuel. It backs up slowly and stops at the shore. A stool seats your passenger.
+- To pack it away, use the crate standing on its deck and stay close to it while the bar fills up, 10 seconds. Walk away, or use it again, and the packing is called off. The skiff then goes back into a crate that lands in your inventory, or at your feet if it is full. Only you, or an administrator, can pack it, nobody else may be aboard (you can be), and it must be moored: a skiff under way refuses.
 - The chest of the skiff keeps its contents in the crate. They stay out of reach until you set the skiff up again, in any ocean, and everything is back in the chest.
-- Once moored, the skiff is locked like the other vehicles. An operator can also remove it with `/orbishorizon steamboat despawn`.
+- Once moored, the skiff is locked like the other vehicles. An administrator can also remove it with `/orbishorizon steamboat despawn`.
 
 ## Catching animals
 
@@ -398,9 +469,9 @@ What is never sent: player names or identifiers, positions, world names, station
 
 To switch it all off, answer no in the Beacon consent window, use the `/beacon` commands, or turn the project off in the file `mods/Alechilles_Beacon/Settings/projects/<id>.json`. Beacon's own crash and server statistics reports are covered by the same switch-off settings as the rest. The mod plays exactly the same when telemetry is off. If another mod already ships Beacon, or Beacon is installed on its own, they share a single copy and the same settings.
 
-## For server operators
+## For server administrators
 
-Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an operator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
+Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an administrator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
 
 ![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
 
@@ -408,7 +479,7 @@ With the Orbis Horizon Worldgen add-on, builders also get a chimney smoke block.
 
 ## Commands
 
-The chain and the helm do everything in play. The `/orbishorizon` commands are for operators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use, and `/orbishorizon map sharestation`, which any traveller can use for a station they know (the map menu runs them for you). In single player, the owner of a creative world is an operator. In another world, type `/op self`. On a server, an operator uses `/op add <player>`.
+The chain and the helm do everything in play. The `/orbishorizon` commands are for administrators, except `/orbishorizon map share` and `unshare`, which the owner of a vehicle or tent can use, and `/orbishorizon map sharestation`, which any traveller can use for a station they know (the map menu runs them for you). In single player, the owner of a creative world is an administrator. In another world, type `/op self`. On a server, an administrator uses `/op add <player>`.
 
 | Command | What it does |
 | --- | --- |
