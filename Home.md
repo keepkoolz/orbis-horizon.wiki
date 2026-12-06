@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.4 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.5 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -46,7 +46,7 @@ At tier 2 the plan of the sleeping bag is joined by a small model of the tent, a
 
 ### Camp packs
 
-Tents come in camp packs, a leather backpack that you carry. The three packs are a chain: the sleeping bag, then the Small tent, then the Large tent. Each one is crafted from the one before, and the campfire, beds and chests they need are game items that you craft beforehand.
+Tents come in camp packs, a leather backpack that you carry, with the same leather colour in your hand, on your back and set on the ground. The picture on each icon tells the three apart. The three packs are a chain: the sleeping bag, then the Small tent, then the Large tent. Each one is crafted from the one before, and the campfire, beds and chests they need are game items that you craft beforehand.
 
 ![A sleeping bag set up, with its pack on the ground](https://github.com/keepkoolz/orbis-horizon/raw/main/images/sleepingbag_with_backpack.png)
 
@@ -82,7 +82,7 @@ The skiff is a small propeller boat for a pilot and one passenger, made of palm 
 
 ![The balloon station](https://media.forgecdn.net/attachments/2040/14/deployed_transport_station-png.png)
 
-A station is not crafted. It comes from a contract that a station master sells in his window, for 1,000 life essences or, if you have fewer, 10 concentrated life essences. An administrator can change the price (see For server administrators) and can give contracts with a command. In a new world with no station, the first traveller to arrive is handed a balloon contract, once.
+A station is not crafted. It comes from a contract that a station master sells at their window, for 1,000 life essences or, if you have fewer, 10 concentrated life essences. An administrator can change the price (see For server administrators) and can give contracts with a command. In a new world with no station, the first traveller to arrive is handed a balloon contract, once.
 
 ![The balloon station destination interface](https://media.forgecdn.net/attachments/2040/92/balloon_station_destinations-png.png)
 
@@ -145,7 +145,7 @@ You cannot set up a balloon, an airship or a tent close to a station's landing p
 - The sleeping bag packs itself when you wake up after a full night. If you get up early, die or leave the game, it stays where it is until you pack it by hand.
 - The Small tent has a small chest outside, on the right side as you face the entrance. It keeps its contents in the pack like the rest.
 - Whenever you sleep in a camp, that camp becomes your camp respawn point in this world. Only one at a time, and your normal beds are not touched. Packing the camp does not remove it: you come back where you last slept. If the spot is blocked, you are moved to a free spot within 8 blocks. To forget it, open the world map, open the menu of the house icon of that camp and choose "Forget this respawn point" (this works even after the camp is packed). Your normal beds keep their icon without this entry. Your camp spot and your beds never replace each other, even when the game's window says it will replace a nearby point: the mod puts the other one back. When you fall, you come back to whichever spot is nearest.
-- A camp pack in your inventory shows on your back, with the colour of its level (brown, green, orange). Administrators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
+- A camp pack in your inventory shows on your back. Administrators can switch this off with `/orbishorizon camping back off`. It is switched off by itself if the True Backpack mod is installed.
 - In the Small tent, when you get out of bed or wake up in the morning, you step out by the entrance.
 - The ladders at the entrance of the Large tent are decoration. You cannot climb them.
 
@@ -154,6 +154,7 @@ You cannot set up a balloon, an airship or a tent close to a station's landing p
 - The crate is used up when the vehicle appears.
 - Once placed, balloons and the airship are locked: their blocks cannot be broken and nothing can be built on them. The burner, the chain, the chests, the seats and the workbenches still work.
 - A balloon cannot go back into its crate. An administrator can remove one with a command and gets the crate back.
+- A balloon or an airship takes off from under the snow that weather mods lay on it. Whatever rests on a vehicle and touches nothing else leaves with it at take-off. A roof, a cliff, a tree or a building touching the vehicle stays where it is. The same goes for a tent or a camp you pack away, and for a structure an administrator removes: what rests on its roof goes with it.
 
 The index has three parts: Travels, Tavern news and the furniture album, which each show up once they have something to list. Travels opens a map of the balloon stations you know, with each station as a red dot and its name, a compass rose and ink drawings of the mountains, forests and dunes around them. Pick a first station, then a second one, and the journal works out the route between them with the fewest legs. You tick the legs off as you go. Sea ports do not appear on this map. The journal never starts a trip, you still talk to the station master.
 
@@ -187,7 +188,7 @@ Good to know:
 - A ticket costs 100 life essences, or 1 concentrated life essence if you have fewer than 100 essences. The player who picks a destination pays once for it, creative mode included, and the price is shown in the window. A destination that is already queued, or a full queue, costs nothing.
 - A ticket is refunded in full if the trip never happens: the destination station is removed. If you are offline when it happens, you get it back when you return, and if your inventory is full the refund falls at your feet. A balloon that leaves empty or a trip that has already started is not refunded.
 - The braziers of the station do not burn and cannot be put out.
-- A station appears on your world map with a balloon icon and its name once you have discovered it, by walking or flying close to it, or by setting it up yourself. A title announces each new station. Pick a station's icon on the map and choose Share station to let every traveller of the world know it. They get a title too, and the station shows on their map. A station you have not discovered yet shows on the map with its name only when it is near you, and it is missing from the station master's window until you walk or fly close enough to discover it. Select a station on the map to highlight it and follow it with the compass.
+- A station appears on your world map with a balloon icon and its name once you have discovered it, by walking or flying close to it, or by setting it up yourself. A title announces each new station. Pick a station's icon on the map and choose Share station to let every traveller of the world know it. They get a title too, and the station shows on their map. A station you have not discovered yet shows on the map with its name only when it is near you, and it is missing from the station master's window until you walk or fly close enough to discover it. Stations, villages and hamlets you know stay on your world map wherever they are, but show on the compass at the top of the screen only when you are within 512 blocks of them, and leave it when you arrive: inside a village or a hamlet, or within 40 blocks of a station. Rumours, your vehicles and your tents stay on the compass at any distance. To keep one place on the compass from afar, open the menu of its icon on the world map and choose Follow on compass. It stays there until you arrive or choose Stop following, and you follow one place at a time.
 - An administrator who removes a station gets its contract back. The landing pad or the pier end disappears, and what you built around it stays.
 - If the landing pad of the destination is taken, the balloon waits nearby and lands when the pad is free.
 - With nobody on board, the balloon leaves empty and the destination leaves the queue.
@@ -200,9 +201,11 @@ Good to know:
 
 With the Orbis Horizon Worldgen add-on, new land gets villages and hamlets, each with residents who go about their day. Their buildings are locked like the stations, and hostile creatures do not spawn inside them, so a village is a safe place to rest. Some villages grow around a balloon station.
 
+The first time you step into a village or a hamlet, its name rises across the screen. From then on it is written on your world map, and you can pick its icon and share it so every traveller of the world learns it too. Your pilot offers the villages and hamlets your vehicle has already flown over. The airship stops above the square. The big balloon sets down just outside the village. The first time you speak to the barkeeper of a tavern, you are welcomed by the name of the place.
+
 ![A village at sunset seen from a hill, smoke rising from the chimneys of the red tiled roofs and a tavern in the middle](https://github.com/keepkoolz/orbis-horizon/raw/main/images/village.png)
 
-Most villages have a tavern or a large inn. The barkeeper stands at the bar and sells meals and drinks. Waiters walk the room and regulars sit at the tables, each with a first name. The barkeeper is also the one to ask for the news (see Tavern rumours). Some days a pilot sits at the bar and can be hired, like at a station.
+Most villages have a tavern or a large inn. The barkeeper stands at the bar and sells meals and drinks. Waiters walk the room and regulars sit at the tables, each with a first name. The barkeeper is also the one to ask for the news (see Tavern rumours). Some days a pilot sits at the bar and can be hired, like at a station. Other days a peddler sits at a table and sells paintings and hunting and fishing trophies. What they carry changes with every visit. The waiter stops and looks at you while you stand near.
 
 ![A two-storey tavern with tables on its terrace and a resident seated outside](https://github.com/keepkoolz/orbis-horizon/raw/main/images/tavern.png)
 
@@ -210,18 +213,22 @@ Most villages have a tavern or a large inn. The barkeeper stands at the bar and 
 
 ![A large half-timbered inn with two wings](https://github.com/keepkoolz/orbis-horizon/raw/main/images/inn.png)
 
+You can sit on the armchairs and settles of the taverns, in red, green and brown. They are crafted at the furniture bench of the game, in its Misc tab, along with the low table and the pedestal table of the taverns.
+
+If the Lootr mod is installed, the loot chests of the buildings the add-on raises are Lootr chests, and every player finds loot of their own. Chests already placed in the world do not change.
+
 Other buildings have a resident who sells what the place makes. Talk to them to open their shop. Goods are paid in life essences.
 
 - The baker sells bread and pies at the counter of the bakery.
-- The farmer works around the farm and sells crops, seeds and farm goods. The stock follows the climate of the site, so a farm in a cold region does not sell what grows in a warm one.
-- The trapper lives in a cabin outside the villages and sells raw hides.
+- The farmer works around the farm, sells crops, common and eternal seeds and farm goods, and buys back the seeds sold at the farm. The stock follows the climate of the site, so a farm in a cold region does not sell what grows in a warm one.
+- The trapper lives in a cabin outside the villages, sells raw hides and buys them back.
 - The witch keeps house in her home and sells potions.
 
 ![A two-storey bakery with a striped awning over its counter, a table and barrels outside](https://github.com/keepkoolz/orbis-horizon/raw/main/images/bakery.png)
 
 ![A farmhouse with a red tiled roof, a vegetable garden, a fence, chickens on the roof and the farmer at the garden](https://github.com/keepkoolz/orbis-horizon/raw/main/images/farm.png)
 
-A shop restocks with the game day, so come back another day if a good is gone. Villagers sleep at home at night and spend the day at the tavern, the inn or the bakery. Some houses are for sale (see Houses for sale).
+A shopkeeper stops and turns to face you while the shop window is open. A shop restocks with the game day, so come back another day if a good is gone. Villagers sleep at home at night and spend the day at the tavern, the inn or the bakery. Some houses are for sale (see Houses for sale), and the rooms of an inn can be rented (see Inn rooms).
 
 ## Houses for sale
 
@@ -231,17 +238,37 @@ With the Orbis Horizon Worldgen add-on, some of the houses in the villages and h
 
 Use the sign to open the offer. A small house costs 200 life essences and a medium one 500. Concentrated life essences count for 100 each and pay the hundreds first, and your life essences pay the rest. The sign comes down when you buy.
 
-Houses in a village are locked, like the rest of its buildings. Once you buy one, it is open to everyone on the server. You and any other player can change it, furnish it or knock it down to build something new on the plot. If an administrator has already opened the village, the sign tells you the house is free and costs nothing.
+Houses in a village are locked, like the rest of its buildings, and their doors stay shut. A locked door always opens from the inside, so nobody stays shut in. Try the door of a house that is for sale from the outside and a message tells you to read the sign. Once you buy the house, the door opens for you alone and the house is yours. You can change it, furnish it or knock it down to build something new on the plot, and nobody else can open the door or touch a block. If an administrator has already opened the village, the sign tells you the house is free and costs nothing.
 
 ### Villagers' houses
 
 A house that is not for sale belongs to a villager, and its sign shows a head in a straw hat. Use the sign to learn the villager's name. By day the villager spends time at the tavern, the inn or the bakery, sitting at a table, and comes home in the evening to sleep in bed until morning.
 
-You can buy the house from the villager. Talk to them and the offer opens, at twice the price of an empty house of the same size. Once you pay, the villager leaves the village for good and the house is yours, open to everyone like any house you buy.
+The door of a villager's house is locked until the villager trusts you. Each villager asks for one thing a day, logs, ore, raw meat, fibre or fruit, depending on the land around the village. Talk to the villager and the day's request appears with the quantity wanted. Hand it over and the villager takes it from your bag. You can answer one request a day. Come back on three different days, bring what is asked each time, and the villager trusts you for good. From then on the door of that house opens for you, though the house is still not yours to change.
+
+A villager sells the house only to someone they trust. Once they do, talk to them and the offer opens, at twice the price of an empty house of the same size. Once you pay, the villager leaves the village for good and the house is yours, like any house you buy.
 
 ### Owner sign
 
 When you buy a house, a sign with a head in a gold frame takes the place of the for sale sign. Use it to show whose house it is. Only you can take the sign down. Break it and it goes into your inventory with your name on it, and you can put it up wherever you like, on another house or on a build of your own. If your inventory is full, the sign stays where it is until you make room. Other players cannot break it, and nobody else can place it.
+
+### Selling your house again
+
+You can sell a house you bought. Use your owner sign and choose Put up for sale. The price is the price of an empty house of the same size, even if you bought it back from a villager. The owner sign is replaced by a for sale sign, the door locks, and nothing in the house can be changed until it is sold, not even by you. Whatever is left inside goes to the buyer, so empty it first.
+
+You can change your mind. Use the for sale sign and choose Take it off the market: your owner sign comes back and the house is yours as before.
+
+When someone buys the house, you receive the whole price at once, in the same essences the buyer paid with. If you are away, it waits for you and arrives the next time you join.
+
+## Inn rooms
+
+With the Orbis Horizon Worldgen add-on, the rooms of an inn can be rented. Above the door of each room hangs a blank sign. Use it to rent the room for 50 life essences.
+
+The room is yours for good. You may rent one room in each inn, and you can come back to the same one whenever you like. The door opens for you alone, and the guest who stood in the room leaves. You can sleep in the bed and keep your things in the chest, and you can bring your own furniture and take it down again. What belongs to the inn stays as it is, and so does the sign. Nobody else can change anything in your room. The sign then shows a head in a gold frame, and other players who use it read your name. They cannot come in.
+
+![A dim inn corridor, the sign of a rented room by its door showing a head in a gold frame, and a hunting trophy on the far wall](https://github.com/keepkoolz/orbis-horizon/raw/main/images/inn_rent.png)
+
+To give the room back, use your sign and choose Give it back. Nothing is refunded, whatever you leave, in the chest or elsewhere, stays in the room, the sign goes blank again and the door locks. The room can then be rented by anyone.
 
 ## Tavern rumours
 
@@ -249,7 +276,7 @@ With the Orbis Horizon Worldgen add-on, the taverns and inns of the villages are
 
 Talk to the regular with empty hands and you only get a hint: a direction and a rough distance. Hold one of the barkeeper's mugs and use the regular again, and the mug is gone and the place goes on your world map. If you happen to bring their favourite drink, one chance in four, the map shows the exact spot. Otherwise the marker carries a question mark and the regular was only roughly right: the place lies somewhere within 120 blocks, so search around it.
 
-The regular may tell of a village, a hamlet, a trapper's cabin or a witch's house, or of a place where danger and treasure wait: a skeleton outpost, a mage tower, a Trork castle, an Outlander camp, the entrance of an Outlander temple or a portal temple. Villages, hamlets, cabins and witch houses are the likeliest, even before anyone has set foot there, since they have no marker on the map. The place is always between 300 and 2,000 blocks from the tavern. If the settlement is moved or given up before you arrive, the rumour follows it or fades with a short message.
+The regular may tell of a village, a hamlet, a trapper's cabin or a witch's house, or of a place where danger and treasure wait: a skeleton outpost, a mage tower, a Trork castle, an Outlander camp, the entrance of an Outlander temple or a portal temple. Villages, hamlets, cabins and witch houses are the likeliest. Cabins and witch houses never show on the map, and a village or a hamlet only shows once you come near it or have discovered it, so the regular often tells of a place you have not yet seen. The place is always between 300 and 2,000 blocks from the tavern, and a village, a hamlet or a portal temple at least 576 blocks away. If the settlement is moved or given up before you arrive, the rumour follows it or fades with a short message.
 
 ![The Rumours page of the explorer's journal, with a confirmed Outlander camp on the right page](https://github.com/keepkoolz/orbis-horizon/raw/main/images/rumours.png)
 
@@ -315,7 +342,7 @@ The flame goes out and the balloon sinks slowly back to the ground, with everybo
 - Use the crate while aiming at a lake, a river or the sea. The boat settles on the water, so it needs open water under its whole hull and room above. If the water is too shallow or a block is in the way, a message tells you and you keep the crate.
 - Fill the fuel tank with wood or charcoal, stand at the pilot spot and use the helm to cast off. Use it again to moor.
 - The boat stays on the surface. It sails where you steer, turns to face where you go, and backs up slowly when you move backwards, with its stern following. It stops at the shore, in the shallows and at higher water.
-- In icy seas the steamboat is an ice-breaker. It pushes through the ice floes and leaves an open channel behind it, but it cannot cross an iceberg, so sail around those.
+- In icy seas the steamboat is an ice-breaker. It pushes through the ice floes, and through the thin ice that snow mods add, and leaves an open channel behind it, but it cannot cross an iceberg, so sail around those.
 - It only burns fuel while it moves or turns. Without fuel the boat drifts to a halt and can still moor.
 - The two paddle wheels turn as you go forward, backward and turn, each at its own speed.
 - Smoke rises lightly from the chimneys while the boat is moored with fuel in the tank, and thickens while it sails.
@@ -397,6 +424,7 @@ Do not stand in the cage or on its roof while it rises.
 - A pilot looks after the helm for you. Buy a pilot contract from the station master of a balloon station or of a boat station: the Hire a pilot button in his window costs 50 gold bars, 35 silver bars and 15 concentrated life essences.
 - A pilot can be hired for an airship or for a steamboat. Use the contract on the helm of your own landed vehicle. The contract is used up and your pilot appears at the helm. Each vehicle needs its own contract and has one pilot, and only its owner can hire one.
 - Talk to your pilot to give orders. Tell the pilot "I take the helm" and the pilot walks through the cabin door to the stool and sits there, so you can fly. Ask the pilot to "Take the helm back" and the pilot walks back to the helm. Nobody else gives orders to your pilot.
+- The pilot stops and faces you while the orders window is open, and for a moment when the answer is that the pilot cannot talk now.
 - While the pilot holds the helm, or has not sat down yet, the helm refuses to take off and tells you why. You take off with the pilot seated on the stool.
 - The stool of the pilot is no passenger seat, so a ship with a pilot carries the captain and 14 passengers. During the flight the pilot is shown as a seated mannequin on the stool, and sits down for real once you land.
 - Every airship, steamboat and large balloon you set down asks for a name (3 to 24 characters, each name used once among your vehicles). If you close the window, the vehicle is called after its type and a number, such as Airship 1. A vehicle that has no name yet is named the first time you talk to its pilot, who asks what the ship is called. Pick Rename the ship in the pilot's orders to change the name later.
@@ -471,7 +499,7 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 ## For server administrators
 
-Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an administrator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations they discovered themselves. What was shared before comes back when sharing is turned on again.
+Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an administrator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations, villages and hamlets they discovered themselves. What was shared before comes back when sharing is turned on again.
 
 ![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
 
