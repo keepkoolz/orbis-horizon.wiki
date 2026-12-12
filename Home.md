@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.5 needs Hytale 0.7, and version 1.5 is the last one for Hytale 0.6.8.
+Version 2.6 needs Hytale 0.8. Version 2.5 is the last one for Hytale 0.7, and version 1.5 the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -89,7 +89,7 @@ A station is not crafted. It comes from a contract that a station master sells a
 Founding a station takes three steps.
 
 1. Hold the contract and use it while aiming at a block you can stand on, with two free blocks above it. Your station master appears there, facing you. Another balloon station must be at least 64 blocks away.
-2. Talk to your station master. He offers two plans and hands you the one you choose. Landing pad only is a bare 7 x 7 pad. Complete station is the stone walkway with its stairs, the landing pad next to the boarding steps and a hut, and the station master moves into the hut. You can ask again until a pad stands.
+2. Talk to your station master, who offers two plans and hands you the one you choose. Landing pad only is a bare 7 x 7 pad. Complete station is a stone station building with its counter, its benches and its windows, the landing pad on its roof, and the station master stands behind the counter. You can ask again until a pad stands.
 3. Hold the plan and a preview shows the pad or the station on the block you aim at. For the pad alone, its centre must be within 16 blocks of the station master and the space above it must be free (grass and flowers are cleared). Use the plan to place it. A window then asks for the name of the station.
 
 The stone matches the region (sandstone in the desert, shale in the cold lands, volcanic stone near the volcanoes) and the wood comes from the trees around it. Stations are public, but each traveller only sees the ones they have discovered or that were shared with them.
@@ -156,7 +156,7 @@ You cannot set up a balloon, an airship or a tent close to a station's landing p
 - A balloon cannot go back into its crate. An administrator can remove one with a command and gets the crate back.
 - A balloon or an airship takes off from under the snow that weather mods lay on it. Whatever rests on a vehicle and touches nothing else leaves with it at take-off. A roof, a cliff, a tree or a building touching the vehicle stays where it is. The same goes for a tent or a camp you pack away, and for a structure an administrator removes: what rests on its roof goes with it.
 
-The index has three parts: Travels, Tavern news and the furniture album, which each show up once they have something to list. Travels opens a map of the balloon stations you know, with each station as a red dot and its name, a compass rose and ink drawings of the mountains, forests and dunes around them. Pick a first station, then a second one, and the journal works out the route between them with the fewest legs. You tick the legs off as you go. Sea ports do not appear on this map. The journal never starts a trip, you still talk to the station master.
+The index has three parts: Travels, Tavern news and the furniture album, which each show up once they have something to list. Travels opens a map of the stations, villages and hamlets you know. Each station is a red dot with its name, while villages and hamlets are drawn in ink as landmarks that only show where they lie, since only stations are used for routes. The map also has a compass rose and ink drawings of the mountains, forests and dunes around them. Pick a first station, then a second one, and the journal works out the route between them with the fewest legs. You tick the legs off as you go. Sea ports do not appear on this map. The journal never starts a trip, you still talk to the station master.
 
 ![The station map of the explorer's journal, the stations as red dots with their names, a compass rose and ink drawings of mountains, forests and dunes](https://github.com/keepkoolz/orbis-horizon/raw/main/images/station_map.png)
 
