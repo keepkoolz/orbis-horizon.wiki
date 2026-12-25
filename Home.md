@@ -18,7 +18,7 @@ The Cloudwork airship is the big goal of the mod: a flying ship with every workb
 
 Balloon stations link places together. You talk to the station master, pick a destination and a balloon flies you there on its own.
 
-Version 2.6 needs Hytale 0.8. Version 2.5 is the last one for Hytale 0.7, and version 1.5 the last one for Hytale 0.6.8.
+Version 2.7 needs Hytale 0.8. Version 2.5 is the last one for Hytale 0.7, and version 1.5 the last one for Hytale 0.6.8.
 
 Bugs, feature requests, ideas or travel stories: share them on the [Orbis Horizon Discord](https://discord.gg/7xJqGzvjx).
 
@@ -499,9 +499,9 @@ To switch it all off, answer no in the Beacon consent window, use the `/beacon` 
 
 ## For server administrators
 
-Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an administrator and a list opens with a search box on top. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations are generated with the world and whether the old terrain is kept. With sharing off, each traveller only sees their own vehicles and tents and the stations, villages and hamlets they discovered themselves. What was shared before comes back when sharing is turned on again.
+Every recipe of the mod can be switched off, and a few world settings can be changed, from one window. Type `/orbishorizon config` as an administrator and a window opens with a search box on top and tabs for recipes, gameplay and server settings, plus a world tab with the Orbis Horizon Worldgen add-on. A search looks through every tab. Tick or untick a recipe and it appears or disappears from the crafting benches for everyone at once. Things already crafted or placed keep working. The same window sets whether players can share map markers, whether a public transit ticket costs essences or is free, whether camp packs show on players' backs, and how passengers are protected and whether furniture can be discovered with the journal. It sets the price of a station contract and whether the stations generated with the world can be built on like your own. With the Orbis Horizon Worldgen add-on, it also sets whether stations and villages are generated with the world, whether the old terrain is kept, how often villages and hamlets appear and in which worlds the add-on builds. With sharing off, each traveller only sees their own vehicles and tents and the stations, villages and hamlets they discovered themselves. What was shared before comes back when sharing is turned on again.
 
-![Config interface](https://media.forgecdn.net/attachments/2112/534/config_interface-png.png)
+![The world tab of the configuration window](https://github.com/keepkoolz/orbis-horizon/raw/main/images/worldgen_config.png)
 
 With the Orbis Horizon Worldgen add-on, builders also get a chimney smoke block. It is invisible and you can walk through it. Set it just above the mouth of a chimney and a light grey plume rises several blocks high. It sits in the creative inventory under Decoration, among the effect blocks, and `/give Orbis_Chimney_Smoke` hands you one. Break it, aiming just above the chimney, to put the smoke out.
 
@@ -526,6 +526,9 @@ The chain and the helm do everything in play. The `/orbishorizon` commands are f
 | `/orbishorizon station nearest` | Teleports you to the nearest station of the world, of any kind. |
 | `/orbishorizon station planned` | Teleports you above the nearest generated station that is still waiting for its land to be generated. Only with the Orbis Horizon Worldgen add-on. |
 | `/orbishorizon station worldgen on\|off\|show` | Turns the stations generated with the world on or off for the whole server, or shows their state. It is on by default. Only with the Orbis Horizon Worldgen add-on. |
+| `/orbishorizon station worldgen villages <0-100>`, `villages show` | Sets how often villages and hamlets appear, in percent (100 by default), or shows it. It applies to land that has not been planned yet. Only with the Orbis Horizon Worldgen add-on. |
+| `/orbishorizon station worldgen worlds all\|only\|except\|show` | Chooses where the add-on builds: in every world (default), only in the listed worlds, or in every world but the listed ones. `show` gives the choice and the list. What is already built stays. |
+| `/orbishorizon station worldgen worlds add\|remove <world>` | Adds a world to that list or takes it off. |
 | `/orbishorizon balloon view show`, `view set <distance> <height>` | Shows or sets the external view of balloon and airship passengers: camera distance in times the balloon size (0.3 to 5) and height in times that distance (0 to 2). |
 | `/orbishorizon balloon passengers follow`, `/orbishorizon airship tune passengers follow` | Holds passengers on their seat with their own view, instead of the outside view. |
 | `/orbishorizon balloon render pilot:on\|off`, same on `airship render` | Shows or hides the standing mannequin that other players see for the pilot. |
